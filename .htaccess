@@ -1,2 +1,8 @@
 RewriteEngine On
+
+# Preserve links to the former Snowflake gallery and its pages.
+RewriteCond %{QUERY_STRING} "^((?:[^&]*&)*)c=seasons-snowflake(&.*)?$"
+RewriteRule "^(index\.php|page\.php)?$" "/$1?%1c=seasons-snowflakes%2" [R=301,L,NE]
+RewriteRule "^categories/seasons-snowflake/([a-z0-9-]+\.png)$" "/categories/seasons-snowflakes/$1" [R=301,L]
+
 ErrorDocument 404 /
