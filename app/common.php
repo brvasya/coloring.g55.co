@@ -152,7 +152,7 @@ function find_cluster_for_category(array $clustered, string $categoryId): array 
     foreach ($clustered['clusters'] as $cluster) {
         foreach ($cluster as $cat) {
             if ($cat['id'] === $categoryId) {
-                return $cluster;
+                return count($cluster) > 1 ? $cluster : [];
             }
         }
     }
