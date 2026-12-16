@@ -185,6 +185,11 @@
 "description": "Lion coloring pages feature standing, roaming, resting, and grooming poses in savanna settings. Printable designs place a lion on a termite mound, roaring from a rocky outcrop, and walking along a winding trail. Quieter pictures show the animal sleeping beneath an acacia or drinking beside reeds at a waterhole. Stretching, scratching a tree, and shaking rain from a thick mane bring attention to movement and body position, with rocks, trees, grass, and water providing different surroundings."
 },
 {
+"id": "animals-ocean",
+"name": "Ocean Animal",
+"description": "Ocean animal coloring pages bring different sea creatures together in underwater scenes. A seahorse and a clownfish meet above a starfish, with stripes, spots and a spiral tail to color."
+},
+{
 "id": "animals-owl",
 "name": "Owl",
 "description": "Owl coloring pages include young owls, nesting families, and different species in woodland, farm, and tundra scenes. Printable pictures show a baby on a mossy stump, an owl hatching inside a hollow tree, and two owlets looking from a nest box. Family interactions include sheltering chicks from rain and watching a young owl hop between branches. A sleeping owl in a willow, a barn owl emerging from a hayloft, and a snowy owl on a tundra rock broaden the settings."
@@ -300,6 +305,11 @@
 "description": "Batman and Robin coloring pages show different versions of the partnership in missions, training, and LEGO adventures. Printable scenes include working with Superman in Metropolis and planning with Batgirl and Nightwing around a Batcave table. Carrie Kelley and Damian Wayne appear as distinct Robins, with gang confrontations and practice-staff sparring among their activities. LEGO designs add the Scuttler, a Batboat pursuit, the rotating Batsuit wardrobe, and an Arkham encounter, giving the team several vehicles and settings to share."
 },
 {
+"id": "bible",
+"name": "Bible",
+"description": "Bible coloring pages illustrate stories from Scripture. In the story of Noah’s ark, a pair of giraffes peek over the rail as the boat rides the waves. A rainbow stretches between two clouds above the cabin."
+},
+{
 "id": "bluey",
 "name": "Bluey",
 "description": "Bluey coloring pages feature the Heeler family, friends, toys, and imaginative play. These printable designs include Bluey waving, a hug with Bingo, and the family outside their house. Floppy the rabbit toy appears in a bedtime picture, while Muffin's ballerina outfit and baby Socks introduce other familiar characters and poses. Rusty and Jack play army beside their bush cubby, while Calypso tells Bluey and the school friends a story."
@@ -383,6 +393,11 @@
 "id": "chiikawa-usagi",
 "name": "Usagi Chiikawa",
 "description": "Usagi Chiikawa coloring pages feature printable designs built around food gags, outdoor jobs, expressive poses, and encounters with friends. Usagi pulls weeds, displays a work certificate, and guards Chiikawa with a double-ended staff. Food scenes range from giant pudding, pancakes, ramune candy, and a pot pie to pizza buns and bowls of noodles. Other illustrations include a squid costume, a large heart, and shared snacks with Hachiware, showing the character in both active adventures and closely framed comic moments."
+},
+{
+"id": "christian",
+"name": "Christian",
+"description": "Christian coloring pages focus on symbols of faith, including the cross and the dove. In the printable design, the dove carries an olive branch beneath a fan of rays. The open center of the cross leaves room for a pattern of your own."
 },
 {
 "id": "christmas",
