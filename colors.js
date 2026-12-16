@@ -92,7 +92,6 @@
     if (!prompt) return;
     const event = prompt;
     prompt = null;
-    install.hidden = true;
     await event.prompt();
   });
   window.addEventListener('appinstalled', () => {
