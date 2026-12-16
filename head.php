@@ -1,6 +1,6 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&amp;family=Roboto:wght@400;500;700&amp;display=swap">
-<link rel="stylesheet" href="/style.css?v=e69dc1bc70">
+<link rel="stylesheet" href="/style.css?v=9955252334">
 <script defer src="/colors.js?v=ac351b75f8"></script>
 <script async src="https://cse.google.com/cse.js?cx=d0a39b24af4ab40a8"></script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4677496585017452" crossorigin="anonymous"></script>
