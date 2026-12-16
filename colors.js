@@ -1,114 +1,102 @@
-(function () {
-  function hslToHex(h, s, l) {
-    s /= 100;
-    l /= 100;
+(() => {
+  const nav = document.querySelector('.category-nav');
+  const browse = document.querySelector('.browse');
+  const panel = document.getElementById('category-panel');
+  const letters = nav.querySelectorAll('.letter');
+  const groups = panel.querySelectorAll('.category-group');
+  const mobile = matchMedia('(max-width: 980px)');
+  let lastTrigger = browse;
 
-    const c = (1 - Math.abs(2 * l - 1)) * s;
-    const x = c * (1 - Math.abs(((h / 60) % 2) - 1));
-    const m = l - c / 2;
-
-    let r = 0, g = 0, b = 0;
-
-    if (h < 60) { r = c; g = x; b = 0; }
-    else if (h < 120) { r = x; g = c; b = 0; }
-    else if (h < 180) { r = 0; g = c; b = x; }
-    else if (h < 240) { r = 0; g = x; b = c; }
-    else if (h < 300) { r = x; g = 0; b = c; }
-    else { r = c; g = 0; b = x; }
-
-    const toHex = v =>
-      Math.round((v + m) * 255).toString(16).padStart(2, "0");
-
-    return "#" + toHex(r) + toHex(g) + toHex(b);
-  }
-
-  function getReadablePastel() {
-    const h = Math.floor(Math.random() * 360);
-    const s = 55 + Math.floor(Math.random() * 15);
-    const l = 45 + Math.floor(Math.random() * 15);
-    return hslToHex(h, s, l);
-  }
-
-  function colorize() {
-    document.querySelectorAll(".thumbnail").forEach(el => {
-      el.style.borderColor = getReadablePastel();
+  function showCategories(open, letter = '') {
+    nav.classList.toggle('is-open', open);
+    browse.setAttribute('aria-expanded', String(open));
+    panel.hidden = !open;
+    letters.forEach(button => {
+      button.setAttribute('aria-expanded', String(open && button.dataset.letter === letter));
     });
-
-    document.querySelectorAll(".tag:not(.active)").forEach(el => {
-      el.style.backgroundColor = getReadablePastel();
+    groups.forEach(group => {
+      group.hidden = Boolean(letter && group.dataset.letter !== letter);
     });
+    if (open) {
+      panel.scrollTop = 0;
+      nav.scrollTop = 0;
+    }
   }
 
-  const c = new URLSearchParams(location.search).get("c");
+  browse.addEventListener('click', () => {
+    lastTrigger = browse;
+    showCategories(panel.hidden);
+  });
+  letters.forEach(button => {
+    button.addEventListener('click', () => {
+      const selected = button.getAttribute('aria-expanded') === 'true';
+      lastTrigger = button;
+      showCategories(!selected || mobile.matches, selected ? '' : button.dataset.letter);
+    });
+  });
+  document.addEventListener('click', event => {
+    if (!panel.hidden && !nav.contains(event.target) && !browse.contains(event.target)) showCategories(false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !panel.hidden) {
+      showCategories(false);
+      (mobile.matches ? browse : lastTrigger).focus();
+    }
+  });
+  mobile.addEventListener('change', () => showCategories(false));
 
-  if (c) {
-    document.querySelectorAll(".categories a.tag[href]").forEach(a => {
-      if (new URL(a.href).searchParams.get("c") === c) {
-        a.classList.add("active");
+  const intro = document.getElementById('collection-info');
+  if (intro) {
+    const toggle = document.querySelector('.read-more');
+    const narrow = matchMedia('(max-width: 760px)');
+    const syncIntro = () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      intro.classList.toggle('compact', narrow.matches && !expanded);
+      toggle.hidden = !narrow.matches || (!expanded && intro.scrollHeight <= intro.clientHeight + 1);
+      toggle.textContent = expanded ? 'Show less' : 'Read more';
+    };
+    toggle.addEventListener('click', () => {
+      toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true'));
+      syncIntro();
+    });
+    syncIntro();
+    new ResizeObserver(syncIntro).observe(intro);
+  }
+
+  const sheet = document.querySelector('.sheet');
+  if (sheet) {
+    const viewer = document.querySelector('.viewer');
+    const page = sheet.querySelector('.page');
+    sheet.addEventListener('click', async () => {
+      if (document.fullscreenEnabled && page.requestFullscreen) {
+        try {
+          await page.requestFullscreen();
+          return;
+        } catch { /* Use the dialog where fullscreen is restricted. */ }
       }
+      if (!viewer.querySelector('img')) viewer.append(page.cloneNode());
+      viewer.showModal();
     });
+    viewer.addEventListener('click', () => viewer.close());
+    document.querySelector('.print').addEventListener('click', () => window.print());
   }
 
-  const categoryNav = document.querySelector(".category-nav");
-
-  if (categoryNav) {
-    const panel = categoryNav.querySelector(".category-panel");
-    const letterButtons = [...categoryNav.querySelectorAll(".category-letter")];
-    const categoryGroups = [...categoryNav.querySelectorAll(".category-links")];
-    const mobileToggle = categoryNav.querySelector(".categories-toggle");
-    categoryNav.classList.add("has-toggle");
-
-    function closeLetter() {
-      panel.hidden = true;
-      categoryGroups.forEach(group => { group.hidden = true; });
-      letterButtons.forEach(button => button.setAttribute("aria-expanded", "false"));
-    }
-
-    function toggleLetter(button) {
-      const wasOpen = button.getAttribute("aria-expanded") === "true";
-      closeLetter();
-      if (wasOpen) return;
-
-      const group = categoryGroups.find(item => item.dataset.letter === button.dataset.letter);
-      if (!group) return;
-      group.hidden = false;
-      panel.hidden = false;
-      button.setAttribute("aria-expanded", "true");
-    }
-
-    letterButtons.forEach(button => {
-      button.addEventListener("click", () => toggleLetter(button));
-    });
-
-    mobileToggle.addEventListener("click", () => {
-      const isOpen = categoryNav.classList.toggle("is-open");
-      mobileToggle.setAttribute("aria-expanded", String(isOpen));
-      if (!isOpen) closeLetter();
-    });
-
-    document.addEventListener("keydown", event => {
-      if (event.key === "Escape" && !panel.hidden) closeLetter();
-    });
-  }
-
-  let installPrompt;
-  const installButton = document.querySelector(".install");
-
-  addEventListener("beforeinstallprompt", e => {
-    e.preventDefault();
-    installPrompt = e;
-    installButton.style.display = "block";
+  const install = document.querySelector('.install');
+  let prompt;
+  window.addEventListener('beforeinstallprompt', event => {
+    event.preventDefault();
+    prompt = event;
+    install.hidden = false;
   });
-
-  installButton.addEventListener("click", async () => {
-    await installPrompt.prompt();
-    installPrompt = null;
+  install.addEventListener('click', async () => {
+    if (!prompt) return;
+    const event = prompt;
+    prompt = null;
+    install.hidden = true;
+    await event.prompt();
   });
-
-  addEventListener("appinstalled", () => {
-    installPrompt = null;
-    installButton.style.display = "none";
+  window.addEventListener('appinstalled', () => {
+    prompt = null;
+    install.hidden = true;
   });
-
-  colorize();
 })();

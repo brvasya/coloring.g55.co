@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__ . '/ui.php';
 $navByLetter = [];
 foreach (($grouped['clusters'] ?? []) as $cluster) {
     $category = $cluster[0] ?? null;
@@ -10,25 +11,40 @@ foreach (($grouped['clusters'] ?? []) as $cluster) {
 }
 ksort($navByLetter);
 ?>
-<header>
-<a class="logo" href="/"></a>
-<div class="gcse-searchbox-only"></div>
-<button class="tag install">Install app</button>
+<header class="site-header">
+    <div class="wrap masthead">
+        <a class="logo" href="/" aria-label="Coloring.G55.CO home"></a>
+        <div class="search">
+            <div class="gcse-searchbox-only"></div>
+            <form class="search-fallback" action="https://www.google.com/search" role="search">
+                <input type="hidden" name="sitesearch" value="coloring.g55.co">
+                <input type="search" name="q" placeholder="Search coloring pages" aria-label="Search coloring pages" required>
+            </form>
+        </div>
+        <div class="utilities">
+            <button class="browse" type="button" aria-expanded="false" aria-controls="category-panel">Categories</button>
+            <button class="install" type="button" hidden aria-label="Install app"><span>Install app</span></button>
+        </div>
+    </div>
+    <nav class="category-nav" aria-label="Browse coloring page categories">
+        <div class="wrap">
+            <div class="alphabet">
+                <span>Browse by letter</span>
+                <ul class="letters">
+                    <?php foreach (array_keys($navByLetter) as $letter): ?>
+                    <li><button class="letter" type="button" aria-controls="category-panel" aria-expanded="false" aria-label="Browse <?= h($letter) ?> categories" data-letter="<?= h($letter) ?>"><?= h($letter) ?></button></li>
+                    <?php endforeach; ?>
+                </ul>
+            </div>
+            <div class="category-panel" id="category-panel" hidden>
+                <?php foreach ($navByLetter as $letter => $group): ?>
+                <ul class="category-group" data-letter="<?= h($letter) ?>">
+                    <?php foreach ($group as $category): ?>
+                    <li><a class="tag" href="/?c=<?= rawurlencode($category['id']) ?>"<?= ($cid ?? '') === $category['id'] ? ' aria-current="page"' : '' ?>><?= h($category['name']) ?></a></li>
+                    <?php endforeach; ?>
+                </ul>
+                <?php endforeach; ?>
+            </div>
+        </div>
+    </nav>
 </header>
-<nav class="category-nav" aria-label="Browse coloring page categories">
-<button class="tag categories-toggle" type="button" aria-expanded="false" aria-controls="category-letters">Browse categories</button>
-<ul class="categories category-letters" id="category-letters">
-<?php foreach (array_keys($navByLetter) as $letter): ?>
-<li><button class="tag category-letter" type="button" aria-controls="category-panel" aria-expanded="false" aria-label="Browse <?php echo h($letter); ?> categories" data-letter="<?php echo h($letter); ?>"><?php echo h($letter); ?></button></li>
-<?php endforeach; ?>
-</ul>
-<div class="category-panel" id="category-panel" hidden>
-<?php foreach ($navByLetter as $letter => $categories): ?>
-<ul class="categories category-links" data-letter="<?php echo h($letter); ?>" hidden>
-<?php foreach ($categories as $category): ?>
-<li><a class="tag" href="/?c=<?php echo rawurlencode($category['id']); ?>"><?php echo h($category['name']); ?></a></li>
-<?php endforeach; ?>
-</ul>
-<?php endforeach; ?>
-</div>
-</nav>
