@@ -10,6 +10,11 @@
 "description": "Adult coloring pages pair broad shapes with smaller details for a more intricate print. In the heron portrait, rows of overlapping feathers curve down the wing, while fine lines trace the folds of three iris blooms."
 },
 {
+"id": "adult-easy",
+"name": "Easy Adult",
+"description": "Easy coloring pages for adults feature simple arrangements with broad areas of open space. The tulip still life pairs gently curved stems with the sweeping stripes of a round pitcher."
+},
+{
 "id": "adventure-time",
 "name": "Adventure Time",
 "description": "Adventure Time coloring pages follow Finn, Jake, Princess Bubblegum, Marceline, and BMO through adventures and quieter moments around Ooo. These printable scenes include dungeon exploration, laboratory experiments, music performances, and meals in the tree house. Finn's sword appears alongside Jake's musical instruments, Bubblegum's royal clothes, and Marceline's axe bass. Friendship scenes give the gallery another focus, from Finn hugging Jake to characters sharing games and spending time together between their journeys."
@@ -415,6 +420,11 @@
 "description": "Cute Christmas coloring pages feature smiling holiday decorations, bundled-up animals, and simple scenes with bold outlines. A baby reindeer wears a bow, a kitten peeks out of a stocking, and two penguins share a sled. Kawaii designs include a tree with a smiling face, a ribbon-tied candy cane, and a mug of hot chocolate with marshmallows. The printable collection also includes Santa, gingerbread cookies, and a snowman inside a snow globe."
 },
 {
+"id": "christmas-easy",
+"name": "Easy Christmas",
+"description": "Easy Christmas coloring pages use simple holiday shapes with plenty of room for crayons. The striped candle has a single flame, broad bands and a sprig of holly at its base."
+},
+{
 "id": "christmas-elf-on-the-shelf",
 "name": "Elf on the Shelf",
 "description": "Elf on the Shelf coloring pages feature printable Christmas scenes with Scout Elves, Santa, and Elf Pets. The elves peek out of a stocking, get tangled in Christmas lights, and hold an I’m Back sign from a shelf. Other pages show a candy cane zipline, a marshmallow bath, and an elf building a snowman. The reindeer, Saint Bernard, and Arctic Fox cub have their own portraits, while simple elf poses offer large areas to color."
@@ -533,6 +543,11 @@
 "id": "cute-animal",
 "name": "Cute Animal",
 "description": "Cute animal coloring pages show pets, farm animals, woodland wildlife, and sea creatures in bold outlines. A bunny holds a carrot, a capybara balances an orange on its head, and a Highland cow wears flowers between its horns. An elephant sprays water, a dolphin jumps above the waves, and a frog crouches on a lily pad. The printable pages leave wide white spaces around fur, feathers, stripes, and scales."
+},
+{
+"id": "cute-easy",
+"name": "Easy Cute",
+"description": "Easy cute coloring pages feature smiling characters with rounded outlines and very little background detail. The little otter holds a shell nearly as wide as its belly, with just a few lines marking the ridges."
 },
 {
 "id": "cute-food",
