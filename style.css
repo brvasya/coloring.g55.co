@@ -22,6 +22,10 @@ body {
     box-sizing: border-box;
 }
 [hidden], ins.adsbygoogle[data-ad-status="unfilled"] { display: none !important; }
+.google-auto-placed {
+    max-width: 100%;
+    overflow-x: auto;
+}
 :where(h1,h2,p,ul) { margin: 0; }
 :where(ul) { padding: 0; list-style: none; }
 :where(a) { color: inherit; text-decoration: none; }
