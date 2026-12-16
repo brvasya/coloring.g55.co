@@ -10,6 +10,11 @@
 "description": "Adult coloring pages pair broad shapes with smaller details for a more intricate print. In the heron portrait, rows of overlapping feathers curve down the wing, while fine lines trace the folds of three iris blooms."
 },
 {
+"id": "adult-advanced",
+"name": "Advanced Adult",
+"description": "Advanced coloring pages for adults feature intricate patterns with small sections for fine pencils. On the hot air balloon, curling stems follow the curved panels, and a scalloped garland crosses the floral design."
+},
+{
 "id": "adult-easy",
 "name": "Easy Adult",
 "description": "Easy coloring pages for adults feature simple arrangements with broad areas of open space. The tulip still life pairs gently curved stems with the sweeping stripes of a round pitcher."
@@ -938,6 +943,11 @@
 "id": "halloween-cute",
 "name": "Cute Halloween",
 "description": "Cute Halloween coloring pages collect printable character designs with bats, skulls, ghosts, witch costumes, and imaginative animal combinations. A skull bat, a wizard frog, a mushroom cat, and a slime kitten appear alongside gothic dolls and a Grim Reaper pig. Pattern and doodle pages arrange Halloween motifs across broader compositions. The selection mixes kawaii-style creatures, costume details, and spooky props, including a small Cthulhu sitting on skulls and a frog with a capybara."
+},
+{
+"id": "halloween-easy",
+"name": "Easy Halloween",
+"description": "Easy Halloween coloring pages use bold outlines and familiar shapes. A smiling bat spreads its wings over a pumpkin bucket with triangular eyes and a zigzag grin. The wings and pumpkin have wide spaces to color."
 },
 {
 "id": "halloween-ghost",
