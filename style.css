@@ -167,7 +167,7 @@ p a, .more, .view-all, .crumbs a, aside h2 a { color: var(--blue); }
     font-size: 15px;
 }
 .browse[aria-expanded=true] { background: #eaf4ff; border-color: #bddbff; }
-.install { background: var(--blue); color: white; border-color: var(--blue); }
+.install { background: var(--blue); color: white; border-color: var(--blue); white-space: nowrap; }
 .alphabet, .letters { display: flex; align-items: center; }
 .alphabet { padding: 3px 0 16px; gap: 22px; }
 .alphabet > span { font-size: 14px; }
