@@ -349,6 +349,9 @@ aside h2 { margin-bottom: 16px; }
     cursor: zoom-in;
     height: clamp(480px, 69vh, 810px);
 }
+@media screen and (width > 760px) {
+    .sheet, .description { min-height: 100%; }
+}
 .sheet::before, .sheet::after, .viewer button {
     position: absolute;
     right: 14px;
