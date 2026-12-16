@@ -67,13 +67,7 @@
   if (sheet) {
     const viewer = document.querySelector('.viewer');
     const page = sheet.querySelector('.page');
-    sheet.addEventListener('click', async () => {
-      if (document.fullscreenEnabled && page.requestFullscreen) {
-        try {
-          await page.requestFullscreen();
-          return;
-        } catch { /* Use the dialog where fullscreen is restricted. */ }
-      }
+    sheet.addEventListener('click', () => {
       if (!viewer.querySelector('img')) viewer.append(page.cloneNode());
       viewer.showModal();
     });
