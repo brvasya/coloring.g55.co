@@ -415,6 +415,11 @@
 "description": "Aztec coloring pages draw on the mythology and art of the Mexica. The feathered serpent Quetzalcoatl combines a winding snake body with a crest of long plumes and bands of geometric ornament."
 },
 {
+"id": "babies",
+"name": "Baby",
+"description": "Baby coloring pages capture quiet moments with little ones. Try a bedtime palette for the sleeping newborn, matching the cap to the blanket or giving each star a different color."
+},
+{
 "id": "baby-shark",
 "name": "Baby Shark",
 "description": "Baby Shark coloring pages include simple outlines of Baby Shark swimming and waving, plus portraits of Mommy Shark, Daddy Shark, Grandma Shark, and Grandpa Shark. Pinkfong dances beside Baby Shark, and William joins him for a game of tag. A group scene gathers friends from Baby Shark's Big Show in Carnivore Cove. The printable collection also includes a birthday cake, a Halloween pumpkin, a Christmas tree, and a Valentine's heart."
@@ -1123,6 +1128,11 @@
 "id": "food-ice-cream",
 "name": "Ice Cream",
 "description": "Printable Ice Cream coloring pages bring together cones, sundaes, sandwiches, floats, rolled ice cream, and frozen desserts with character faces. Designs include unicorn ice cream beneath a rainbow, a smiling truck near a park, and carts on seaside boardwalks. Cafe counters, diner tables, festival booths, picnic blankets, and birthday settings provide different surroundings for the treats. An anime girl holding a giant ice cream adds a character scene alongside the collection's dessert-focused pictures."
+},
+{
+"id": "food-strawberry",
+"name": "Strawberry",
+"description": "Strawberry coloring pages show the fruit inside and out. Compare the seeds on a whole berry with the center of a sliced one, then follow the curved stems down to the pointed leaves."
 },
 {
 "id": "food-vegetable",
