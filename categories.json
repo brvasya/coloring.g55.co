@@ -200,6 +200,11 @@
 "description": "Horse coloring pages show grazing, running, bathing, and stable life across a variety of outdoor settings. Printable scenes include a horse beside a pasture fence, one galloping along the beach, and another drinking beneath a willow by a stream. A sandy paddock, an open corral, and a hay-filled stable introduce different places to focus on the animal's pose. Weather changes appear in a horse sheltering under an oak during rain and another wearing a winter blanket in a snowy field."
 },
 {
+"id": "animals-jaguar",
+"name": "Jaguar",
+"description": "Jaguar coloring pages highlight the big cat’s rounded ears and spotted coat. In the sleeping portrait, small rosettes cover the forehead and front paws, with wide tropical leaves on either side."
+},
+{
 "id": "animals-lion",
 "name": "Lion",
 "description": "Lion coloring pages feature standing, roaming, resting, and grooming poses in savanna settings. Printable designs place a lion on a termite mound, roaring from a rocky outcrop, and walking along a winding trail. Quieter pictures show the animal sleeping beneath an acacia or drinking beside reeds at a waterhole. Stretching, scratching a tree, and shaking rain from a thick mane bring attention to movement and body position, with rocks, trees, grass, and water providing different surroundings."
@@ -773,6 +778,11 @@
 "id": "easy",
 "name": "Easy",
 "description": "These easy coloring pages use bold outlines and large open areas. The printable collection includes cats, dogs, dinosaurs, and unicorns, along with vehicles such as fire trucks, trains, and sailboats. Flowers, rainbows, hearts, and simple mandalas offer different shapes to color. Seasonal designs include a jack-o'-lantern, a snowman, and Santa Claus."
+},
+{
+"id": "easy-animal",
+"name": "Easy Animal",
+"description": "Easy animal coloring pages use bold outlines and broad spaces for beginners. The smiling snail has a single spiral on its shell and a long leaf with just one curved vein."
 },
 {
 "id": "easy-preschool",
