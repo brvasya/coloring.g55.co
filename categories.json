@@ -440,6 +440,11 @@
 "description": "Brawl Stars Spike coloring pages feature the cactus brawler with grenades, thorns, and different arena situations. Printable pictures include his flower and vest, an exploding needle grenade, and a thorn-covered area created during an attack. Other designs show two waves of needles, cover behind a planted cactus, and an attack curving around a wall. Training robots and a wooden power-cube box provide targets, while a team-up with Leon introduces a shared match scene alongside Spike's individual abilities."
 },
 {
+"id": "calico-critters",
+"name": "Calico Critters",
+"description": "Calico Critters coloring pages feature the animal families also known as Sylvanian Families. Freya, the Chocolate Rabbit sister, wears a polka-dot dress beside a watering can and a tulip."
+},
+{
 "id": "chiikawa",
 "name": "Chiikawa",
 "description": "Chiikawa coloring pages include snacks, home activities, outdoor tasks, and scenes with Hachiware and Usagi. Printable designs show Chiikawa eating broccoli, enjoying an ice cream on a bench, carrying strawberries, and holding a donut. A birthday candle, a blanket at home, and a raincoat in a puddle introduce different everyday moments. Other pictures show Chiikawa drawing Hachiware, completing a jigsaw puzzle, studying for a weeding exam, and sharing ramen in Hachiware's cave."
@@ -1810,6 +1815,11 @@
 "description": "Pusheen Unicorn coloring pages feature printable fantasy scenes with flowing manes, curled tails, stars, hearts, and rainbow settings. Designs show the unicorn cat crossing a cloud bridge, sleeping on a crescent moon, hugging a star, or flying with feathered wings. Flower-braided hair, a fairy dress, a wand, and a hot air balloon provide different accessories and poses. Everyday activities such as drawing, drinking bubble tea, and relaxing in a cloud-shaped bathtub add playful variations to the celestial and garden scenes."
 },
 {
+"id": "rainbow",
+"name": "Rainbow",
+"description": "Rainbow coloring pages feature wide curved bands stretching from cloud to cloud. In the sailing scene, a smiling sun looks down on a tiny boat riding the waves."
+},
+{
 "id": "roblox",
 "name": "Roblox",
 "description": "Roblox coloring pages bring together printable avatars, game-inspired characters, costumes, and activities in block-built settings. Noob, Bacon Hair, Guest, and Builderman appear alongside robot, ninja, knight, samurai, zombie, and skeleton designs. Accessories include swords, shields, blueprints, hoods, helmets, and jack-o'-lanterns, with different clothing and roles shaping each avatar. Battle arenas, construction sites, castles, futuristic bases, dojos, city streets, and theme park scenes provide varied surroundings for individual poses, character groups, and adventures drawn from the gallery."
@@ -1883,6 +1893,16 @@
 "id": "seasons-winter",
 "name": "Winter",
 "description": "Winter coloring pages bring together snowy landscapes, outdoor activities, cold-weather animals, and warm indoor settings in printable outline drawings. Children build a snowman, make a snow angel, ride sleds, and try skiing, snowboarding, skating, hockey, snowshoeing, and ice fishing. Arctic foxes, hares, polar bears, penguins, seals, and woodland animals appear alongside cabins, a village, snow-covered trees, and a frozen lake. Mittens, hats, scarves, boots, coats, and sweaters add clothing subjects, while hot chocolate, a fireplace, a winter window, and a pinecone wreath complete the collection."
+},
+{
+"id": "soccer",
+"name": "Soccer",
+"description": "Soccer coloring pages feature the ball, trophies and players of the game known as football in the UK. A star decorates the two-handled cup behind a paneled soccer ball."
+},
+{
+"id": "soccer-cristiano-ronaldo",
+"name": "Cristiano Ronaldo",
+"description": "Cristiano Ronaldo coloring pages show the Portuguese soccer player in his match kit. In the front-facing portrait, a paneled ball sits just below the V-shaped collar of his jersey."
 },
 {
 "id": "sonic",
