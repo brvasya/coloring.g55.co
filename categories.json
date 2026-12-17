@@ -360,6 +360,11 @@
 "description": "Barbie Princess coloring pages combine royal portraits, palace celebrations, and characters from Barbie's fairy-tale stories. Printable designs show a tiara and embroidered gown, a throne with a scepter, a carriage outside palace gates, and a dance with Prince Ken. A wedding beneath a flower arch adds another ceremonial scene. Pictures of Princess Anneliese with Julian, Erika, and Serafina introduce library, village-square, and palace-window settings, placing specific character relationships alongside the broader collection of princess costumes."
 },
 {
+"id": "baseball",
+"name": "Baseball",
+"description": "Baseball coloring pages bring the details of the game into close view, from the stitches on a baseball to the leather laces of a glove and the grain of a wooden bat."
+},
+{
 "id": "batman",
 "name": "Batman",
 "description": "Batman coloring pages bring together different versions of the hero, his equipment, and encounters with allies and villains. Printable scenes include the Dark Knight on the Batpod, an armored confrontation with Superman, and an Arkham Knight investigation inside a factory. Batman Beyond introduces flight between Neo-Gotham skyscrapers, while an Animated Series encounter features Man-Bat in a laboratory. LEGO designs add the Batmobile, Scuttler, Robin, and a Phantom Zone projector, giving the collection distinct interpretations of Gotham adventures."
@@ -448,6 +453,11 @@
 "id": "calico-critters",
 "name": "Calico Critters",
 "description": "Calico Critters coloring pages feature the animal families also known as Sylvanian Families. Freya, the Chocolate Rabbit sister, wears a polka-dot dress beside a watering can and a tulip."
+},
+{
+"id": "care-bears",
+"name": "Care Bears",
+"description": "Care Bears coloring pages feature the bears and their distinctive belly badges. Cheer Bear has a rainbow on her tummy and a heart on each foot."
 },
 {
 "id": "chiikawa",
@@ -1593,6 +1603,11 @@
 "id": "ninja-turtles",
 "name": "Ninja Turtles",
 "description": "Ninja Turtles coloring pages feature the four turtles together, Michelangelo on a skateboard, and the team driving the Turtle Van. Printable designs include Master Splinter, April O’Neil, Casey Jones, Shredder, Bebop, and Rocksteady. Color a rooftop selfie from Mutant Mayhem, the 1987 turtles climbing out of a manhole, or a LEGO Leonardo minifigure. The collection also includes a bandana mask, a birthday scene, a Halloween pumpkin, and an Easter egg hunt."
+},
+{
+"id": "ninjas",
+"name": "Ninja",
+"description": "Ninja coloring pages show masked figures in action. Look for the tied headband, wrapped forearms and split-toe shoes on the ninja balancing on a curved roof."
 },
 {
 "id": "one-piece",
