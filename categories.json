@@ -40,6 +40,11 @@
 "description": "Fantasy coloring pages for adults feature imaginary creatures and buildings with intricate details. On a giant snail’s shell, curling waves spiral beneath a lighthouse with arched windows and tiny balconies."
 },
 {
+"id": "adult-flower",
+"name": "Flowers for Adults",
+"description": "Flower coloring pages for adults highlight the finer structures of a bloom. On the fuchsia branch, curling sepals sweep back from the petals, and long stamens hang below the flowers."
+},
+{
 "id": "adult-halloween",
 "name": "Halloween for Adults",
 "description": "Halloween coloring pages for adults combine spooky subjects with intricate decoration. Tiny roses and pointed arches frame an hourglass where a spider hangs above a grinning pumpkin."
@@ -485,9 +490,19 @@
 "description": "Jesus coloring pages for children include a portrait of the Good Shepherd with a lamb. The round halo and simple folds of the robe frame their faces, with a lily in the foreground."
 },
 {
+"id": "christian-lds",
+"name": "Latter-day Saint",
+"description": "Latter-day Saint coloring pages for kids feature familiar landmarks and symbols. A simple temple drawing shows the angel Moroni with a trumpet above three pointed towers."
+},
+{
 "id": "christian-preschool",
 "name": "Christian Preschool",
 "description": "Christian coloring pages for preschoolers use bold outlines and large spaces for crayons. A smiling fish carries a simple cross on its side, with three round bubbles above its mouth."
+},
+{
+"id": "christian-thanksgiving",
+"name": "Christian Thanksgiving",
+"description": "Christian Thanksgiving coloring pages pair symbols of faith with the autumn harvest. A wooden cross stands above a horn of plenty filled with fruit, a pumpkin and wheat."
 },
 {
 "id": "christmas",
