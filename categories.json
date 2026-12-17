@@ -20,9 +20,19 @@
 "description": "Animal coloring pages for adults combine wildlife portraits with botanical patterns. The stag design pairs sweeping antlers with tightly curled fern tips and small scales on the acorn caps."
 },
 {
+"id": "adult-christmas",
+"name": "Christmas for Adults",
+"description": "Christmas coloring pages for adults combine winter wildlife with holiday decorations. On the cardinal print, fine rows of feathers and evergreen needles surround a simple star ornament."
+},
+{
 "id": "adult-easy",
 "name": "Easy Adult",
 "description": "Easy coloring pages for adults feature simple arrangements with broad areas of open space. The tulip still life pairs gently curved stems with the sweeping stripes of a round pitcher."
+},
+{
+"id": "adult-thanksgiving",
+"name": "Thanksgiving for Adults",
+"description": "Thanksgiving coloring pages for adults feature seasonal tableware and harvest details. A turkey spreads its tail across a coffee pot decorated with bands of maple leaves, with pumpkin pie served alongside."
 },
 {
 "id": "adventure-time",
@@ -443,6 +453,11 @@
 "id": "christian",
 "name": "Christian",
 "description": "Christian coloring pages focus on symbols of faith, including the cross and the dove. In the printable design, the dove carries an olive branch beneath a fan of rays. The open center of the cross leaves room for a pattern of your own."
+},
+{
+"id": "christian-easter",
+"name": "Christian Easter",
+"description": "Christian Easter coloring pages explore symbols of the Resurrection. A resting lamb wears a halo beside a lily, and a cross rises above the forked banner behind it."
 },
 {
 "id": "christian-jesus",
