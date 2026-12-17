@@ -295,6 +295,11 @@
 "description": "Chainsaw Man coloring pages feature Denji, Pochita, Power, Makima, Aki Hayakawa, Reze, and the Public Safety Devil Hunters. Printable designs include hybrid forms, Denji hugging Pochita, Power holding Meowy, and Aki summoning the Fox Devil. Everyday scenes show Denji eating jam toast, Aki preparing coffee, and Kobeni sharing an ice cream break with the Violence Fiend. Reze Arc pages feature the telephone booth, festival fireworks, a choker pin, and the Bomb Devil form. Angel Devil, Beam, Katana Man, Princi, and other devils add wings, masks, blades, and distinct silhouettes to the collection."
 },
 {
+"id": "anime-cute",
+"name": "Cute Anime",
+"description": "Cute anime coloring pages feature chibi characters with rounded faces and playful poses. A boy in pajamas cuddles a star on a crescent moon, with fine lines in his tousled hair and broad spaces in the moon and pillow."
+},
+{
 "id": "anime-frieren",
 "name": "Frieren",
 "description": "Frieren coloring pages feature the elf mage, Fern, Stark, Himmel, Heiter, and Eisen from Frieren: Beyond Journey's End. Printable designs include flower magic, Zoltraak spells, a winter coat, a flower crown, and a chibi portrait on a travel trunk. Other scenes show Fern and Stark dancing, Himmel trying to pull the sword from the stone, and Stark confronting the solar dragon. Supporting characters include Flamme, Serie, Ubel, Denken, Kanne, Lawine, Aura, and Sense, with staffs, robes, spell effects, flowing hair, and open clothing sections to color."
@@ -493,6 +498,11 @@
 "id": "christian-easter",
 "name": "Christian Easter",
 "description": "Christian Easter coloring pages explore symbols of the Resurrection. A resting lamb wears a halo beside a lily, and a cross rises above the forked banner behind it."
+},
+{
+"id": "christian-fall",
+"name": "Christian Fall",
+"description": "Christian fall coloring pages pair symbols of faith with signs of autumn. A cross rises above a country church as maple leaves drift past the windows and pumpkins sit beside the front steps."
 },
 {
 "id": "christian-halloween",
