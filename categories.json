@@ -995,6 +995,11 @@
 "description": "Printable Food coloring pages combine meals and desserts with smiling food characters, animal-shaped treats, and character-themed snacks. Cat burgers, Cinnamoroll pastries, boba drinks, puddings, and chocolate-chip buns appear alongside pancakes, sushi, soup, and cookies. Some scenes arrange food on breakfast tables or restaurant counters, while others turn an individual dish into the main character. Tea sets, baking trays, stacked toppings, and playful faces give this collection a mix of food displays and imaginative snack designs."
 },
 {
+"id": "food-boba",
+"name": "Boba",
+"description": "Boba coloring pages feature bubble tea with wide straws and round tapioca pearls. In the strawberry tea drawing, a whole berry and a sliced one sit on opposite sides of a clear cup."
+},
+{
 "id": "food-cake",
 "name": "Cake",
 "description": "Cake coloring pages feature printable birthday, wedding, seasonal, and bakery designs, including cakes with expressive character faces. The selection ranges from layered rainbow cakes and single slices to bundt cakes, carrot cakes, and decorated celebration cakes. Candles, cherries, sprinkles, ribbons, fruit, and unicorn decorations distinguish the individual desserts. Kitchen counters, decorating stations, party tables, wrapped gifts, and holiday settings place the cakes in scenes that vary between preparation, display, and celebration."
@@ -1318,6 +1323,11 @@
 "id": "holiday-valentines-day",
 "name": "Valentine's Day",
 "description": "Valentine's Day coloring pages bring together heart designs, Cupid, flowers, and treats in printable pictures. Large hearts, a mosaic, and a floral mandala offer different patterns, while rose bouquets, love letters, and chocolate boxes feature ribbons, petals, and other details. Animal scenes show a puppy carrying an envelope, a kitten playing with a ribbon, and penguins sharing a heart. Other pages feature children making and exchanging Valentine cards, a heart-shaped hot air balloon, and holiday scenes with Bluey and Hello Kitty."
+},
+{
+"id": "jurassic-park",
+"name": "Jurassic Park",
+"description": "Jurassic Park coloring pages show the distinctive features of the film’s dinosaurs. The Dilophosaurus spreads its neck frill above a cluster of tropical leaves, revealing a row of teardrop markings on each side."
 },
 {
 "id": "k-pop",
