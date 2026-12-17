@@ -480,9 +480,19 @@
 "description": "Christian Christmas coloring pages feature traditions such as the Christingle. A candle stands in a ribbon-wrapped orange with four sticks of sweets and a sprig of holly."
 },
 {
+"id": "christian-cute",
+"name": "Cute Christian",
+"description": "Cute Christian coloring pages feature smiling animals and simple symbols of faith. A lamb wears a cross on its collar, with a butterfly just above its ears."
+},
+{
 "id": "christian-easter",
 "name": "Christian Easter",
 "description": "Christian Easter coloring pages explore symbols of the Resurrection. A resting lamb wears a halo beside a lily, and a cross rises above the forked banner behind it."
+},
+{
+"id": "christian-halloween",
+"name": "Christian Halloween",
+"description": "Christian Halloween coloring pages pair symbols of faith with familiar Halloween sights. A cross fills the front of a pumpkin beneath a flying bat and a crescent moon."
 },
 {
 "id": "christian-jesus",
