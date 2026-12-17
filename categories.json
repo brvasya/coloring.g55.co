@@ -225,6 +225,11 @@
 "description": "Farm animal coloring pages feature familiar faces from the barnyard. A calf and a chick share a spot by the fence, with broad patches on the calf and tiny toes on the chick to color."
 },
 {
+"id": "animals-flamingo",
+"name": "Flamingo",
+"description": "Flamingo coloring pages show the graceful curve of a long neck above a heavy, bent bill. Compare the adult bird with the little chick tucked beside it in the nest."
+},
+{
 "id": "animals-fox",
 "name": "Fox",
 "description": "Fox coloring pages combine woodland animals with fantasy and anime-inspired fox characters. Printable designs include a seated fox with its tail around its paws, a face portrait with pointed ears, and a sleeping fox beneath ferns. A cub peeking from a den and a mother nuzzling her kit add family scenes. Celestial foxes curled in a circle and a star-filled dance composition offer a different direction, while another picture focuses on a fluffy fox hugging its large tail."
@@ -280,9 +285,24 @@
 "description": "Parakeet coloring pages show the markings and shapes that distinguish these small parrots. The perched budgie has a curved beak, a striped head and long tail feathers that reach well below its branch."
 },
 {
+"id": "animals-parrot",
+"name": "Parrot",
+"description": "Parrot coloring pages highlight the shapes of a curved beak and long tail feathers. The flying macaw spreads its wings wide enough to see each row of feathers from shoulder to tip."
+},
+{
 "id": "animals-penguin",
 "name": "Penguin",
 "description": "Penguin coloring pages include fluffy chicks, winter sports, and Antarctic wildlife. A baby penguin hatches from a cracked egg, an emperor balances an egg on his feet, and a gentoo carries a pebble to its nest. Playful scenes show skiing, ice fishing, and hanging a Christmas ornament, while geometric triangles and a snowflake mandala add patterned designs."
+},
+{
+"id": "animals-reindeer",
+"name": "Reindeer",
+"description": "Reindeer coloring pages show the animal’s branching antlers, thick coat and split hooves. The grazing calf has small forks at the tips of its young antlers."
+},
+{
+"id": "animals-seahorse",
+"name": "Seahorse",
+"description": "Seahorse coloring pages follow the curve of a ridged back down to a spiral tail. Look for the fan-shaped fin and the little blade of seagrass inside the curl."
 },
 {
 "id": "animals-shark",
