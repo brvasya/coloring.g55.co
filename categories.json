@@ -295,6 +295,11 @@
 "description": "Parrot coloring pages highlight the shapes of a curved beak and long tail feathers. The flying macaw spreads its wings wide enough to see each row of feathers from shoulder to tip."
 },
 {
+"id": "animals-peacock",
+"name": "Peacock",
+"description": "Peacock coloring pages show how the eye patterns fit together when the train is folded. Three small crest feathers rise above the head, echoing the shapes at the ends of the long feathers."
+},
+{
 "id": "animals-penguin",
 "name": "Penguin",
 "description": "Penguin coloring pages include fluffy chicks, winter sports, and Antarctic wildlife. A baby penguin hatches from a cracked egg, an emperor balances an egg on his feet, and a gentoo carries a pebble to its nest. Playful scenes show skiing, ice fishing, and hanging a Christmas ornament, while geometric triangles and a snowflake mandala add patterned designs."
@@ -303,6 +308,11 @@
 "id": "animals-reindeer",
 "name": "Reindeer",
 "description": "Reindeer coloring pages show the animal’s branching antlers, thick coat and split hooves. The grazing calf has small forks at the tips of its young antlers."
+},
+{
+"id": "animals-rooster",
+"name": "Rooster",
+"description": "Rooster coloring pages show a scalloped comb above the beak and a wattle below it. The crowing rooster stretches its neck high, showing off the pointed feathers around its chest."
 },
 {
 "id": "animals-seahorse",
@@ -315,6 +325,11 @@
 "description": "Shark coloring pages range from simple outlines to ocean scenes with recognizable species. A great white breaches a wave, a striped tiger shark passes a sunken anchor, and a blacktip reef shark weaves through coral. Other printable pictures feature a saw shark with a toothed snout, a nurse shark resting beneath a rocky ledge, and a shark mandala filled with curling waves."
 },
 {
+"id": "animals-snow-leopard",
+"name": "Snow Leopard",
+"description": "Snow leopard coloring pages feature a thick coat marked with irregular spots. Follow the pattern from the small markings on the forehead to the larger shapes along the fluffy tail."
+},
+{
 "id": "animals-spring",
 "name": "Spring Animal",
 "description": "Spring animal coloring pages pair wildlife with fresh shoots and flowers. A young badger peers out of its burrow at a butterfly perched on a tulip."
@@ -323,6 +338,11 @@
 "id": "animals-tiger",
 "name": "Tiger",
 "description": "Tiger coloring pages include cub portraits and playful scenes with logs, flowers, leaves, and shallow water. These printable designs show a seated cub with its paws together, one chasing a butterfly, and another peeking from a hollow fallen trunk. Climbing and balancing compositions place the cub on a sloping tree or above a puddle. A reflection in a pond, a roll through fallen leaves, and a tentative paw in a pool give the collection several ways to depict exploration and movement."
+},
+{
+"id": "animals-toucan",
+"name": "Toucan",
+"description": "Toucan coloring pages draw attention to the size of the bird’s bill. Try one color for the curved tip and another for the broad section that stretches back to the face."
 },
 {
 "id": "animals-turkey",
@@ -1538,6 +1558,11 @@
 "id": "lego-ninjago",
 "name": "LEGO Ninjago",
 "description": "LEGO Ninjago coloring pages feature printable ninja portraits, team scenes and fantasy locations from the series. Lloyd, Kai, Jay, Zane, Cole and Nya appear with swords, nunchucks, shurikens, a scythe and elemental powers, while Master Wu and Lord Garmadon add other recognizable figures. Dragons and group designs sit alongside scenes in places such as the Temple of Airjitzu, monastery training grounds and Shintaro Palace. The gallery combines individual minifigure subjects with shared adventures across temples, marketplaces and other named Ninjago settings."
+},
+{
+"id": "lighthouse",
+"name": "Lighthouse",
+"description": "Lighthouse coloring pages bring the details of a coastal tower into view. Look up from the rocks at the water’s edge to find the balcony, the lantern room and a beam of light."
 },
 {
 "id": "mandala",
