@@ -1965,6 +1965,11 @@
 "description": "Summer coloring pages bring together beach scenes, frozen treats, water activities, and outdoor adventures in printable outline drawings. Sandcastles, seashells, palm trees, beach toys, and a lighthouse appear alongside swimming, surfing, snorkeling, sailing, and kayaking. Children fly a kite, ride a bicycle, toss water balloons, and roast marshmallows, while picnic food and a barbecue add familiar summer subjects. Flowers, insects, a hammock, a coastal road trip, and a summer mandala complete the collection, with broad white areas and clear outlines throughout."
 },
 {
+"id": "seasons-wind",
+"name": "Wind",
+"description": "Wind coloring pages show the movement of air through the things it carries. Follow the long curves from a puffed-up cloud to see how a gust sends leaves spinning in different directions."
+},
+{
 "id": "seasons-winter",
 "name": "Winter",
 "description": "Winter coloring pages bring together snowy landscapes, outdoor activities, cold-weather animals, and warm indoor settings in printable outline drawings. Children build a snowman, make a snow angel, ride sleds, and try skiing, snowboarding, skating, hockey, snowshoeing, and ice fishing. Arctic foxes, hares, polar bears, penguins, seals, and woodland animals appear alongside cabins, a village, snow-covered trees, and a frozen lake. Mittens, hats, scarves, boots, coats, and sweaters add clothing subjects, while hot chocolate, a fireplace, a winter window, and a pinecone wreath complete the collection."
@@ -2073,6 +2078,11 @@
 "id": "spongebob-squidward",
 "name": "Squidward",
 "description": "Squidward coloring pages collect printable clarinet performances, restaurant work, portraits, and artistic pursuits. His crossed-arm pose, Moai house, mirror reflection, and first taste of a Krabby Patty provide recognizable character moments. Other designs show the Bold and Brash painting, a statue of Mr. Krabs, a curly wig, and the Captain Magma costume. Taking orders, carrying food, and sweeping the Krusty Krab appear beside journeys through coral reefs, museums, cinemas, and other underwater settings."
+},
+{
+"id": "sprunki",
+"name": "Sprunki",
+"description": "Sprunki coloring pages feature characters from the music game. Oren wears oversized headphones between two round-tipped antennae, with single and paired notes floating around him."
 },
 {
 "id": "squishmallows",
