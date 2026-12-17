@@ -15,6 +15,11 @@
 "description": "Advanced coloring pages for adults feature intricate patterns with small sections for fine pencils. On the hot air balloon, curling stems follow the curved panels, and a scalloped garland crosses the floral design."
 },
 {
+"id": "adult-animal",
+"name": "Adult Animal",
+"description": "Animal coloring pages for adults combine wildlife portraits with botanical patterns. The stag design pairs sweeping antlers with tightly curled fern tips and small scales on the acorn caps."
+},
+{
 "id": "adult-easy",
 "name": "Easy Adult",
 "description": "Easy coloring pages for adults feature simple arrangements with broad areas of open space. The tulip still life pairs gently curved stems with the sweeping stripes of a round pitcher."
@@ -175,6 +180,11 @@
 "description": "Elephant coloring pages follow calves, adults, and herds through feeding, bathing, and travel scenes. Printable designs include a seated baby with a curled trunk, a mother nuzzling her calf, and a herd crossing shallow river water. Different feeding pictures place elephants beneath a baobab tree, gathering fallen rainforest fruit, or eating bamboo. Watering-hole and bathing compositions bring trunks and spraying water into focus, giving the collection both close family interactions and wider scenes with plants and landscape features."
 },
 {
+"id": "animals-farm",
+"name": "Farm Animal",
+"description": "Farm animal coloring pages feature familiar faces from the barnyard. A calf and a chick share a spot by the fence, with broad patches on the calf and tiny toes on the chick to color."
+},
+{
 "id": "animals-fox",
 "name": "Fox",
 "description": "Fox coloring pages combine woodland animals with fantasy and anime-inspired fox characters. Printable designs include a seated fox with its tail around its paws, a face portrait with pointed ears, and a sleeping fox beneath ferns. A cub peeking from a den and a mother nuzzling her kit add family scenes. Celestial foxes curled in a circle and a star-filled dance composition offer a different direction, while another picture focuses on a fluffy fox hugging its large tail."
@@ -225,6 +235,11 @@
 "description": "Turtle coloring pages feature hatchlings, pond turtles, and sea turtles in printable designs. A painted turtle basks on a log, a red-eared slider climbs onto a rock, and an eastern box turtle walks through oak leaves. Other pages show baby sea turtles crawling toward the waves, an overhead turtle shell pattern, and a sea turtle life cycle from egg to adult."
 },
 {
+"id": "animals-zoo",
+"name": "Zoo Animal",
+"description": "Zoo animal coloring pages pair animals with distinctive markings. A giraffe and a zebra meet above a stone wall, with wide spots and narrow stripes to color side by side."
+},
+{
 "id": "anime",
 "name": "Anime",
 "description": "Anime coloring pages bring together original characters, chibi portraits, and familiar faces from anime series and films. The printable designs range from a girl eating ramen and friends in festival yukata to a masked ninja, a mecha robot, and a dragon rider. Sports scenes follow volleyball players from Haikyuu and soccer players from Blue Lock. Other pages feature Anya and Bond from Spy x Family, Sailor Moon with Luna, Chihiro on the train in Spirited Away, and Kiki flying with Jiji."
@@ -238,6 +253,11 @@
 "id": "anime-frieren",
 "name": "Frieren",
 "description": "Frieren coloring pages feature the elf mage, Fern, Stark, Himmel, Heiter, and Eisen from Frieren: Beyond Journey's End. Printable designs include flower magic, Zoltraak spells, a winter coat, a flower crown, and a chibi portrait on a travel trunk. Other scenes show Fern and Stark dancing, Himmel trying to pull the sword from the stone, and Stark confronting the solar dragon. Supporting characters include Flamme, Serie, Ubel, Denken, Kanne, Lawine, Aura, and Sense, with staffs, robes, spell effects, flowing hair, and open clothing sections to color."
+},
+{
+"id": "anime-girl",
+"name": "Anime Girl",
+"description": "Anime girl coloring pages focus on expressive faces, hairstyles and outfits. In this portrait, a daisy on a beret echoes the rounded bows at the ends of two braids."
 },
 {
 "id": "anime-jujutsu-kaisen",
