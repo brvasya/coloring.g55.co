@@ -870,6 +870,11 @@
 "description": "Easy animal coloring pages use bold outlines and broad spaces for beginners. The smiling snail has a single spiral on its shell and a long leaf with just one curved vein."
 },
 {
+"id": "easy-bold",
+"name": "Bold and Easy",
+"description": "Bold and easy coloring pages use thick outlines and large shapes with plenty of room for crayons. The gumball machine has seven round candies, a broad base and a heart on its dispenser flap."
+},
+{
 "id": "easy-cool",
 "name": "Cool and Easy",
 "description": "Cool and easy coloring pages pair bold shapes with playful accessories. A pineapple wears oversized sunglasses and headphones, with a lightning bolt on each side of its spiky leaves."
@@ -2168,6 +2173,11 @@
 "id": "vehicles-monster-truck",
 "name": "Monster Truck",
 "description": "Monster truck coloring pages place the vehicle in printable road scenes and a jump between dirt ramps. Other designs move through a barnyard, shipping port, factory, tunnel, downtown streets, mountain roads, and snowy routes. Railway stations, a car wash, and a repair garage add further settings to the collection."
+},
+{
+"id": "vehicles-racing",
+"name": "Car Racing",
+"description": "Car racing coloring pages follow drivers around the track. Two open-wheel cars round a bend between striped curbs, with wide wings, exposed tires and helmeted drivers visible from the front."
 },
 {
 "id": "vehicles-train",
