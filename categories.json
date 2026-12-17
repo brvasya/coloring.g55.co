@@ -830,6 +830,11 @@
 "description": "Velociraptor coloring pages feature printable alert poses, river crossings, resting scenes, and small-animal encounters. Designs show raised sickle claws, a roar from a ridge, a sleeping dinosaur, and careful movement over a fallen tree trunk. Sand, rocks, streams, burrows, and overhangs distinguish the settings around the character. A mounted skeleton provides a museum subject, while snowy-hill scenes add an imagined environment, creating a gallery that includes both dinosaur-focused studies and varied narrative arrangements."
 },
 {
+"id": "dora-the-explorer",
+"name": "Dora the Explorer",
+"description": "Dora the Explorer coloring pages follow Dora on outdoor adventures with her backpack. A butterfly hovers just above her bangs as she pauses to watch it."
+},
+{
 "id": "doraemon",
 "name": "Doraemon",
 "description": "Doraemon coloring pages feature printable scenes with gadgets, snacks, friends, and everyday routines. Designs show the bell collar and four-dimensional pocket, dorayaki at a low table, a startled reaction to a mouse, and sleep inside Nobita's closet. Nobita, Dorami, Shizuka, Gian, and Suneo appear through hugs, music practice, shared food, and neighborhood encounters. Bedroom, living-room, and vacant-lot scenes sit alongside imaginative locations, allowing the gallery to mix familiar household moments with the unusual situations associated with Doraemon's adventures."
@@ -913,6 +918,11 @@
 "id": "dragon-realistic",
 "name": "Realistic Dragon",
 "description": "Realistic Dragon coloring pages feature printable studies of dragon forms, movement, and fantasy environments. Head portraits identify horns, facial scales, and a spiked neck frill, while full-body subjects include a four-legged winged dragon, a wingless drake, a wyvern, and a flying serpent. Other designs show fishing, drinking, cliff climbing, and landing among castle ruins. Crystal spines, lava fields, storm lightning, paired heads, and skeletal forms introduce additional creature subjects, with scenes set among quartz formations, sea cliffs, bridges, and ancient tombs."
+},
+{
+"id": "earth",
+"name": "Earth",
+"description": "Earth coloring pages show the shapes of continents and islands against wide stretches of ocean. This view of the Americas includes Greenland near the top of the globe and a crescent moon overhead."
 },
 {
 "id": "easy",
@@ -2268,6 +2278,11 @@
 "id": "totoro-soot-sprites",
 "name": "Soot Sprite",
 "description": "Soot Sprite coloring pages feature the round creatures in printable candy scenes, coal-carrying tasks, and woodland encounters. Star-shaped konpeito sweets appear in jars, between coal lumps, and shared between friends. Boiler-room designs include Kamaji's furnace, Chihiro lifting coal, and sprites gathering around her. Other scenes place the creatures near Small Totoro, Mei, a leafy tunnel, roadside Jizo statues, and sleeping Totoro, bringing together household corners, work areas, and forest settings."
+},
+{
+"id": "transformers",
+"name": "Transformers",
+"description": "Transformers coloring pages show how vehicle parts fit into a robot’s body. Look for the truck windows on Optimus Prime’s chest and the exhaust stacks beside his shoulders."
 },
 {
 "id": "undertale",
