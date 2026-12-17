@@ -210,6 +210,11 @@
 "description": "Dog coloring pages feature puppies resting, playing, and spending time with other dogs, alongside imaginative character designs. Printable pictures include a puppy beside a food bowl, one sleeping on a folded blanket, and another chewing a bone on a rug. Baskets, collars, and rope toys provide different objects across the scenes. A mother resting with her puppies adds a family group, while a glasses-wearing dog reading a document and an anime dog character bring a playful contrast to the pet-focused pictures."
 },
 {
+"id": "animals-eagle",
+"name": "Eagle",
+"description": "Eagle coloring pages give a close look at a bird of prey. Follow the curve of the hooked beak, then trace the layers of feathers from the shoulder to the wingtip."
+},
+{
 "id": "animals-elephant",
 "name": "Elephant",
 "description": "Elephant coloring pages follow calves, adults, and herds through feeding, bathing, and travel scenes. Printable designs include a seated baby with a curled trunk, a mother nuzzling her calf, and a herd crossing shallow river water. Different feeding pictures place elephants beneath a baobab tree, gathering fallen rainforest fruit, or eating bamboo. Watering-hole and bathing compositions bring trunks and spraying water into focus, giving the collection both close family interactions and wider scenes with plants and landscape features."
@@ -233,6 +238,11 @@
 "id": "animals-horse",
 "name": "Horse",
 "description": "Horse coloring pages show grazing, running, bathing, and stable life across a variety of outdoor settings. Printable scenes include a horse beside a pasture fence, one galloping along the beach, and another drinking beneath a willow by a stream. A sandy paddock, an open corral, and a hay-filled stable introduce different places to focus on the animal's pose. Weather changes appear in a horse sheltering under an oak during rain and another wearing a winter blanket in a snowy field."
+},
+{
+"id": "animals-hummingbird",
+"name": "Hummingbird",
+"description": "Hummingbird coloring pages show the bird’s long, slender bill and the spread of its wings in flight. The nest below gives a sense of how small the eggs are beside the bird."
 },
 {
 "id": "animals-jaguar",
@@ -985,6 +995,16 @@
 "description": "Easy Flower coloring pages use bold outlines and large petals, leaves, and stems. The printable collection includes simple tulips, sunflowers, daisies, daffodils, and rosebuds, along with flowers growing in a watering can, a rain boot, and a teacup. Other designs show a ladybug on a daisy, a snail on a tulip stem, and a flower growing from seed in three stages. A simple mandala and heart-shaped petals add patterns with broad spaces to color."
 },
 {
+"id": "flower-sunflower",
+"name": "Sunflower",
+"description": "Sunflower coloring pages pair the broad petals of a fully open flower with the tightly folded shapes of a bud. Small seed outlines leave room to add a pattern of your own."
+},
+{
+"id": "flower-tulip",
+"name": "Tulip",
+"description": "Tulip coloring pages show how a flower grows from a bulb. Follow the stem up between the long leaves to the cupped petals, or color the fine roots below the bulb."
+},
+{
 "id": "fnaf",
 "name": "FNAF",
 "description": "FNAF coloring pages bring together printable character scenes featuring Freddy Fazbear, Bonnie, Chica, Foxy, and other Five Nights at Freddy's figures. Pizzeria activities include carrying pizza boxes, decorating cupcakes, handing out arcade tokens, and preparing birthday parties. Performance designs feature guitars, microphones, stage lights, and Pizzaplex locations such as Bonnie Bowl and the food court. Plush characters and character pairings appear alongside individual animatronic scenes, giving the collection a mix of restaurant moments, music, costumes, and party settings."
@@ -1643,6 +1663,11 @@
 "id": "moomin-snufkin",
 "name": "Snufkin",
 "description": "Snufkin coloring pages feature printable music, fishing and travel scenes around Moominvalley and beyond. His harmonica, feathered hat, tent and backpack appear in pictures of riverside camping, autumn departures and meetings with Moomintroll. Cooking soup, collecting firewood and washing a saucepan give other designs a focus on life outdoors. Raft journeys, mountain climbs, magical discoveries and encounters with Teety-woo or Little My extend the selection into adventures, pairing quiet solitary moments with shared journeys and character meetings."
+},
+{
+"id": "mountain",
+"name": "Mountain",
+"description": "Mountain coloring pages feature steep ridges and snowy summits. In the lake scene, try matching each patch of snow on the mountain to its reflection in the water."
 },
 {
 "id": "my-little-pony",
