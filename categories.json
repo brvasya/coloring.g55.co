@@ -1240,6 +1240,11 @@
 "description": "Gorilla Tag coloring pages feature the long-armed Monkes from the VR game. A banana peel hat gives this forest avatar a curved outline above its angular face and broad shoulders."
 },
 {
+"id": "grand-canyon",
+"name": "Grand Canyon",
+"description": "Grand Canyon coloring pages show the layers of rock along the Colorado River. Follow one band across a cliff face, then look for the same band on the other side of the canyon."
+},
+{
 "id": "gta-6",
 "name": "GTA 6",
 "description": "GTA 6 coloring pages feature Lucia Caminos, Jason Duval, and the streets and waterways of Leonida from Grand Theft Auto VI. Printable scenes include the towering VICE sign, the Art Deco entrance of the Ocean View Hotel, and an illustrated map of Leonida. Vehicle pages range from the Grotti Cheetah ’95 to the Dinka Enduro dirt bike. Wildlife drawings show flamingos lifting off over the wetlands and dolphins surfacing beside the Squalo speedboat."
@@ -2350,6 +2355,11 @@
 "description": "Superman coloring pages cover printable flying poses, Metropolis adventures, Clark Kent's reporting, and scenes with friends and family. The gallery includes the S-shield emblem, a suit-opening transformation, the Daily Planet desk, and a flight above the newspaper's globe. Lois Lane, Jimmy Olsen, Krypto, Supergirl, and young Jon Kent appear in companion scenes. Farm activities, rescues, a movie-suit moon portrait, and chibi designs offer different views of Superman's life and powers."
 },
 {
+"id": "taj-mahal",
+"name": "Taj Mahal",
+"description": "Taj Mahal coloring pages highlight the symmetry of the monument in Agra. Start at the central dome and work outward, matching the colors of the smaller domes, arches and minarets on either side."
+},
+{
 "id": "totoro",
 "name": "Totoro",
 "description": "Totoro coloring pages follow the forest spirit, Mei, Satsuki, Catbus, and the smaller Totoros through printable encounters and countryside scenes. Umbrellas, leaf-wrapped seeds, acorns, camphor roots, and the rainy bus stop recur across the designs. Mei discovers Totoro's woodland hollow, while other scenes show garden dances, tree growing, Catbus journeys, and requests for help finding her. Forest plants, vegetable gardens, tree branches, and quiet resting poses complement the larger group arrangements."
@@ -2483,6 +2493,11 @@
 "id": "waterfall",
 "name": "Waterfall",
 "description": "Waterfall coloring pages trace the path of falling water from the cliff top to the pool below. The broad streams leave space to blend colors, with smaller patches of foam to pick out along the way."
+},
+{
+"id": "windmill",
+"name": "Windmill",
+"description": "Windmill coloring pages pair the sweeping shape of the sails with the small squares of their latticework. Try repeating a pattern on all four sails or giving each one a different color."
 },
 {
 "id": "winx-club",
