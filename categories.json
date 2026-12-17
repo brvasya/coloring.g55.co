@@ -300,6 +300,11 @@
 "description": "Anime coloring pages bring together original characters, chibi portraits, and familiar faces from anime series and films. The printable designs range from a girl eating ramen and friends in festival yukata to a masked ninja, a mecha robot, and a dragon rider. Sports scenes follow volleyball players from Haikyuu and soccer players from Blue Lock. Other pages feature Anya and Bond from Spy x Family, Sailor Moon with Luna, Chihiro on the train in Spirited Away, and Kiki flying with Jiji."
 },
 {
+"id": "anime-bleach",
+"name": "Bleach",
+"description": "Bleach coloring pages feature characters from the anime. In the portrait of Ichigo Kurosaki, the wrapped grip of his sword angles up behind the sharp spikes of his hair."
+},
+{
 "id": "anime-chainsaw-man",
 "name": "Chainsaw Man",
 "description": "Chainsaw Man coloring pages feature Denji, Pochita, Power, Makima, Aki Hayakawa, Reze, and the Public Safety Devil Hunters. Printable designs include hybrid forms, Denji hugging Pochita, Power holding Meowy, and Aki summoning the Fox Devil. Everyday scenes show Denji eating jam toast, Aki preparing coffee, and Kobeni sharing an ice cream break with the Violence Fiend. Reze Arc pages feature the telephone booth, festival fireworks, a choker pin, and the Bomb Devil form. Angel Devil, Beam, Katana Man, Princi, and other devils add wings, masks, blades, and distinct silhouettes to the collection."
@@ -933,6 +938,11 @@
 "id": "fairy",
 "name": "Fairy",
 "description": "Fairy coloring pages follow tiny winged characters through a moonlit garden. One fairy leans in to greet a frog perched on a leaf. Another looks across a wooden footbridge toward a mushroom house with a lantern by the door. The close-up scene has large wing panels and toadstool spots to color, while the cottage scene includes smaller details in the window box, bridge railings and flower crown."
+},
+{
+"id": "fallout",
+"name": "Fallout",
+"description": "Fallout coloring pages focus on the equipment found in the wasteland. The power armor portrait pairs broad shoulder plates with smaller mechanical details around the helmet and collar."
 },
 {
 "id": "flags",
@@ -1918,6 +1928,11 @@
 "id": "roblox-dandys-world",
 "name": "Dandy's World",
 "description": "Dandy's World coloring pages feature printable portraits of Dandy and the Toons, along with group scenes near the Gardenview elevator. Astro's blanket, Pebble's rock body, Sprout's strawberry head, Goob's mismatched hands, and Scraps' paper cat features distinguish the character designs. Other subjects include Cosmo, Poppy, Boxten, Glisten, Gigi, Connie, Rodger, Looey, and Coal. Music-box parts, bows, costumes, scarves, balloon shapes, and ghostly tails provide a varied set of accessories and forms across the individual character studies."
+},
+{
+"id": "roblox-forsaken",
+"name": "Forsaken",
+"description": "Forsaken coloring pages feature survivors and their alternate outfits from the Roblox game. The Burger skin gives 007n7 a hat stacked with layers of lettuce and cheese and a matching burger on his shirt."
 },
 {
 "id": "roblox-girl",
