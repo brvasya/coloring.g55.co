@@ -1,2 +1,7 @@
 RewriteEngine On
 ErrorDocument 404 /
+
+<FilesMatch "\.png$">
+    Header onsuccess unset Cross-Origin-Resource-Policy
+    Header always set Cross-Origin-Resource-Policy "cross-origin"
+</FilesMatch>
