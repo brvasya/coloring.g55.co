@@ -220,6 +220,11 @@
 "description": "Dog coloring pages feature puppies resting, playing, and spending time with other dogs, alongside imaginative character designs. Printable pictures include a puppy beside a food bowl, one sleeping on a folded blanket, and another chewing a bone on a rug. Baskets, collars, and rope toys provide different objects across the scenes. A mother resting with her puppies adds a family group, while a glasses-wearing dog reading a document and an anime dog character bring a playful contrast to the pet-focused pictures."
 },
 {
+"id": "animals-dolphin",
+"name": "Dolphin",
+"description": "Dolphin coloring pages show a dolphin diving toward branching coral, a smiling calf beneath a heart-shaped bubble, and a dolphin peeking above the waves. The easy design has just a few wide shapes, while the underwater scenes add details such as tail flukes and bubbles."
+},
+{
 "id": "animals-eagle",
 "name": "Eagle",
 "description": "Eagle coloring pages give a close look at a bird of prey. Follow the curve of the hooked beak, then trace the layers of feathers from the shoulder to the wingtip."
@@ -2478,6 +2483,11 @@
 "id": "vehicles-car",
 "name": "Car",
 "description": "Car coloring pages feature printable everyday vehicles, classic models, performance cars, taxis, and off-road adventures. A hatchback on a city street, a police car by its station, and a limousine outside a hotel introduce familiar road scenes. Other designs focus on a lowrider's hydraulic suspension, a hot rod's exposed engine, drifting, rally racing, and an electric charging stop. Named cars such as the Lamborghini Aventador and Ferrari F40 sit alongside convertibles, stock cars, and a rocky Jeep trail."
+},
+{
+"id": "vehicles-fire-truck",
+"name": "Fire Truck",
+"description": "Fire truck coloring pages give a close look at firefighting equipment. The front view shows a roof cannon spraying water above the light bar. Broad windshield panels leave plenty of space for color, with smaller sections in the grille, headlights, and tire treads."
 },
 {
 "id": "vehicles-hot-air-balloon",
