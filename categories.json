@@ -785,9 +785,19 @@
 "description": "Easy animal coloring pages use bold outlines and broad spaces for beginners. The smiling snail has a single spiral on its shell and a long leaf with just one curved vein."
 },
 {
+"id": "easy-cool",
+"name": "Cool and Easy",
+"description": "Cool and easy coloring pages pair bold shapes with playful accessories. A pineapple wears oversized sunglasses and headphones, with a lightning bolt on each side of its spiky leaves."
+},
+{
 "id": "easy-preschool",
 "name": "Easy Preschool",
 "description": "Easy preschool coloring pages use bold outlines and large shapes. The printable pictures include a school bus, an open box of crayons, a playground slide, and a child washing their hands. Letters A, B, C, and S appear beside familiar objects, while numbers one through three are paired with groups to count. Farm animals, weather pictures, and a robot made of basic shapes round out the collection."
+},
+{
+"id": "easy-valentines-day",
+"name": "Easy Valentine's Day",
+"description": "Easy Valentine's Day coloring pages feature big hearts and simple outlines. A smiling whale sends three hearts up in a fountain, with a fourth just above its flipper."
 },
 {
 "id": "fairy",
