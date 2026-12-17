@@ -85,6 +85,11 @@
 "description": "Princess Bubblegum coloring pages feature royal outfits, Candy Kingdom encounters, and scientific experiments from Adventure Time. The printable scenes include her crowned portrait, a throne beside Peppermint Butler, and the Gumball Guardians outside the castle gates. Laboratory pictures place her at a microscope or working with Finn, while other designs show the pair protecting the castle from candy zombies. Tea on giant marshmallows and a box of royal tarts provide lighter scenes alongside the palace and science subjects."
 },
 {
+"id": "aesthetic",
+"name": "Aesthetic",
+"description": "Aesthetic coloring pages explore decorative styles through everyday objects. A retro record sleeve pairs a sunburst and rolling hills with two daisies, while a crescent moon fills the label above."
+},
+{
 "id": "alice-in-wonderland",
 "name": "Alice in Wonderland",
 "description": "Alice in Wonderland coloring pages begin with Alice's journey from the riverbank into a world of unusual doors and changing sizes. Printable scenes show her making a flower crown for Dinah, following the White Rabbit, and falling past bookshelves and framed pictures. The Hall of Doors introduces a tiny key, a glass table, and a conversation with the Doorknob. The Drink Me bottle and Eat Me cake add further story objects to scenes around the small garden doorway."
@@ -258,6 +263,11 @@
 "id": "animals-panda",
 "name": "Panda",
 "description": "Panda coloring pages leave the round ears, eye patches and paws open for coloring. In the giant panda family portrait, a cub nestles between two large paws beside a stalk of bamboo."
+},
+{
+"id": "animals-parakeet",
+"name": "Parakeet",
+"description": "Parakeet coloring pages show the markings and shapes that distinguish these small parrots. The perched budgie has a curved beak, a striped head and long tail feathers that reach well below its branch."
 },
 {
 "id": "animals-penguin",
@@ -1343,6 +1353,11 @@
 "id": "k-pop",
 "name": "K-Pop",
 "description": "K-Pop coloring pages feature the performers and fan accessories seen at Korean pop concerts. A singer wears a headset microphone and a varsity jacket with a star patch. Two heart-shaped light sticks frame her high-top sneakers."
+},
+{
+"id": "kindness",
+"name": "Kindness",
+"description": "Kindness coloring pages show small ways to care for others. In a rainy scene, a girl kneels beside a puppy and holds her umbrella wide enough to shelter them both."
 },
 {
 "id": "kirby",
