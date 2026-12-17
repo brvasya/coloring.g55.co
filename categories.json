@@ -20,6 +20,11 @@
 "description": "Animal coloring pages for adults combine wildlife portraits with botanical patterns. The stag design pairs sweeping antlers with tightly curled fern tips and small scales on the acorn caps."
 },
 {
+"id": "adult-christian",
+"name": "Christian for Adults",
+"description": "Christian coloring pages for adults pair familiar symbols of faith with fine decorative patterns. A communion chalice features curling vines around a cross and small leaves along the rim."
+},
+{
 "id": "adult-christmas",
 "name": "Christmas for Adults",
 "description": "Christmas coloring pages for adults combine winter wildlife with holiday decorations. On the cardinal print, fine rows of feathers and evergreen needles surround a simple star ornament."
@@ -28,6 +33,16 @@
 "id": "adult-easy",
 "name": "Easy Adult",
 "description": "Easy coloring pages for adults feature simple arrangements with broad areas of open space. The tulip still life pairs gently curved stems with the sweeping stripes of a round pitcher."
+},
+{
+"id": "adult-fantasy",
+"name": "Fantasy for Adults",
+"description": "Fantasy coloring pages for adults feature imaginary creatures and buildings with intricate details. On a giant snail’s shell, curling waves spiral beneath a lighthouse with arched windows and tiny balconies."
+},
+{
+"id": "adult-halloween",
+"name": "Halloween for Adults",
+"description": "Halloween coloring pages for adults combine spooky subjects with intricate decoration. Tiny roses and pointed arches frame an hourglass where a spider hangs above a grinning pumpkin."
 },
 {
 "id": "adult-thanksgiving",
@@ -455,6 +470,11 @@
 "description": "Christian coloring pages focus on symbols of faith, including the cross and the dove. In the printable design, the dove carries an olive branch beneath a fan of rays. The open center of the cross leaves room for a pattern of your own."
 },
 {
+"id": "christian-christmas",
+"name": "Christian Christmas",
+"description": "Christian Christmas coloring pages feature traditions such as the Christingle. A candle stands in a ribbon-wrapped orange with four sticks of sweets and a sprig of holly."
+},
+{
 "id": "christian-easter",
 "name": "Christian Easter",
 "description": "Christian Easter coloring pages explore symbols of the Resurrection. A resting lamb wears a halo beside a lily, and a cross rises above the forked banner behind it."
@@ -463,6 +483,11 @@
 "id": "christian-jesus",
 "name": "Jesus",
 "description": "Jesus coloring pages for children include a portrait of the Good Shepherd with a lamb. The round halo and simple folds of the robe frame their faces, with a lily in the foreground."
+},
+{
+"id": "christian-preschool",
+"name": "Christian Preschool",
+"description": "Christian coloring pages for preschoolers use bold outlines and large spaces for crayons. A smiling fish carries a simple cross on its side, with three round bubbles above its mouth."
 },
 {
 "id": "christmas",
