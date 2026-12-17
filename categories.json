@@ -1980,6 +1980,11 @@
 "description": "March coloring pages explore the change from winter to spring. A lion under a rain cloud and a lamb in the sunshine illustrate the saying about March coming in like a lion and going out like a lamb."
 },
 {
+"id": "seasons-november",
+"name": "November",
+"description": "November coloring pages bring together late autumn weather and Thanksgiving traditions. Two maple leaves fall around a turkey bundled in a striped scarf beside a slice of pie."
+},
+{
 "id": "seasons-snowflakes",
 "name": "Snowflakes",
 "description": "These printable coloring pages feature snowflakes with wide points, rounded tips, heart-shaped ends, and playful faces. Detailed designs include fernlike ice crystals, repeating geometric patterns, a concentric snowflake mandala, and an arched stained glass window. Winter scenes show a child catching snowflakes and a snowman watching them fall. Christmas designs include a faceted ornament hanging from a pine branch and a snowflake tipped with holly leaves."
@@ -2013,6 +2018,11 @@
 "id": "soccer-cristiano-ronaldo",
 "name": "Cristiano Ronaldo",
 "description": "Cristiano Ronaldo coloring pages show the Portuguese soccer player in his match kit. In the front-facing portrait, a paneled ball sits just below the V-shaped collar of his jersey."
+},
+{
+"id": "softball",
+"name": "Softball",
+"description": "Softball coloring pages feature equipment from the diamond. The batting helmet has a curved brim and a face guard, with a stitched softball resting in the grass in front."
 },
 {
 "id": "sonic",
