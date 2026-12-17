@@ -1365,6 +1365,11 @@
 "description": "Valentine's Day coloring pages bring together heart designs, Cupid, flowers, and treats in printable pictures. Large hearts, a mosaic, and a floral mandala offer different patterns, while rose bouquets, love letters, and chocolate boxes feature ribbons, petals, and other details. Animal scenes show a puppy carrying an envelope, a kitten playing with a ribbon, and penguins sharing a heart. Other pages feature children making and exchanging Valentine cards, a heart-shaped hot air balloon, and holiday scenes with Bluey and Hello Kitty."
 },
 {
+"id": "i-spy",
+"name": "I Spy",
+"description": "I Spy coloring pages pair a picture search with a scene to color. In the underwater puzzle, look for three smiling starfish among the seaweed, coral and shells around a swimming turtle."
+},
+{
 "id": "jurassic-park",
 "name": "Jurassic Park",
 "description": "Jurassic Park coloring pages show the distinctive features of the film’s dinosaurs. The Dilophosaurus spreads its neck frill above a cluster of tropical leaves, revealing a row of teardrop markings on each side."
@@ -2193,6 +2198,11 @@
 "id": "stitch-halloween",
 "name": "Stitch Halloween",
 "description": "Stitch Halloween coloring pages show Stitch dressing up, collecting treats, and trying on a monster mask. The collection includes a skeleton jumpsuit, a devil costume with a pitchfork, and a furry werewolf hood beneath a full moon. Another scene follows Stitch to a doorbell with a pumpkin candy bucket, while an oval mirror reveals his Halloween mask in a separate design. Bold outlines divide the costumes, pumpkins, moon shapes, and small background details into printable coloring areas."
+},
+{
+"id": "stranger-things",
+"name": "Stranger Things",
+"description": "Stranger Things coloring pages bring the creatures of the Upside Down into view. The Demogorgon opens its five tooth-lined petals in a forest clearing, with small evergreens in the distance."
 },
 {
 "id": "strawberry-shortcake",
