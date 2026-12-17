@@ -255,6 +255,11 @@
 "description": "Owl coloring pages include young owls, nesting families, and different species in woodland, farm, and tundra scenes. Printable pictures show a baby on a mossy stump, an owl hatching inside a hollow tree, and two owlets looking from a nest box. Family interactions include sheltering chicks from rain and watching a young owl hop between branches. A sleeping owl in a willow, a barn owl emerging from a hayloft, and a snowy owl on a tundra rock broaden the settings."
 },
 {
+"id": "animals-panda",
+"name": "Panda",
+"description": "Panda coloring pages leave the round ears, eye patches and paws open for coloring. In the giant panda family portrait, a cub nestles between two large paws beside a stalk of bamboo."
+},
+{
 "id": "animals-penguin",
 "name": "Penguin",
 "description": "Penguin coloring pages include fluffy chicks, winter sports, and Antarctic wildlife. A baby penguin hatches from a cracked egg, an emperor balances an egg on his feet, and a gentoo carries a pebble to its nest. Playful scenes show skiing, ice fishing, and hanging a Christmas ornament, while geometric triangles and a snowflake mandala add patterned designs."
@@ -423,6 +428,11 @@
 "id": "bluey-family",
 "name": "Bluey Family",
 "description": "Bluey Family coloring pages bring Bluey, Bingo, Bandit, and Chilli together for games, celebrations, and everyday time at home. Printable scenes include the family outside the Heeler house, a shared sofa cuddle, and a balloon game of Keepy Uppy. Dancing, Musical Statues, and the girls' pretend fancy restaurant provide different group activities. A Mother's Day performance and an omelette breakfast tray for Bandit's birthday add family celebrations to the collection."
+},
+{
+"id": "books",
+"name": "Books",
+"description": "Book coloring pages give readers space to design their own covers and bookmarks. The stack of three hardcovers has a different picture on each spine, from a crescent moon to a sprig of leaves."
 },
 {
 "id": "brawl-stars",
