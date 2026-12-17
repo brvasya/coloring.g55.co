@@ -705,6 +705,11 @@
 "description": "Christmas Tree coloring pages offer printable designs centered on decorated fir trees, ornaments, gifts, and seasonal arrangements. The collection includes an undecorated tree as well as versions dressed with candy, paper chains, pinecones, flowers, ribbons, and Victorian candle holders. Other pages place a tree in a snow globe, shape it as a gingerbread cookie, or arrange small firs into a mandala. Tabletop trees, a train circling the trunk, and fireplace displays create distinct compositions around the same Christmas subject."
 },
 {
+"id": "cottage",
+"name": "Cottage",
+"description": "Cottage coloring pages invite a closer look at the little details of a home. Start with the sweep of the thatched roof, then pick colors for the stones around the doorway and the flowers in the window box."
+},
+{
 "id": "crash-bandicoot",
 "name": "Crash Bandicoot",
 "description": "Crash Bandicoot coloring pages cover crate-smashing action, vehicle rides, and recognizable game environments in printable scenes. Crash spins through wooden crates, collects Wumpa fruit, escapes a rolling boulder, and crosses a damaged suspension bridge. Warthog and Polar rides join jet-board journeys, underwater exploration, motorcycle chases, and jetpack flights. Jungle paths, icy passages, rivers, and space-station corridors give these designs different settings, with portraits, item-focused poses, and encounters with Aku Aku adding variety beside the movement-heavy illustrations."
@@ -1805,6 +1810,11 @@
 "description": "Ninja coloring pages show masked figures in action. Look for the tied headband, wrapped forearms and split-toe shoes on the ninja balancing on a curved roof."
 },
 {
+"id": "northern-lights",
+"name": "Northern Lights",
+"description": "Northern lights coloring pages show the aurora winding across the sky like a curtain. Try blending two colors along the curves and leaving the small stars white."
+},
+{
 "id": "one-piece",
 "name": "One Piece",
 "description": "One Piece coloring pages collect printable scenes of the Straw Hat crew and other characters at sea, on islands, and in battle. Luffy adjusts his straw hat or appears in Gear 5, while Zoro trains with swords, Nami charts a route, and Sanji cooks at the Baratie. Chopper, Robin, Usopp, Franky, Brook, Jinbe, and Ace add medical, musical, repair, and combat subjects. Tropical beaches, ship decks, ancient ruins, festival grounds, and moonlit balconies give the gallery a broad range of character activities and settings."
@@ -2468,6 +2478,11 @@
 "id": "vehicles-truck",
 "name": "Truck",
 "description": "Truck coloring pages bring together printable pickups, working vehicles, heavy transport, and off-road scenes. A dump truck unloads dirt, a fire engine waits by its station, an ice cream truck opens its serving window, and a logging truck carries timber. Named pickup designs include Ford, Chevrolet, Ram, Toyota, and Tesla models. Camper towing, muddy trails, rocky climbs, a two-level car transporter, and a cabover semi entering a freight yard show different truck uses and configurations."
+},
+{
+"id": "waterfall",
+"name": "Waterfall",
+"description": "Waterfall coloring pages trace the path of falling water from the cliff top to the pool below. The broad streams leave space to blend colors, with smaller patches of foam to pick out along the way."
 },
 {
 "id": "winx-club",
