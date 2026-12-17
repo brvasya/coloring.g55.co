@@ -1140,6 +1140,16 @@
 "description": "Raiden Shogun coloring pages feature printable Genshin Impact portraits, weapon poses, and Electro-themed action scenes. Her long braid and flower ornament appear alongside Engulfing Lightning, the Musou Isshin sword, storm clouds, and floating ability symbols. Other designs show meditation among torii gates, a finch perched on her fingertip, and an Electro orb in her hand. Inazuma rooftops, Tenshukaku, the Plane of Euthymia, and battle encounters provide settings for both quieter studies and dramatic character forms."
 },
 {
+"id": "geometry-dash",
+"name": "Geometry Dash",
+"description": "Geometry Dash coloring pages follow the player icon through obstacle courses built from simple shapes. The cube jumps between floating blocks, a row of sharp spikes and a gear."
+},
+{
+"id": "gorilla-tag",
+"name": "Gorilla Tag",
+"description": "Gorilla Tag coloring pages feature the long-armed Monkes from the VR game. A banana peel hat gives this forest avatar a curved outline above its angular face and broad shoulders."
+},
+{
 "id": "gta-6",
 "name": "GTA 6",
 "description": "GTA 6 coloring pages feature Lucia Caminos, Jason Duval, and the streets and waterways of Leonida from Grand Theft Auto VI. Printable scenes include the towering VICE sign, the Art Deco entrance of the Ocean View Hotel, and an illustrated map of Leonida. Vehicle pages range from the Grotti Cheetah ’95 to the Dinka Enduro dirt bike. Wildlife drawings show flamingos lifting off over the wetlands and dolphins surfacing beside the Squalo speedboat."
@@ -1675,6 +1685,11 @@
 "description": "NFL coloring pages feature American football helmets and team emblems. The Dallas Cowboys helmet has a large five-pointed star above the ear hole and a face mask that curves around the front."
 },
 {
+"id": "ninja-kidz",
+"name": "Ninja Kidz",
+"description": "Ninja Kidz coloring pages show members of the martial arts team in action. Paxton takes a guard position in a sleeveless uniform with a tied headband and matching wrist wraps."
+},
+{
 "id": "ninja-turtles",
 "name": "Ninja Turtles",
 "description": "Ninja Turtles coloring pages feature the four turtles together, Michelangelo on a skateboard, and the team driving the Turtle Van. Printable designs include Master Splinter, April O’Neil, Casey Jones, Shredder, Bebop, and Rocksteady. Color a rooftop selfie from Mutant Mayhem, the 1987 turtles climbing out of a manhole, or a LEGO Leonardo minifigure. The collection also includes a bandana mask, a birthday scene, a Halloween pumpkin, and an Easter egg hunt."
@@ -2133,6 +2148,11 @@
 "id": "sprunki",
 "name": "Sprunki",
 "description": "Sprunki coloring pages feature characters from the music game. Oren wears oversized headphones between two round-tipped antennae, with single and paired notes floating around him."
+},
+{
+"id": "sprunki-mr-black",
+"name": "Sprunki Mr. Black",
+"description": "Mr. Black coloring pages feature the Sprunki character in his signature top hat and necktie. His normal form has a smooth round head, two oval eyes and a simple flared body."
 },
 {
 "id": "squishmallows",
