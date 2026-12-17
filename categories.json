@@ -2230,6 +2230,11 @@
 "description": "Strawberry Shortcake coloring pages feature the classic character in her ruffled bonnet and striped stockings. Look for the berries on her apron pockets and the matching fruit growing beside her shoes."
 },
 {
+"id": "sun",
+"name": "Sun",
+"description": "Sun coloring pages start with a large round center and a ring of rays. The plain sun template has a continuous outer edge for tracing or cutting out, with space inside the circle to add a face."
+},
+{
 "id": "superhero",
 "name": "Superhero",
 "description": "Superhero coloring pages bring together printable rescues, power demonstrations, team scenes, and city adventures featuring heroes from different comic worlds. Captain America raises his shield against falling debris, the Flash races through Central City, and Green Lantern recharges his ring. Supergirl rescues a kitten, Hulk clears a blocked road, and Doctor Strange opens a portal. Batgirl's motorcycle, Nightwing's escrima sticks, Hawkeye's bow, and a Justice League gathering introduce varied equipment, vehicles, and group compositions."
@@ -2283,6 +2288,11 @@
 "id": "transformers",
 "name": "Transformers",
 "description": "Transformers coloring pages show how vehicle parts fit into a robot’s body. Look for the truck windows on Optimus Prime’s chest and the exhaust stacks beside his shoulders."
+},
+{
+"id": "tree",
+"name": "Tree",
+"description": "Tree coloring pages show how a trunk divides into branches. The bare tree outline leaves room between the boughs to draw spring buds, summer leaves or small patches of snow."
 },
 {
 "id": "undertale",
