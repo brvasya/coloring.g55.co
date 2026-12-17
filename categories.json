@@ -200,6 +200,11 @@
 "description": "Capybara coloring pages include simple animal portraits, sleepy pups, and wetland scenes. Printable pictures show a capybara soaking in a hot spring with floating yuzu, a family crossing a stream, and a duckling perched on a capybara’s back. A watermelon slice, a giant strawberry, and a cup of boba tea add large shapes to color, while a leaf mandala and seasonal scenes offer smaller details."
 },
 {
+"id": "animals-cardinal",
+"name": "Cardinal",
+"description": "Cardinal coloring pages feature the bird’s pointed crest and the mask around its beak. The birdbath scene gives a side view of the long tail and the overlapping feathers on the wing."
+},
+{
 "id": "animals-cat",
 "name": "Cat",
 "description": "Cat coloring pages include kittens, groups of fluffy cats, everyday activities, and imaginative feline characters. Printable scenes show a kitten with a bread basket, kittens beside a star balloon, and a cat holding a pumpkin inside a flower wreath. A reading cat on the grass and a girl surrounded by cats on a subway introduce different settings. Upright cat portraits sit alongside anime-inspired characters, giving the gallery a mixture of familiar pet shapes, human-and-cat scenes, and costume or character details."
@@ -1013,6 +1018,11 @@
 "id": "flower-easy",
 "name": "Easy Flower",
 "description": "Easy Flower coloring pages use bold outlines and large petals, leaves, and stems. The printable collection includes simple tulips, sunflowers, daisies, daffodils, and rosebuds, along with flowers growing in a watering can, a rain boot, and a teacup. Other designs show a ladybug on a daisy, a snail on a tulip stem, and a flower growing from seed in three stages. A simple mandala and heart-shaped petals add patterns with broad spaces to color."
+},
+{
+"id": "flower-hibiscus",
+"name": "Hibiscus",
+"description": "Hibiscus coloring pages show the rippled edges of tropical blossoms. See how the broad petals overlap when you look at the same kind of flower from the front and the side."
 },
 {
 "id": "flower-sunflower",
@@ -2408,6 +2418,11 @@
 "id": "vehicles-car",
 "name": "Car",
 "description": "Car coloring pages feature printable everyday vehicles, classic models, performance cars, taxis, and off-road adventures. A hatchback on a city street, a police car by its station, and a limousine outside a hotel introduce familiar road scenes. Other designs focus on a lowrider's hydraulic suspension, a hot rod's exposed engine, drifting, rally racing, and an electric charging stop. Named cars such as the Lamborghini Aventador and Ferrari F40 sit alongside convertibles, stock cars, and a rocky Jeep trail."
+},
+{
+"id": "vehicles-hot-air-balloon",
+"name": "Hot Air Balloon",
+"description": "Hot air balloon coloring pages give you room to make repeating patterns across the curved fabric panels. Try alternating colors along the row of diamonds above the basket."
 },
 {
 "id": "vehicles-monster-truck",
