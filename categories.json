@@ -1240,6 +1240,11 @@
 "description": "Cupcake coloring pages feature swirls of frosting topped with a cherry, fresh strawberries or a unicorn horn. A cat face pairs with a paw print on the wrapper. Holiday cupcakes wear a witch hat or a Christmas tree made of icing, and one cupcake sits beside a double scoop of ice cream."
 },
 {
+"id": "food-donut",
+"name": "Donut",
+"description": "Donut coloring pages range from a simple ring with a bite missing to a three-layer stack on a cake stand. A kitten sleeps in one donut, while another has a unicorn horn and a crown of roses."
+},
+{
 "id": "food-fruit",
 "name": "Fruit",
 "description": "Fruit coloring pages range from printable orchard and market scenes to kitchen arrangements and picnics with whole fruits and smiling characters. Apples, mangoes, cherries, blueberries, peaches, bananas, pears, and watermelons appear in baskets, crates, bowls, and lunchboxes. Other pages pair fruit with lemonade, smoothies, toast, breakfast dishes, or juice glasses. The settings move from growing fruit on branches to market stalls and served snacks, giving the collection a range of individual fruit studies and small food arrangements."
@@ -1248,6 +1253,11 @@
 "id": "food-ice-cream",
 "name": "Ice Cream",
 "description": "Printable Ice Cream coloring pages bring together cones, sundaes, sandwiches, floats, rolled ice cream, and frozen desserts with character faces. Designs include unicorn ice cream beneath a rainbow, a smiling truck near a park, and carts on seaside boardwalks. Cafe counters, diner tables, festival booths, picnic blankets, and birthday settings provide different surroundings for the treats. An anime girl holding a giant ice cream adds a character scene alongside the collection's dessert-focused pictures."
+},
+{
+"id": "food-pizza",
+"name": "Pizza",
+"description": "Pizza coloring pages show a whole tomato and basil pizza, a slice with mushrooms and a pepperoni pizza with stretchy cheese. Two cat chefs show different stages of pizza making, from choosing toppings to opening the box."
 },
 {
 "id": "food-strawberry",
