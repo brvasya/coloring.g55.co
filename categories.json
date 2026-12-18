@@ -345,6 +345,11 @@
 "description": "Gorilla coloring pages bring the expressive face of a great ape into close view. The rounded ears and broad nose contrast with the pointed tufts of fur around the cheeks."
 },
 {
+"id": "animals-groundhog",
+"name": "Groundhog",
+"description": "Groundhog coloring pages show two sides of this burrowing animal. One groundhog leans forward to study its shadow at sunrise on Groundhog Day. Another sits with its feet out in front and holds a daisy up to its nose."
+},
+{
 "id": "animals-hamster",
 "name": "Hamster",
 "description": "Hamster coloring pages show a small pet with round ears and fluffy cheeks. The exercise wheel frames its whiskers, tiny paws and open smile."
@@ -1155,6 +1160,11 @@
 "description": "Velociraptor coloring pages feature printable alert poses, river crossings, resting scenes, and small-animal encounters. Designs show raised sickle claws, a roar from a ridge, a sleeping dinosaur, and careful movement over a fallen tree trunk. Sand, rocks, streams, burrows, and overhangs distinguish the settings around the character. A mounted skeleton provides a museum subject, while snowy-hill scenes add an imagined environment, creating a gallery that includes both dinosaur-focused studies and varied narrative arrangements."
 },
 {
+"id": "doodle",
+"name": "Doodle",
+"description": "Doodle coloring pages bring everyday objects to life with smiling faces and playful patterns. Follow the loops beneath a cassette tape, then pick out the music notes, stars and hearts around its headphones."
+},
+{
 "id": "dora-the-explorer",
 "name": "Dora the Explorer",
 "description": "Dora the Explorer coloring pages follow Dora on outdoor adventures with her backpack. A butterfly hovers just above her bangs as she pauses to watch it."
@@ -1410,6 +1420,11 @@
 "description": "Candy coloring pages feature smiling gummy bears, striped candy corn and jelly beans spilling from a polka dot bag. Visit a shop with two lollipops on the roof, fill a gumball machine with color or pick a pattern for each twisted wrapper. A tray of candy hearts and a box of nine chocolate truffles offer smaller shapes to color."
 },
 {
+"id": "food-coffee",
+"name": "Coffee",
+"description": "Coffee coloring pages pair the sharp angles of a stovetop moka pot with the round shapes of a cup and saucer. Three coffee beans lie beside the cup, and two curls of steam rise above it."
+},
+{
 "id": "food-cookies",
 "name": "Cookies",
 "description": "Cookies coloring pages show chocolate chip cookies piled inside a round jar. The tilted lid leaves a cookie peeking out of the top, and a scalloped bite marks one of the cookies in front."
@@ -1438,6 +1453,11 @@
 "id": "food-ice-cream",
 "name": "Ice Cream",
 "description": "Printable Ice Cream coloring pages bring together cones, sundaes, sandwiches, floats, rolled ice cream, and frozen desserts with character faces. Designs include unicorn ice cream beneath a rainbow, a smiling truck near a park, and carts on seaside boardwalks. Cafe counters, diner tables, festival booths, picnic blankets, and birthday settings provide different surroundings for the treats. An anime girl holding a giant ice cream adds a character scene alongside the collection's dessert-focused pictures."
+},
+{
+"id": "food-lollipop",
+"name": "Lollipop",
+"description": "Lollipop coloring pages feature candy shapes on sticks. In this bouquet, a round swirl sits between a striped heart and a flower with six petals. A wide ribbon ties all three sticks together."
 },
 {
 "id": "food-pizza",
@@ -2253,6 +2273,11 @@
 "id": "pattern-animal-print",
 "name": "Animal Print",
 "description": "Animal print coloring pages put spots, stripes, and patches on everyday objects. A cheetah print covers a backpack, giraffe markings wrap around a water bottle, and three different prints share a surfboard."
+},
+{
+"id": "pattern-geometric",
+"name": "Geometric",
+"description": "Geometric coloring pages use repeating shapes to form recognizable objects. The hot air balloon has a row of diamonds around its widest point, with smaller triangles near the basket."
 },
 {
 "id": "paw-patrol",
