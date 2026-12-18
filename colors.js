@@ -51,7 +51,6 @@
     const narrow = matchMedia('(max-width: 760px)');
     const syncIntro = () => {
       const expanded = toggle.getAttribute('aria-expanded') === 'true';
-      intro.classList.toggle('compact', narrow.matches && !expanded);
       toggle.hidden = !narrow.matches || (!expanded && intro.scrollHeight <= intro.clientHeight + 1);
       toggle.textContent = expanded ? 'Show less' : 'Read more';
     };

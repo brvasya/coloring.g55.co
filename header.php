@@ -22,15 +22,15 @@ ksort($navByLetter);
 </form>
 </div>
 <div class="utilities">
-<button class="browse" type="button" aria-expanded="false" aria-controls="category-panel">Categories</button>
 <button class="install" type="button" hidden aria-label="Install app"><span>Install app</span></button>
+<button class="browse" type="button" aria-expanded="false" aria-controls="category-panel">Categories</button>
 </div>
 </div>
 <nav class="category-nav" aria-label="Browse coloring page categories">
 <div class="wrap">
 <div class="alphabet">
 <span>Browse by letter</span>
-<ul class="letters">
+<ul class="letters" style="--letter-count: <?= count($navByLetter) ?>">
 <?php foreach (array_keys($navByLetter) as $letter): ?>
 <li><button class="letter" type="button" aria-controls="category-panel" aria-expanded="false" aria-label="Browse <?= h($letter) ?> categories" data-letter="<?= h($letter) ?>"><?= h($letter) ?></button></li>
 <?php endforeach; ?>

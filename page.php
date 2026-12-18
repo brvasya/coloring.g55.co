@@ -1,4 +1,8 @@
-<?php require_once 'app/page_pre.php'; ?>
+<?php
+require_once 'app/page_pre.php';
+$imagePath = __DIR__ . $imageSrc;
+$imageSize = is_file($imagePath) ? getimagesize($imagePath) : false;
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,7 +25,7 @@
 </nav>
 <article class="content">
 <button class="sheet" type="button" aria-label="Enlarge drawing" aria-haspopup="dialog">
-<img class="page" src="<?= h($imageSrc) ?>" alt="<?= h(makeImageAlt($page['id'])) ?>" fetchpriority="high">
+<img class="page" src="<?= h($imageSrc) ?>" <?= $imageSize[3] ?? '' ?> alt="<?= h(makeImageAlt($page['id'])) ?>" fetchpriority="high">
 </button>
 <section class="description">
 <h1><?= h($h1) ?></h1>
