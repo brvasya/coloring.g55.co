@@ -470,6 +470,11 @@
 "description": "Puppy coloring pages include a floppy-eared pup carrying a striped sock and a sleepy one on a crescent moon. Look for the upturned nose of a howling husky, the long ears of a beagle and the daisy in a golden retriever’s mouth."
 },
 {
+"id": "animals-raccoon",
+"name": "Raccoon",
+"description": "Raccoon coloring pages show a masked woodland animal at the edge of a stream. Wide bands curve around its bushy tail as its front paws make ripples in the water."
+},
+{
 "id": "animals-reindeer",
 "name": "Reindeer",
 "description": "Reindeer coloring pages show the animal’s branching antlers, thick coat and split hooves. The grazing calf has small forks at the tips of its young antlers."
@@ -1293,6 +1298,11 @@
 "id": "flower",
 "name": "Flower",
 "description": "Flower coloring pages include simple blooms with broad petals and botanical drawings of roses, sunflowers, tulips, and orchids. The printable collection includes mixed bouquets, flowers in pots and vases, and a garden path beneath a rose arch. A flower mandala, a stained-glass panel of irises, and a heart made of blossoms offer more detailed shapes to color. Other scenes show butterflies above daisies, a pollinating bee, and a hummingbird at a trumpet-shaped flower."
+},
+{
+"id": "flower-daisy",
+"name": "Daisy",
+"description": "Daisy coloring pages feature a bouquet of three flowers in a glass vase. Round centers, long petals and a ribbon bow give the arrangement simple shapes to color."
 },
 {
 "id": "flower-easy",
@@ -2150,6 +2160,11 @@
 "description": "Nature coloring pages take you from a water lily pond to a rocky tide pool and a winding desert river. Look closely at the gills of forest mushrooms or the scales on snowy pinecones. A simple tree with daisies offers large spaces to color, while a nature mandala repeats flowers, ferns and acorns."
 },
 {
+"id": "nature-cactus",
+"name": "Cactus",
+"description": "Cactus coloring pages feature a tall cactus with two curved arms and three blossoms. Long vertical lines contrast with the zigzags on the flowerpot."
+},
+{
 "id": "nature-garden",
 "name": "Garden",
 "description": "Garden coloring pages follow a path through flowers to a picket gate. Climbing roses cover an arched trellis, with daisies and a watering can beside the stepping stones."
@@ -2535,6 +2550,11 @@
 "description": "January coloring pages welcome the new year with a snowman blowing a party horn and a penguin under fireworks. Color the ruffled carnations and nodding snowdrops in a winter bouquet, find the sleeping fox, or try the fine facets of a snowflake brooch inspired by January’s birthstone."
 },
 {
+"id": "seasons-july",
+"name": "July",
+"description": "July coloring pages pair summer sunflowers with fireworks. Stars scatter above the petals, and a striped bow wraps around the jar below."
+},
+{
 "id": "seasons-june",
 "name": "June",
 "description": "June coloring pages welcome summer with a picnic in the sunshine. Cherries, strawberries and a cold drink sit beside a woven basket with a checkered napkin."
@@ -2588,6 +2608,11 @@
 "id": "seasons-summer",
 "name": "Summer",
 "description": "Summer coloring pages bring together beach scenes, frozen treats, water activities, and outdoor adventures in printable outline drawings. Sandcastles, seashells, palm trees, beach toys, and a lighthouse appear alongside swimming, surfing, snorkeling, sailing, and kayaking. Children fly a kite, ride a bicycle, toss water balloons, and roast marshmallows, while picnic food and a barbecue add familiar summer subjects. Flowers, insects, a hammock, a coastal road trip, and a summer mandala complete the collection, with broad white areas and clear outlines throughout."
+},
+{
+"id": "seasons-weather",
+"name": "Weather",
+"description": "Weather coloring pages show sunshine, wind, lightning and rain around a thermometer. A frog sits through a shower on a lily pad, and three birds fly over a smiling cloud."
 },
 {
 "id": "seasons-wind",
