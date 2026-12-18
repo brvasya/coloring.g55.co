@@ -1875,6 +1875,11 @@
 "description": "Mountain coloring pages feature steep ridges and snowy summits. In the lake scene, try matching each patch of snow on the mountain to its reflection in the water."
 },
 {
+"id": "mushroom",
+"name": "Mushroom",
+"description": "Mushroom coloring pages range from a single bolete beside an oak leaf to a cluster of spotted caps with a curling fern. A smiling mushroom hugs a heart, bell-shaped caps grow among crystals and flowers, and spirals wind across a mushroom surrounded by melting stars."
+},
+{
 "id": "my-little-pony",
 "name": "My Little Pony",
 "description": "My Little Pony coloring pages feature printable character portraits, magical adventures and everyday activities across Equestria. Twilight Sparkle's books, Rainbow Dash's flight scenes, Fluttershy's animal companions and Rarity's dressmaking give the ponies different subjects. Applejack appears around Sweet Apple Acres, while Pinkie Pie brings cakes, balloons and a party cannon into the gallery. Royal ponies, Spike, younger characters and newer-generation figures expand the selection across libraries, farms, castles and fantasy locations, combining individual designs with recognizable objects and shared settings."
@@ -2348,6 +2353,11 @@
 "id": "sonic-tails",
 "name": "Tails",
 "description": "Tails coloring pages feature the two-tailed fox in printable flying poses, mechanical outfits, races, and scenes with Sonic friends. Spinning tails, a star checkpoint, floating rings, a Chaos Emerald, mechanic goggles, and a wrench give the designs distinct subjects. Super Tails, movie Tails, Tails Doll, and Tails.exe introduce alternate appearances. The gallery also includes a racing car, a hoverboard, mint candies, a vampire costume, and companions such as Cream, Cheese, and Shadow."
+},
+{
+"id": "space",
+"name": "Space",
+"description": "Space coloring pages take a closer look at the Moon, Saturn’s rings and the storms on Jupiter. Follow the eight planets in order from the Sun, color the arms of a spiral galaxy or join an astronaut on a spacewalk. A rocket, a winged spaceship and a three-eyed alien appear in separate scenes."
 },
 {
 "id": "spiderman",
