@@ -5,6 +5,11 @@
 },
 "categories": [
 {
+"id": "abstract",
+"name": "Abstract",
+"description": "Abstract coloring pages range from a few sweeping curves to a twisting grid and a triangle that seems to turn inside out. Follow spirals through an owl’s wings, a flower and the roots of a tree, or pick out new shapes where circles and straight lines overlap. The hanging mobile has wide open spaces, while the branching seed pods offer finer details."
+},
+{
 "id": "adult",
 "name": "Adult",
 "description": "Adult coloring pages pair broad shapes with smaller details for a more intricate print. In the heron portrait, rows of overlapping feathers curve down the wing, while fine lines trace the folds of three iris blooms."
@@ -2548,6 +2553,11 @@
 "id": "squishmallows-halloween",
 "name": "Halloween Squishmallows",
 "description": "Halloween Squishmallows coloring pages bring together ghosts, bats, pumpkins, monsters, and characters in seasonal costumes. The collection includes Emily the Bat, Otto the Grim Reaper, Paige the Pumpkin, and Cam the Witch Cat, alongside skeleton cows, spiders, witches, and a mummy. Other portraits feature Zombie Benny, Aldron the Plague Doctor, Feather the Clown Bigfoot, and a caramel apple character. Bold outlines separate wings, pumpkin segments, stitched patches, and costume details into open coloring areas. Each character appears in a printable portrait with a simple background."
+},
+{
+"id": "stained-glass",
+"name": "Stained Glass",
+"description": "Stained glass coloring pages use bold outlines to divide each picture into panes. Follow a winding river between hills, fill the diamonds in a pointed window or pick out the markings along a peacock’s tail. A sailboat has just a few large sections, while the lighthouse, Christmas bell and Halloween pumpkin combine curved bands with smaller angular pieces."
 },
 {
 "id": "stitch",
