@@ -230,6 +230,11 @@
 "description": "Cow coloring pages range from an easy smiling face to a realistic side view of a cow in a halter. Try the long, wavy locks of a Highland cow or the big patches on a calf resting beside a pumpkin."
 },
 {
+"id": "animals-deer",
+"name": "Deer",
+"description": "Deer coloring pages feature a buck with branching antlers, a white-tailed doe looking back and a mule deer beside a cactus. Look for the small oval spots on the sleeping fawn and the fawn touching noses with its mother."
+},
+{
 "id": "animals-dog",
 "name": "Dog",
 "description": "Dog coloring pages feature puppies resting, playing, and spending time with other dogs, alongside imaginative character designs. Printable pictures include a puppy beside a food bowl, one sleeping on a folded blanket, and another chewing a bone on a rug. Baskets, collars, and rope toys provide different objects across the scenes. A mother resting with her puppies adds a family group, while a glasses-wearing dog reading a document and an anime dog character bring a playful contrast to the pet-focused pictures."
@@ -1213,6 +1218,11 @@
 "id": "food",
 "name": "Food",
 "description": "Printable Food coloring pages combine meals and desserts with smiling food characters, animal-shaped treats, and character-themed snacks. Cat burgers, Cinnamoroll pastries, boba drinks, puddings, and chocolate-chip buns appear alongside pancakes, sushi, soup, and cookies. Some scenes arrange food on breakfast tables or restaurant counters, while others turn an individual dish into the main character. Tea sets, baking trays, stacked toppings, and playful faces give this collection a mix of food displays and imaginative snack designs."
+},
+{
+"id": "food-apple",
+"name": "Apple",
+"description": "Apple coloring pages follow the fruit from spring blossoms to an orchard full of ripe apples. Color the star-shaped core of a cut apple, the layers inside a pie or the sprinkles on a candy apple."
 },
 {
 "id": "food-boba",
