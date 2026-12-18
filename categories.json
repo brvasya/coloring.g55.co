@@ -505,6 +505,11 @@
 "description": "Baby Shark coloring pages include simple outlines of Baby Shark swimming and waving, plus portraits of Mommy Shark, Daddy Shark, Grandma Shark, and Grandpa Shark. Pinkfong dances beside Baby Shark, and William joins him for a game of tag. A group scene gathers friends from Baby Shark's Big Show in Carnivore Cove. The printable collection also includes a birthday cake, a Halloween pumpkin, a Christmas tree, and a Valentine's heart."
 },
 {
+"id": "ballerina",
+"name": "Ballerina",
+"description": "Ballerina coloring pages follow dancers from a class at the barre to a performance between stage curtains. Clara holds the Nutcracker, a fairy balances on a daisy, and a teddy bear bows with a rose. A tiered tutu and ribboned pointe shoes offer a closer look at ballet costumes."
+},
+{
 "id": "barbie",
 "name": "Barbie",
 "description": "Barbie coloring pages cover princesses, mermaids, fairies, dancers, and fashion looks across a range of settings. Printable scenes include a jeweled tiara and ball gown on castle steps, a mermaid exploring an underwater palace, and a winged fairy among garden flowers. Other pictures introduce ballet practice, a bridal gown beneath a floral arch, and a designer runway outfit. The classic striped swimsuit and the movie-inspired gingham dress provide recognizable clothing variations alongside the fantasy costumes."
@@ -1218,6 +1223,11 @@
 "id": "food-cake",
 "name": "Cake",
 "description": "Cake coloring pages feature printable birthday, wedding, seasonal, and bakery designs, including cakes with expressive character faces. The selection ranges from layered rainbow cakes and single slices to bundt cakes, carrot cakes, and decorated celebration cakes. Candles, cherries, sprinkles, ribbons, fruit, and unicorn decorations distinguish the individual desserts. Kitchen counters, decorating stations, party tables, wrapped gifts, and holiday settings place the cakes in scenes that vary between preparation, display, and celebration."
+},
+{
+"id": "food-cupcake",
+"name": "Cupcake",
+"description": "Cupcake coloring pages feature swirls of frosting topped with a cherry, fresh strawberries or a unicorn horn. A cat face pairs with a paw print on the wrapper. Holiday cupcakes wear a witch hat or a Christmas tree made of icing, and one cupcake sits beside a double scoop of ice cream."
 },
 {
 "id": "food-fruit",
