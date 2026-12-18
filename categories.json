@@ -375,6 +375,11 @@
 "description": "This jellyfish coloring page shows a sea nettle with a scalloped bell, ruffled arms and curling tentacles. Oval markings line the edge of the bell, with bubbles on either side."
 },
 {
+"id": "animals-kangaroo",
+"name": "Kangaroo",
+"description": "Kangaroo coloring pages show the long hind legs and tapering tail of a kangaroo in motion. A leafy bush and low hills mark the height of its jump."
+},
+{
 "id": "animals-kitten",
 "name": "Kitten",
 "description": "Kitten coloring pages show a tabby peeking out of a rain boot, a kitten in a strawberry hood and two cats touching noses. Start with a simple face or color the stripes on the little kitten leaning over a fence beside a puppy."
@@ -488,6 +493,11 @@
 "id": "animals-seahorse",
 "name": "Seahorse",
 "description": "Seahorse coloring pages follow the curve of a ridged back down to a spiral tail. Look for the fan-shaped fin and the little blade of seagrass inside the curl."
+},
+{
+"id": "animals-seal",
+"name": "Seal",
+"description": "Seal coloring pages follow a spotted seal on an underwater dive. Its whiskers spread across a smiling face, with bubbles and twisting kelp beside the outstretched flippers."
 },
 {
 "id": "animals-shark",
@@ -2698,6 +2708,11 @@
 "id": "space-planet",
 "name": "Planet",
 "description": "Planet coloring pages take a close look at a ringed world with cloud bands. A cratered moon and three stars surround the planet and its tilted rings."
+},
+{
+"id": "space-rocket",
+"name": "Rocket",
+"description": "Rocket coloring pages show a spacecraft on the Moon. Circular windows, curved fins and three landing legs stand out against a sky with Earth and stars."
 },
 {
 "id": "space-star",
