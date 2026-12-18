@@ -2740,14 +2740,29 @@
 "description": "Sports coloring pages feature a cheerleader lifting two pom-poms, a gymnast balancing on one foot and a volleyball sailing over the net. Print a skateboard with a lightning bolt, a golf bag with three clubs or a hockey helmet with skates. A striped duffel bag brings several sports together in one picture."
 },
 {
+"id": "sports-bowling",
+"name": "Bowling",
+"description": "Bowling coloring pages show a ball scattering four striped pins and a close-up of a ball with swirling bands. The wide stripes leave room for a different color in each curve."
+},
+{
 "id": "sports-cheerleading",
 "name": "Cheerleading",
 "description": "Cheerleading coloring pages show a cheerleader balancing on one foot during a high kick. The ribbons in the pom-poms and the pleats in the uniform leave space for alternating team colors."
 },
 {
+"id": "sports-golf",
+"name": "Golf",
+"description": "Golf coloring pages follow a ball from the tee to the putting green. Color the rows of dimples in a close-up, the flag beside the hole or a golf cart with a bag of clubs on the back."
+},
+{
 "id": "sports-hockey",
 "name": "Hockey",
 "description": "Hockey coloring pages feature a goalie guarding the net, a striped jersey with gloves and a taped stick beside a puck. Try a team color on the jersey stripes and repeat it on the goalie’s pads."
+},
+{
+"id": "sports-tennis",
+"name": "Tennis",
+"description": "Tennis coloring pages show a player preparing to serve, a racket with a wrapped grip and three fuzzy tennis balls. Follow the curved seams on the balls or try a checkerboard pattern between the racket strings."
 },
 {
 "id": "sports-volleyball",
