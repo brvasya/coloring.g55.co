@@ -245,6 +245,11 @@
 "description": "Cat coloring pages include kittens, groups of fluffy cats, everyday activities, and imaginative feline characters. Printable scenes show a kitten with a bread basket, kittens beside a star balloon, and a cat holding a pumpkin inside a flower wreath. A reading cat on the grass and a girl surrounded by cats on a subway introduce different settings. Upright cat portraits sit alongside anime-inspired characters, giving the gallery a mixture of familiar pet shapes, human-and-cat scenes, and costume or character details."
 },
 {
+"id": "animals-caterpillar",
+"name": "Caterpillar",
+"description": "Caterpillar coloring pages feature a small caterpillar peeking out of a large apple. Rounded antennae and curved body segments stand out against the broad shape of the fruit."
+},
+{
 "id": "animals-chicken",
 "name": "Chicken",
 "description": "Chicken coloring pages show a nesting hen with eggs tucked beneath her wing. The rounded comb, layers of feathers and straw nest give young artists different shapes to color."
@@ -253,6 +258,11 @@
 "id": "animals-cow",
 "name": "Cow",
 "description": "Cow coloring pages range from an easy smiling face to a realistic side view of a cow in a halter. Try the long, wavy locks of a Highland cow or the big patches on a calf resting beside a pumpkin."
+},
+{
+"id": "animals-crab",
+"name": "Crab",
+"description": "Crab coloring pages show a smiling crab in a beach bucket. Two open claws reach above the rim, with a shell and starfish nestled in the sand below."
 },
 {
 "id": "animals-deer",
@@ -315,9 +325,19 @@
 "description": "Giraffe coloring pages feature long necks and coats with large patches. In the close-up portrait, a smiling giraffe tilts its head toward a tiny butterfly on its nose."
 },
 {
+"id": "animals-goat",
+"name": "Goat",
+"description": "Goat coloring pages feature a mountain goat on a rocky climb. Curved horns, a tufted coat and split hooves give the animal a distinctive outline against the distant peaks."
+},
+{
 "id": "animals-golden-retriever",
 "name": "Golden Retriever",
 "description": "Golden Retriever coloring pages show the breed’s floppy ears, broad muzzle and feathery coat. In the front view, the dog holds a stick that stretches past both ears, with its paws side by side below."
+},
+{
+"id": "animals-gorilla",
+"name": "Gorilla",
+"description": "Gorilla coloring pages bring the expressive face of a great ape into close view. The rounded ears and broad nose contrast with the pointed tufts of fur around the cheeks."
 },
 {
 "id": "animals-hamster",
@@ -378,6 +398,11 @@
 "id": "animals-monkey",
 "name": "Monkey",
 "description": "Monkey coloring pages include a grinning monkey peeking through banana leaves and a laughing monkey in a party hat popping out of a gift box. The easy face drawing has big round ears and a wide smile."
+},
+{
+"id": "animals-mouse",
+"name": "Mouse",
+"description": "Mouse coloring pages show a field mouse holding an acorn under an oak leaf. Look for the tiny paws, long whiskers and curved tail in this woodland scene."
 },
 {
 "id": "animals-ocean",
@@ -900,6 +925,11 @@
 "description": "Snowman coloring pages combine printable winter portraits with Christmas gatherings and outdoor scenes. A top hat, carrot nose, striped scarf, and broom appear in character designs, while families, couples, and children building or hugging snowmen add shared activities. Seasonal illustrations include decorating a tree, pulling a gift-filled sled, singing carols, and meeting Santa or a reindeer. Snow globes, gingerbread houses, cottages, and woodland lantern walks provide other settings, alongside a melting snowman surrounded by the first spring flowers."
 },
 {
+"id": "christmas-stocking",
+"name": "Christmas Stocking",
+"description": "Christmas stocking coloring pages show a pair of stockings hanging beneath holly and pine sprigs. Stars, dots, stripes and snowflakes give each stocking its own pattern."
+},
+{
 "id": "christmas-tree",
 "name": "Christmas Tree",
 "description": "Christmas Tree coloring pages offer printable designs centered on decorated fir trees, ornaments, gifts, and seasonal arrangements. The collection includes an undecorated tree as well as versions dressed with candy, paper chains, pinecones, flowers, ribbons, and Victorian candle holders. Other pages place a tree in a snow globe, shape it as a gingerbread cookie, or arrange small firs into a mandala. Tabletop trees, a train circling the trunk, and fireplace displays create distinct compositions around the same Christmas subject."
@@ -908,6 +938,11 @@
 "id": "community-helpers",
 "name": "Community Helpers",
 "description": "Community Helpers coloring pages show people at work and the tools they use. A teacher holds up a picture book, a police officer signals traffic to stop, and a doctor gives a teddy bear a checkup. Look for the wrench, dental mirror and rolled plans in the other portraits."
+},
+{
+"id": "construction",
+"name": "Construction",
+"description": "Construction coloring pages show a tower crane lifting a beam and a tracked excavator digging a trench. Look for the cables that hold the beam and the joints that let the excavator bend its arm."
 },
 {
 "id": "cottage",
@@ -1323,6 +1358,11 @@
 "id": "food-apple",
 "name": "Apple",
 "description": "Apple coloring pages follow the fruit from spring blossoms to an orchard full of ripe apples. Color the star-shaped core of a cut apple, the layers inside a pie or the sprinkles on a candy apple."
+},
+{
+"id": "food-banana",
+"name": "Banana",
+"description": "Banana coloring pages show the curves of a whole bunch alongside a half-peeled banana. The folded peel separates the inner fruit from the long outer strips."
 },
 {
 "id": "food-boba",
@@ -2100,6 +2140,11 @@
 "description": "Leaf coloring pages range from a simple heart shape to the fine teeth of an elm leaf. Follow the folds of a fan palm, compare three tropical leaves, or color a repeating pattern of ginkgo fans and pointed leaves."
 },
 {
+"id": "nature-volcano",
+"name": "Volcano",
+"description": "Volcano coloring pages show an eruption from the crater to the foot of the mountain. Follow the streams of lava past rocky ridges toward the two palm trees."
+},
+{
 "id": "nfl",
 "name": "NFL",
 "description": "NFL coloring pages feature American football helmets and team emblems. The Dallas Cowboys helmet has a large five-pointed star above the ear hole and a face mask that curves around the front."
@@ -2213,6 +2258,11 @@
 "id": "peppa-pig-mummy-pig",
 "name": "Mummy Pig",
 "description": "Mummy Pig coloring pages collect printable scenes of cooking, work, celebrations, and outings with the family. She appears at her computer with Peppa, reading her Funny Onion book at playgroup, making pancakes, serving spaghetti, and baking a cake. Birthday breakfast, muddy puddles, castle visits, and caring for Baby Evie provide different settings and activities. Other designs show Mummy Pig wearing firefighter equipment or spending time outside the family house, bringing together her everyday dress, household objects, food, books, and family groups."
+},
+{
+"id": "pirate",
+"name": "Pirate",
+"description": "Pirate coloring pages follow a treasure map to a palm tree island. A captain with a curled mustache, eye patch and crossed bones on his hat holds the map open."
 },
 {
 "id": "plants-vs-zombies",
@@ -2440,6 +2490,11 @@
 "description": "April coloring pages pair spring flowers with rainy weather. Tulips fill a boot under an open umbrella, with large raindrops and ripples in the puddle below."
 },
 {
+"id": "seasons-august",
+"name": "August",
+"description": "August coloring pages combine late summer flowers with a day at the beach. Sunflowers, sunglasses and a ribboned sun hat surround a bag with braided handles."
+},
+{
 "id": "seasons-december",
 "name": "December",
 "description": "December coloring pages show holiday decorations in the snow. A bow, two bells and sprigs of holly decorate an evergreen wreath on a wooden door."
@@ -2458,6 +2513,11 @@
 "id": "seasons-january",
 "name": "January",
 "description": "January coloring pages welcome the new year with a snowman blowing a party horn and a penguin under fireworks. Color the ruffled carnations and nodding snowdrops in a winter bouquet, find the sleeping fox, or try the fine facets of a snowflake brooch inspired by January’s birthstone."
+},
+{
+"id": "seasons-june",
+"name": "June",
+"description": "June coloring pages welcome summer with a picnic in the sunshine. Cherries, strawberries and a cold drink sit beside a woven basket with a checkered napkin."
 },
 {
 "id": "seasons-march",
@@ -2580,6 +2640,11 @@
 "description": "Space coloring pages take a closer look at the Moon, Saturn’s rings and the storms on Jupiter. Follow the eight planets in order from the Sun, color the arms of a spiral galaxy or join an astronaut on a spacewalk. A rocket, a winged spaceship and a three-eyed alien appear in separate scenes."
 },
 {
+"id": "space-moon",
+"name": "Moon",
+"description": "Moon coloring pages show a sleepy crescent resting on a cloud. A striped cap, a fluffy pom-pom and scattered stars complete the nighttime scene."
+},
+{
 "id": "space-planet",
 "name": "Planet",
 "description": "Planet coloring pages take a close look at a ringed world with cloud bands. A cratered moon and three stars surround the planet and its tilted rings."
@@ -2658,6 +2723,11 @@
 "id": "sports-hockey",
 "name": "Hockey",
 "description": "Hockey coloring pages feature a goalie guarding the net, a striped jersey with gloves and a taped stick beside a puck. Try a team color on the jersey stripes and repeat it on the goalie’s pads."
+},
+{
+"id": "sports-volleyball",
+"name": "Volleyball",
+"description": "Volleyball coloring pages feature a ball and the gear players wear on court. The broad panels of the volleyball sit beside a pair of knee pads and laced shoes."
 },
 {
 "id": "sprunki",
@@ -2863,6 +2933,11 @@
 "id": "vehicles-airplane",
 "name": "Airplane",
 "description": "Airplane coloring pages bring together printable passenger jets, historic aircraft, special-purpose planes, and airport operations. Designs show takeoffs, landings, runway movements, a ground marshaller, and suitcases loading onto an Airbus A320. A firefighting drop, a ski-equipped bush plane, a Fokker triplane, and a Spitfire above coastal cliffs introduce different aircraft roles and appearances. Boeing, Cessna, Gulfstream, Antonov, and military transport subjects add model-specific designs alongside smiling cartoon airplanes and city flights."
+},
+{
+"id": "vehicles-boat",
+"name": "Boat",
+"description": "Boat coloring pages show a tugboat on the water near a lighthouse. Round fenders, a striped smokestack and a small flag distinguish the boat from the tower in the distance."
 },
 {
 "id": "vehicles-car",
