@@ -1650,6 +1650,11 @@
 "description": "Valentine's Day coloring pages bring together heart designs, Cupid, flowers, and treats in printable pictures. Large hearts, a mosaic, and a floral mandala offer different patterns, while rose bouquets, love letters, and chocolate boxes feature ribbons, petals, and other details. Animal scenes show a puppy carrying an envelope, a kitten playing with a ribbon, and penguins sharing a heart. Other pages feature children making and exchanging Valentine cards, a heart-shaped hot air balloon, and holiday scenes with Bluey and Hello Kitty."
 },
 {
+"id": "hot-wheels",
+"name": "Hot Wheels",
+"description": "Hot Wheels coloring pages feature a hot rod on a ramp, a tiger monster truck jumping above the stands and a sports car approaching a loop. Look for the skull grille on Bone Shaker and the two exposed engines on Twin Mill. A dinosaur car, a custom pickup and an open-wheel racer round out the printable collection."
+},
+{
 "id": "house",
 "name": "House",
 "description": "House coloring pages show homes of different sizes, from a tiny house on wheels to a mansion with a fountain. A ladder leads to a tree house, a vine curls around a fairy house, and an open dollhouse reveals four furnished rooms. Other designs feature a farmhouse porch, a glass balcony and a flower garden."
@@ -2743,6 +2748,11 @@
 "id": "vehicles-monster-truck",
 "name": "Monster Truck",
 "description": "Monster truck coloring pages place the vehicle in printable road scenes and a jump between dirt ramps. Other designs move through a barnyard, shipping port, factory, tunnel, downtown streets, mountain roads, and snowy routes. Railway stations, a car wash, and a repair garage add further settings to the collection."
+},
+{
+"id": "vehicles-motorcycle",
+"name": "Motorcycle",
+"description": "Motorcycle coloring pages range from a simple bike with a smiling rider to a touring motorcycle with saddlebags and a sport bike on its kickstand. A motocross rider jumps a dirt mound while a road racer leans into a turn. Other pictures feature a rocky trail, a lightning bolt helmet and an alien riding a chopper."
 },
 {
 "id": "vehicles-racing",
