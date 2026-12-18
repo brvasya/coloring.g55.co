@@ -190,6 +190,11 @@
 "description": "Alligator coloring pages focus on the broad snout, rows of teeth and bumpy ridges of this wetland reptile. Tall reeds frame the smiling alligator in a close-up portrait."
 },
 {
+"id": "animals-arctic",
+"name": "Arctic Animals",
+"description": "Arctic animal coloring pages pair a walrus on the ice with a narwhal in the water. Compare the walrus’s two smooth tusks with the stripes on the narwhal’s single tusk."
+},
+{
 "id": "animals-axolotl",
 "name": "Axolotl",
 "description": "Axolotl coloring pages feature swimming, resting, and exploring among freshwater plants and lake-bottom objects. Printable scenes include an axolotl on a smooth stone, a young one emerging from an egg, and two swimming around water lily stems. Submerged roots, a hollow log, and an arch of aquatic plants create distinct settings without changing the main subject. Feeding and investigation scenes add a small worm and a freshwater snail, placing the axolotl's curved tail and body poses in a variety of underwater situations."
@@ -550,6 +555,11 @@
 "description": "Squirrel coloring pages show a flying squirrel gliding under the moon, a red squirrel holding a pine cone and a squirrel peeking out of a hollow stump. Choose a simple curled tail, a detailed oak leaf mandala or a seasonal scene with fall leaves or a Christmas stocking."
 },
 {
+"id": "animals-starfish",
+"name": "Starfish",
+"description": "Starfish coloring pages show a smiling sea star above a scallop shell. Follow the circles along its five arms or give each arm a different color."
+},
+{
 "id": "animals-tiger",
 "name": "Tiger",
 "description": "Tiger coloring pages include cub portraits and playful scenes with logs, flowers, leaves, and shallow water. These printable designs show a seated cub with its paws together, one chasing a butterfly, and another peeking from a hollow fallen trunk. Climbing and balancing compositions place the cub on a sloping tree or above a puddle. A reflection in a pond, a roll through fallen leaves, and a tentative paw in a pool give the collection several ways to depict exploration and movement."
@@ -573,6 +583,11 @@
 "id": "animals-whale",
 "name": "Whale",
 "description": "Whale coloring pages highlight the long flippers and ridged throat of a humpback whale. A plume of spray rises over its head as it breaks through the waves."
+},
+{
+"id": "animals-winter",
+"name": "Winter Animals",
+"description": "Winter animal coloring pages bring a fox and a small bird together under falling snow. The fox’s broad tail curls below a branch full of narrow pine needles."
 },
 {
 "id": "animals-wolf",
@@ -2863,6 +2878,11 @@
 "id": "sports-lacrosse",
 "name": "Lacrosse",
 "description": "Lacrosse coloring pages give a close look at the shape of a stick and its woven pocket. Small diamonds fill the wide head, while diagonal bands wrap around the long handle."
+},
+{
+"id": "sports-skateboarding",
+"name": "Skateboarding",
+"description": "Skateboarding coloring pages show a rider balancing on a curved ramp. The broad deck and helmet leave space for custom designs, with smaller details on the pads and sneakers."
 },
 {
 "id": "sports-swimming",
