@@ -185,6 +185,11 @@
 "description": "Animal coloring pages bring together wildlife, pets, playful animal characters, and imaginative costume designs. Printable subjects range from ladybugs among flowers and a mouse inside cheese to a ferret wearing a flower crown and a seal wrapped in a blanket. Some pictures add a humanlike twist, including a shark waitress with a sundae and an anime mouse character holding a little mouse. Additional designs show birds in a coffee shop and other characters underwater."
 },
 {
+"id": "animals-alligator",
+"name": "Alligator",
+"description": "Alligator coloring pages focus on the broad snout, rows of teeth and bumpy ridges of this wetland reptile. Tall reeds frame the smiling alligator in a close-up portrait."
+},
+{
 "id": "animals-axolotl",
 "name": "Axolotl",
 "description": "Axolotl coloring pages feature swimming, resting, and exploring among freshwater plants and lake-bottom objects. Printable scenes include an axolotl on a smooth stone, a young one emerging from an egg, and two swimming around water lily stems. Submerged roots, a hollow log, and an arch of aquatic plants create distinct settings without changing the main subject. Feeding and investigation scenes add a small worm and a freshwater snail, placing the axolotl's curved tail and body poses in a variety of underwater situations."
@@ -238,6 +243,11 @@
 "id": "animals-cat",
 "name": "Cat",
 "description": "Cat coloring pages include kittens, groups of fluffy cats, everyday activities, and imaginative feline characters. Printable scenes show a kitten with a bread basket, kittens beside a star balloon, and a cat holding a pumpkin inside a flower wreath. A reading cat on the grass and a girl surrounded by cats on a subway introduce different settings. Upright cat portraits sit alongside anime-inspired characters, giving the gallery a mixture of familiar pet shapes, human-and-cat scenes, and costume or character details."
+},
+{
+"id": "animals-chicken",
+"name": "Chicken",
+"description": "Chicken coloring pages show a nesting hen with eggs tucked beneath her wing. The rounded comb, layers of feathers and straw nest give young artists different shapes to color."
 },
 {
 "id": "animals-cow",
@@ -355,6 +365,11 @@
 "description": "Lion coloring pages feature standing, roaming, resting, and grooming poses in savanna settings. Printable designs place a lion on a termite mound, roaring from a rocky outcrop, and walking along a winding trail. Quieter pictures show the animal sleeping beneath an acacia or drinking beside reeds at a waterhole. Stretching, scratching a tree, and shaking rain from a thick mane bring attention to movement and body position, with rocks, trees, grass, and water providing different surroundings."
 },
 {
+"id": "animals-lizard",
+"name": "Lizard",
+"description": "Lizard coloring pages feature a spotted lizard on a desert rock and a striped chameleon on a branch. Compare the wide toes on the rock with the curled feet gripping the twig."
+},
+{
 "id": "animals-monkey",
 "name": "Monkey",
 "description": "Monkey coloring pages include a grinning monkey peeking through banana leaves and a laughing monkey in a party hat popping out of a gift box. The easy face drawing has big round ears and a wide smile."
@@ -368,6 +383,11 @@
 "id": "animals-octopus",
 "name": "Octopus",
 "description": "Octopus coloring pages show how these sea animals curl their arms and use objects on the ocean floor for shelter. In the coconut shell scene, small circles trace the suckers on two arms, while larger spots dot the octopus’s head."
+},
+{
+"id": "animals-otter",
+"name": "Otter",
+"description": "Otter coloring pages show a whiskered otter with its catch. Look for the fins on the fish, the curved tail on the rock and the ripples around the reeds."
 },
 {
 "id": "animals-owl",
@@ -2030,6 +2050,11 @@
 "description": "Nature coloring pages take you from a water lily pond to a rocky tide pool and a winding desert river. Look closely at the gills of forest mushrooms or the scales on snowy pinecones. A simple tree with daisies offers large spaces to color, while a nature mandala repeats flowers, ferns and acorns."
 },
 {
+"id": "nature-garden",
+"name": "Garden",
+"description": "Garden coloring pages follow a path through flowers to a picket gate. Climbing roses cover an arched trellis, with daisies and a watering can beside the stepping stones."
+},
+{
 "id": "nature-leaves",
 "name": "Leaves",
 "description": "Leaf coloring pages range from a simple heart shape to the fine teeth of an elm leaf. Follow the folds of a fan palm, compare three tropical leaves, or color a repeating pattern of ginkgo fans and pointed leaves."
@@ -2573,6 +2598,11 @@
 "id": "sports",
 "name": "Sports",
 "description": "Sports coloring pages feature a cheerleader lifting two pom-poms, a gymnast balancing on one foot and a volleyball sailing over the net. Print a skateboard with a lightning bolt, a golf bag with three clubs or a hockey helmet with skates. A striped duffel bag brings several sports together in one picture."
+},
+{
+"id": "sports-cheerleading",
+"name": "Cheerleading",
+"description": "Cheerleading coloring pages show a cheerleader balancing on one foot during a high kick. The ribbons in the pom-poms and the pleats in the uniform leave space for alternating team colors."
 },
 {
 "id": "sprunki",
