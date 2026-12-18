@@ -260,6 +260,11 @@
 "description": "Chicken coloring pages show a nesting hen with eggs tucked beneath her wing. The rounded comb, layers of feathers and straw nest give young artists different shapes to color."
 },
 {
+"id": "animals-chipmunk",
+"name": "Chipmunk",
+"description": "Chipmunk coloring pages highlight the stripes along the face and back of this small woodland animal. A chipmunk perched on a rock grips a peanut in both paws, with its bushy tail curled up behind it."
+},
+{
 "id": "animals-cow",
 "name": "Cow",
 "description": "Cow coloring pages range from an easy smiling face to a realistic side view of a cow in a halter. Try the long, wavy locks of a Highland cow or the big patches on a calf resting beside a pumpkin."
@@ -753,6 +758,11 @@
 "id": "books",
 "name": "Books",
 "description": "Book coloring pages give readers space to design their own covers and bookmarks. The stack of three hardcovers has a different picture on each spine, from a crescent moon to a sprig of leaves."
+},
+{
+"id": "books-three-little-pigs",
+"name": "Three Little Pigs",
+"description": "Three Little Pigs coloring pages feature the piglets from the classic fairy tale. Look for all three in the arched window of their brick house. One wears a straw hat, and the other two have matching collars."
 },
 {
 "id": "brawl-stars",
@@ -2190,6 +2200,11 @@
 "description": "Nature coloring pages take you from a water lily pond to a rocky tide pool and a winding desert river. Look closely at the gills of forest mushrooms or the scales on snowy pinecones. A simple tree with daisies offers large spaces to color, while a nature mandala repeats flowers, ferns and acorns."
 },
 {
+"id": "nature-acorn",
+"name": "Acorn",
+"description": "Acorn coloring pages give a close look at the nut of an oak tree. Rows of overlapping scales cover the cap, while a single lobed leaf branches off the curved stem."
+},
+{
 "id": "nature-cactus",
 "name": "Cactus",
 "description": "Cactus coloring pages feature a tall cactus with two curved arms and three blossoms. Long vertical lines contrast with the zigzags on the flowerpot."
@@ -2278,6 +2293,16 @@
 "id": "pattern-geometric",
 "name": "Geometric",
 "description": "Geometric coloring pages use repeating shapes to form recognizable objects. The hot air balloon has a row of diamonds around its widest point, with smaller triangles near the basket."
+},
+{
+"id": "pattern-mosaic",
+"name": "Mosaic",
+"description": "Mosaic coloring pages break larger pictures into small tiles with irregular edges. In the seascape, bold curves separate the waves from the sun, so you can follow each shape across the finer tile lines."
+},
+{
+"id": "pattern-zentangle",
+"name": "Zentangle",
+"description": "Zentangle coloring pages combine repeating patterns in a single drawing. Along a peacock feather, bands of spirals alternate with diamonds, circles and leafy stems. The curled tips leave open spaces between the bands."
 },
 {
 "id": "paw-patrol",
