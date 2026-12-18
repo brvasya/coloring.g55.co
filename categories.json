@@ -530,6 +530,11 @@
 "description": "Sloth coloring pages show a climber reaching toward a leafy twig and a three-toed sloth resting its long claws on a branch. Start with a smiling face in bold outlines or take a closer look at the tufts of fur in the wildlife portrait. Other sloths hug a heart, peek out of a Christmas gift box and sit on a cloud with a unicorn horn."
 },
 {
+"id": "animals-snail",
+"name": "Snail",
+"description": "Snail coloring pages offer a close look at a garden snail among the leaves. Start at the center of the shell and work outward through the curved bands, then follow the leaf veins beneath the snail."
+},
+{
 "id": "animals-snake",
 "name": "Snake",
 "description": "Snake coloring pages show the patterns along a snake’s curved body. Color the round spots on its back and the narrow bands on its belly, then follow the curves down to the tip of its tail."
@@ -650,6 +655,11 @@
 "description": "Spy x Family coloring pages feature Anya, Loid, Yor, and Bond alongside friends from Eden Academy and the family's secret missions. Printable designs include Anya eating peanuts, hugging Chimera, wearing a Stella Star, and spending time with Bond. Loid's spy suit and doctor's coat appear beside Yor's Thorn Princess outfit, her everyday sweater, and an aquarium visit. School scenes with Becky and Damian, doubles tennis with Fiona, cruise adventures, and Anya's island pony ride add varied character pairings, clothing details, and recognizable settings to the collection."
 },
 {
+"id": "art",
+"name": "Art",
+"description": "Art coloring pages put the tools of a painter’s studio within reach. Choose a different color for each dab on the palette or match the stripes on the brush pot to the paint coming out of the tube."
+},
+{
 "id": "aztec",
 "name": "Aztec",
 "description": "Aztec coloring pages draw on the mythology and art of the Mexica. The feathered serpent Quetzalcoatl combines a winding snake body with a crest of long plumes and bands of geometric ornament."
@@ -668,6 +678,11 @@
 "id": "ballerina",
 "name": "Ballerina",
 "description": "Ballerina coloring pages follow dancers from a class at the barre to a performance between stage curtains. Clara holds the Nutcracker, a fairy balances on a daisy, and a teddy bear bows with a rose. A tiered tutu and ribboned pointe shoes offer a closer look at ballet costumes."
+},
+{
+"id": "balloon",
+"name": "Balloon",
+"description": "Balloon coloring pages mix party shapes with simple patterns. The heart and star have room for designs of your own, while the round balloons have stripes and spots to fill in."
 },
 {
 "id": "barbie",
@@ -1188,6 +1203,11 @@
 "id": "dinosaur-velociraptor",
 "name": "Velociraptor",
 "description": "Velociraptor coloring pages feature printable alert poses, river crossings, resting scenes, and small-animal encounters. Designs show raised sickle claws, a roar from a ridge, a sleeping dinosaur, and careful movement over a fallen tree trunk. Sand, rocks, streams, burrows, and overhangs distinguish the settings around the character. A mounted skeleton provides a museum subject, while snowy-hill scenes add an imagined environment, creating a gallery that includes both dinosaur-focused studies and varied narrative arrangements."
+},
+{
+"id": "doll",
+"name": "Doll",
+"description": "Doll coloring pages pair soft fabric shapes with little sewing details. Follow the stitches around a heart patch, then pick colors for the doll’s hair ribbons, patchwork dress and striped socks."
 },
 {
 "id": "doodle",
@@ -2108,6 +2128,11 @@
 "id": "minions-stuart",
 "name": "Stuart Minion",
 "description": "Stuart Minion coloring pages feature printable music scenes, disguises and adventures with Gru and other characters. Electric guitars, an amplifier, a music-shop window and a fruit-hat dance outfit give several pictures a performance focus. Other designs show Stuart piloting an airplane, becoming a chicken through the Zodiac Stone and mixing an experiment with Dr. Nefario. Cinema popcorn, astronaut equipment, a Hypno-hat and outdoor settings extend the selection from familiar character poses to costume, travel and transformation subjects."
+},
+{
+"id": "moana",
+"name": "Moana",
+"description": "Moana coloring pages bring the voyage out onto the ocean. The canoe’s curved sail has a spiral sun at its center, with smaller patterns along the hull and rope loops around the mast."
 },
 {
 "id": "monster",
@@ -3168,6 +3193,11 @@
 "id": "vehicles-truck",
 "name": "Truck",
 "description": "Truck coloring pages bring together printable pickups, working vehicles, heavy transport, and off-road scenes. A dump truck unloads dirt, a fire engine waits by its station, an ice cream truck opens its serving window, and a logging truck carries timber. Named pickup designs include Ford, Chevrolet, Ram, Toyota, and Tesla models. Camper towing, muddy trails, rocky climbs, a two-level car transporter, and a cabover semi entering a freight yard show different truck uses and configurations."
+},
+{
+"id": "video-game",
+"name": "Video Game",
+"description": "Video game coloring pages feature the equipment players use, from a controller with twin thumbsticks to a headset with a curved microphone. The stepped edges of three hearts echo the pixels in classic games."
 },
 {
 "id": "waterfall",
