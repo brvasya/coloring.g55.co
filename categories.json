@@ -285,6 +285,11 @@
 "description": "Giraffe coloring pages feature long necks and coats with large patches. In the close-up portrait, a smiling giraffe tilts its head toward a tiny butterfly on its nose."
 },
 {
+"id": "animals-golden-retriever",
+"name": "Golden Retriever",
+"description": "Golden Retriever coloring pages show the breed’s floppy ears, broad muzzle and feathery coat. In the front view, the dog holds a stick that stretches past both ears, with its paws side by side below."
+},
+{
 "id": "animals-horse",
 "name": "Horse",
 "description": "Horse coloring pages show grazing, running, bathing, and stable life across a variety of outdoor settings. Printable scenes include a horse beside a pasture fence, one galloping along the beach, and another drinking beneath a willow by a stream. A sandy paddock, an open corral, and a hay-filled stable introduce different places to focus on the animal's pose. Weather changes appear in a horse sheltering under an oak during rain and another wearing a winter blanket in a snowy field."
@@ -293,6 +298,11 @@
 "id": "animals-hummingbird",
 "name": "Hummingbird",
 "description": "Hummingbird coloring pages show the bird’s long, slender bill and the spread of its wings in flight. The nest below gives a sense of how small the eggs are beside the bird."
+},
+{
+"id": "animals-husky",
+"name": "Husky",
+"description": "Husky coloring pages pair a Siberian husky looking up at the moon with a puppy nestled in a winter mitten. Both dogs have pointed ears and distinctive facial markings. The adult’s layered fur offers finer detail, while the puppy design has broad shapes and a bold snowflake."
 },
 {
 "id": "animals-jaguar",
