@@ -285,6 +285,11 @@
 "description": "Jaguar coloring pages highlight the big cat’s rounded ears and spotted coat. In the sleeping portrait, small rosettes cover the forehead and front paws, with wide tropical leaves on either side."
 },
 {
+"id": "animals-kitten",
+"name": "Kitten",
+"description": "Kitten coloring pages show a tabby peeking out of a rain boot, a kitten in a strawberry hood and two cats touching noses. Start with a simple face or color the stripes on the little kitten leaning over a fence beside a puppy."
+},
+{
 "id": "animals-lion",
 "name": "Lion",
 "description": "Lion coloring pages feature standing, roaming, resting, and grooming poses in savanna settings. Printable designs place a lion on a termite mound, roaring from a rocky outcrop, and walking along a winding trail. Quieter pictures show the animal sleeping beneath an acacia or drinking beside reeds at a waterhole. Stretching, scratching a tree, and shaking rain from a thick mane bring attention to movement and body position, with rocks, trees, grass, and water providing different surroundings."
@@ -333,6 +338,11 @@
 "id": "animals-penguin",
 "name": "Penguin",
 "description": "Penguin coloring pages include fluffy chicks, winter sports, and Antarctic wildlife. A baby penguin hatches from a cracked egg, an emperor balances an egg on his feet, and a gentoo carries a pebble to its nest. Playful scenes show skiing, ice fishing, and hanging a Christmas ornament, while geometric triangles and a snowflake mandala add patterned designs."
+},
+{
+"id": "animals-puppy",
+"name": "Puppy",
+"description": "Puppy coloring pages include a floppy-eared pup carrying a striped sock and a sleepy one on a crescent moon. Look for the upturned nose of a howling husky, the long ears of a beagle and the daisy in a golden retriever’s mouth."
 },
 {
 "id": "animals-reindeer",
@@ -1095,6 +1105,11 @@
 "description": "Hibiscus coloring pages show the rippled edges of tropical blossoms. See how the broad petals overlap when you look at the same kind of flower from the front and the side."
 },
 {
+"id": "flower-rose",
+"name": "Rose",
+"description": "Rose coloring pages show how tightly curled petals open into wider layers around a bloom. In the overhead view of a floating rose, two loose petals drift on the water below the flower."
+},
+{
 "id": "flower-sunflower",
 "name": "Sunflower",
 "description": "Sunflower coloring pages pair the broad petals of a fully open flower with the tightly folded shapes of a bud. Small seed outlines leave room to add a pattern of your own."
@@ -1438,6 +1453,11 @@
 "id": "hazbin-hotel-vaggie",
 "name": "Vaggie",
 "description": "Vaggie coloring pages feature printable Hazbin Hotel character scenes with spears, wings, costumes, and hotel activities. Designs include her blouse and skirt, pilot dress, nightgown, Exorcist uniform, and a wedding dress with roses. Other pages show filming a commercial, reviewing footage, greeting Sir Pentious, and sharing moments with Charlie Morningstar. Hotel entrances, bedrooms, television sets, city alleys, and lobby scenes provide different surroundings for the individual outfits and paired character compositions."
+},
+{
+"id": "heart",
+"name": "Heart",
+"description": "Heart coloring pages range from three easy nested outlines to a mandala with eight repeating hearts. A winding path crosses the fields inside one heart, while another wears round glasses and a beret. The winged Valentine has a bow to color."
 },
 {
 "id": "hello-kitty",
