@@ -320,6 +320,11 @@
 "description": "Golden Retriever coloring pages show the breed’s floppy ears, broad muzzle and feathery coat. In the front view, the dog holds a stick that stretches past both ears, with its paws side by side below."
 },
 {
+"id": "animals-hamster",
+"name": "Hamster",
+"description": "Hamster coloring pages show a small pet with round ears and fluffy cheeks. The exercise wheel frames its whiskers, tiny paws and open smile."
+},
+{
 "id": "animals-horse",
 "name": "Horse",
 "description": "Horse coloring pages show grazing, running, bathing, and stable life across a variety of outdoor settings. Printable scenes include a horse beside a pasture fence, one galloping along the beach, and another drinking beneath a willow by a stream. A sandy paddock, an open corral, and a hay-filled stable introduce different places to focus on the animal's pose. Weather changes appear in a horse sheltering under an oak during rain and another wearing a winter blanket in a snowy field."
@@ -448,6 +453,11 @@
 "id": "animals-shark",
 "name": "Shark",
 "description": "Shark coloring pages range from simple outlines to ocean scenes with recognizable species. A great white breaches a wave, a striped tiger shark passes a sunken anchor, and a blacktip reef shark weaves through coral. Other printable pictures feature a saw shark with a toothed snout, a nurse shark resting beneath a rocky ledge, and a shark mandala filled with curling waves."
+},
+{
+"id": "animals-sheep",
+"name": "Sheep",
+"description": "Sheep coloring pages show a woolly sheep with a flower in its mouth. Curled fleece, split hooves and a wooden fence give the farm scene a mix of rounded shapes and straight lines."
 },
 {
 "id": "animals-sloth",
@@ -768,6 +778,11 @@
 "id": "christian",
 "name": "Christian",
 "description": "Christian coloring pages focus on symbols of faith, including the cross and the dove. In the printable design, the dove carries an olive branch beneath a fan of rays. The open center of the cross leaves room for a pattern of your own."
+},
+{
+"id": "christian-angel",
+"name": "Angel",
+"description": "Angel coloring pages feature a winged figure in a flowing robe. Large feathers, a halo and small stars surround the angel’s folded arms."
 },
 {
 "id": "christian-christmas",
@@ -1215,6 +1230,11 @@
 "description": "Fallout coloring pages focus on the equipment found in the wasteland. The power armor portrait pairs broad shoulder plates with smaller mechanical details around the helmet and collar."
 },
 {
+"id": "firefighter",
+"name": "Firefighter",
+"description": "Firefighter coloring pages highlight the gear firefighters wear and carry. A helmet, gloves, boots and a hose appear in this full-length portrait of a waving firefighter."
+},
+{
 "id": "flags",
 "name": "Flags",
 "description": "Flags coloring pages show national flags with the bands and shapes left open for coloring. The flag of Monaco has two horizontal bands. Color the upper band red and leave the lower one white."
@@ -1315,6 +1335,11 @@
 "description": "Candy coloring pages feature smiling gummy bears, striped candy corn and jelly beans spilling from a polka dot bag. Visit a shop with two lollipops on the roof, fill a gumball machine with color or pick a pattern for each twisted wrapper. A tray of candy hearts and a box of nine chocolate truffles offer smaller shapes to color."
 },
 {
+"id": "food-cookies",
+"name": "Cookies",
+"description": "Cookies coloring pages show chocolate chip cookies piled inside a round jar. The tilted lid leaves a cookie peeking out of the top, and a scalloped bite marks one of the cookies in front."
+},
+{
 "id": "food-cupcake",
 "name": "Cupcake",
 "description": "Cupcake coloring pages feature swirls of frosting topped with a cherry, fresh strawberries or a unicorn horn. A cat face pairs with a paw print on the wrapper. Holiday cupcakes wear a witch hat or a Christmas tree made of icing, and one cupcake sits beside a double scoop of ice cream."
@@ -1348,6 +1373,11 @@
 "id": "food-vegetable",
 "name": "Vegetable",
 "description": "Vegetable coloring pages cover garden plots, farm fields, market displays, and kitchen arrangements in printable designs of individual and smiling produce. Carrots, onions, pumpkins, lettuce, cauliflower, tomatoes, eggplants, and potatoes appear in soil, bowls, lunchboxes, and market displays. Greenhouses, raised beds, wheelbarrows, and farmhouse tables connect the growing and serving settings. Some compositions focus on a single vegetable, while others arrange garden produce around one main character with leaves, baskets, crates, or a salad bowl."
+},
+{
+"id": "food-watermelon",
+"name": "Watermelon",
+"description": "Watermelon coloring pages turn slices of summer fruit into treats on sticks. Each wedge has a narrow rind and outlined seeds, with plenty of space between them."
 },
 {
 "id": "football",
@@ -1985,6 +2015,11 @@
 "description": "Mushroom coloring pages range from a single bolete beside an oak leaf to a cluster of spotted caps with a curling fern. A smiling mushroom hugs a heart, bell-shaped caps grow among crystals and flowers, and spirals wind across a mushroom surrounded by melting stars."
 },
 {
+"id": "music",
+"name": "Music",
+"description": "Music coloring pages pair a swirling treble clef and notes with an acoustic guitar. The flowing lines of the staff and the straight strings of the guitar make two different patterns to color."
+},
+{
 "id": "my-little-pony",
 "name": "My Little Pony",
 "description": "My Little Pony coloring pages feature printable character portraits, magical adventures and everyday activities across Equestria. Twilight Sparkle's books, Rainbow Dash's flight scenes, Fluttershy's animal companions and Rarity's dressmaking give the ponies different subjects. Applejack appears around Sweet Apple Acres, while Pinkie Pie brings cakes, balloons and a party cannon into the gallery. Royal ponies, Spike, younger characters and newer-generation figures expand the selection across libraries, farms, castles and fantasy locations, combining individual designs with recognizable objects and shared settings."
@@ -2445,6 +2480,11 @@
 "description": "September coloring pages mark the start of school and the first signs of fall. A backpack, books and an apple sit beneath a pair of falling maple leaves."
 },
 {
+"id": "seasons-snow-globe",
+"name": "Snow Globe",
+"description": "Snow globe coloring pages hold miniature scenes of a lighthouse, a mountain lake and a decorated Christmas tree. Other globes feature a penguin in earmuffs, a waving snowman and a stocking filled with gifts."
+},
+{
 "id": "seasons-snowflakes",
 "name": "Snowflakes",
 "description": "These printable coloring pages feature snowflakes with wide points, rounded tips, heart-shaped ends, and playful faces. Detailed designs include fernlike ice crystals, repeating geometric patterns, a concentric snowflake mandala, and an arched stained glass window. Winter scenes show a child catching snowflakes and a snowman watching them fall. Christmas designs include a faceted ornament hanging from a pine branch and a snowflake tipped with holly leaves."
@@ -2535,6 +2575,11 @@
 "description": "Space coloring pages take a closer look at the Moon, Saturn’s rings and the storms on Jupiter. Follow the eight planets in order from the Sun, color the arms of a spiral galaxy or join an astronaut on a spacewalk. A rocket, a winged spaceship and a three-eyed alien appear in separate scenes."
 },
 {
+"id": "space-planet",
+"name": "Planet",
+"description": "Planet coloring pages take a close look at a ringed world with cloud bands. A cratered moon and three stars surround the planet and its tilted rings."
+},
+{
 "id": "space-star",
 "name": "Star",
 "description": "Star coloring pages range from a single five-point star with wide bands to a quilt with six patchwork stars. Follow a shooting star over snowy peaks, find the North Star above a log cabin or color a little star in a striped nightcap. Repeating patterns, a rainbow and a Christmas star with holly offer more designs to try."
@@ -2603,6 +2648,11 @@
 "id": "sports-cheerleading",
 "name": "Cheerleading",
 "description": "Cheerleading coloring pages show a cheerleader balancing on one foot during a high kick. The ribbons in the pom-poms and the pleats in the uniform leave space for alternating team colors."
+},
+{
+"id": "sports-hockey",
+"name": "Hockey",
+"description": "Hockey coloring pages feature a goalie guarding the net, a striped jersey with gloves and a taped stick beside a puck. Try a team color on the jersey stripes and repeat it on the goalie’s pads."
 },
 {
 "id": "sprunki",
