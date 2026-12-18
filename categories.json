@@ -710,6 +710,11 @@
 "description": "Care Bears coloring pages feature the bears and their distinctive belly badges. Cheer Bear has a rainbow on her tummy and a heart on each foot."
 },
 {
+"id": "castle",
+"name": "Castle",
+"description": "Castle coloring pages feature medieval towers, arched gateways and stone walls. Follow the curved staircase up the hillside to the gate and look for the narrow windows high in the keep."
+},
+{
 "id": "chiikawa",
 "name": "Chiikawa",
 "description": "Chiikawa coloring pages include snacks, home activities, outdoor tasks, and scenes with Hachiware and Usagi. Printable designs show Chiikawa eating broccoli, enjoying an ice cream on a bench, carrying strawberries, and holding a donut. A birthday candle, a blanket at home, and a raincoat in a puddle introduce different everyday moments. Other pictures show Chiikawa drawing Hachiware, completing a jigsaw puzzle, studying for a weeding exam, and sharing ramen in Hachiware's cave."
@@ -2365,6 +2370,16 @@
 "description": "Seasons coloring pages follow changes in nature and outdoor activities through spring, summer, fall, and winter. Spring pictures include blossoms, ducklings, garden planting, and kite flying, while summer scenes move to the beach, swimming pool, campsite, and picnic blanket. Autumn designs feature falling leaves, apple picking, pumpkins, woodland animals, and harvest baskets; winter pages show snowmen, sledding, skating, snowy cabins, and warm clothing. A four-season tree and a seasonal wheel bring the year together, with bold outlines and open spaces across the printable collection."
 },
 {
+"id": "seasons-april",
+"name": "April",
+"description": "April coloring pages pair spring flowers with rainy weather. Tulips fill a boot under an open umbrella, with large raindrops and ripples in the puddle below."
+},
+{
+"id": "seasons-december",
+"name": "December",
+"description": "December coloring pages show holiday decorations in the snow. A bow, two bells and sprigs of holly decorate an evergreen wreath on a wooden door."
+},
+{
 "id": "seasons-fall",
 "name": "Fall",
 "description": "Fall coloring pages bring together autumn leaves, pumpkins, woodland animals, and seasonal activities in printable outline drawings. Children pick apples, rake leaves, jump into leaf piles, and ride a farm wagon pulled by a tractor. Foxes, owls, squirrels, hedgehogs, and other animals appear with acorns, mushrooms, and pumpkins. Cozy settings include a porch, cottage, park bench, bookstore, and window, while sweaters, pies, and warm drinks add indoor subjects. Leaf mandalas, sunflowers, gourds, and Hello Fall lettering provide decorative designs with open coloring areas."
@@ -2385,9 +2400,24 @@
 "description": "March coloring pages explore the change from winter to spring. A lion under a rain cloud and a lamb in the sunshine illustrate the saying about March coming in like a lion and going out like a lamb."
 },
 {
+"id": "seasons-may",
+"name": "May",
+"description": "May coloring pages celebrate spring blooms with a May Day basket. Tulips and daisies rise above a ribbon bow, and a butterfly spreads its scalloped wings inside the handle."
+},
+{
 "id": "seasons-november",
 "name": "November",
 "description": "November coloring pages bring together late autumn weather and Thanksgiving traditions. Two maple leaves fall around a turkey bundled in a striped scarf beside a slice of pie."
+},
+{
+"id": "seasons-october",
+"name": "October",
+"description": "October coloring pages bring Halloween and autumn leaves together. A pumpkin wears a buckled witch hat beneath a crescent moon, with two bats flying overhead."
+},
+{
+"id": "seasons-september",
+"name": "September",
+"description": "September coloring pages mark the start of school and the first signs of fall. A backpack, books and an apple sit beneath a pair of falling maple leaves."
 },
 {
 "id": "seasons-snowflakes",
