@@ -215,6 +215,11 @@
 "description": "Cat coloring pages include kittens, groups of fluffy cats, everyday activities, and imaginative feline characters. Printable scenes show a kitten with a bread basket, kittens beside a star balloon, and a cat holding a pumpkin inside a flower wreath. A reading cat on the grass and a girl surrounded by cats on a subway introduce different settings. Upright cat portraits sit alongside anime-inspired characters, giving the gallery a mixture of familiar pet shapes, human-and-cat scenes, and costume or character details."
 },
 {
+"id": "animals-cow",
+"name": "Cow",
+"description": "Cow coloring pages range from an easy smiling face to a realistic side view of a cow in a halter. Try the long, wavy locks of a Highland cow or the big patches on a calf resting beside a pumpkin."
+},
+{
 "id": "animals-dog",
 "name": "Dog",
 "description": "Dog coloring pages feature puppies resting, playing, and spending time with other dogs, alongside imaginative character designs. Printable pictures include a puppy beside a food bowl, one sleeping on a folded blanket, and another chewing a bone on a rug. Baskets, collars, and rope toys provide different objects across the scenes. A mother resting with her puppies adds a family group, while a glasses-wearing dog reading a document and an anime dog character bring a playful contrast to the pet-focused pictures."
@@ -238,6 +243,11 @@
 "id": "animals-farm",
 "name": "Farm Animal",
 "description": "Farm animal coloring pages feature familiar faces from the barnyard. A calf and a chick share a spot by the fence, with broad patches on the calf and tiny toes on the chick to color."
+},
+{
+"id": "animals-fish",
+"name": "Fish",
+"description": "Fish coloring pages feature a striped angelfish, a fantail goldfish, a koi beside a lily pad and a betta with flowing fins. For a simpler picture, choose the round little fish blowing a heart-shaped bubble."
 },
 {
 "id": "animals-flamingo",
@@ -278,6 +288,11 @@
 "id": "animals-lion",
 "name": "Lion",
 "description": "Lion coloring pages feature standing, roaming, resting, and grooming poses in savanna settings. Printable designs place a lion on a termite mound, roaring from a rocky outcrop, and walking along a winding trail. Quieter pictures show the animal sleeping beneath an acacia or drinking beside reeds at a waterhole. Stretching, scratching a tree, and shaking rain from a thick mane bring attention to movement and body position, with rocks, trees, grass, and water providing different surroundings."
+},
+{
+"id": "animals-monkey",
+"name": "Monkey",
+"description": "Monkey coloring pages include a grinning monkey peeking through banana leaves and a laughing monkey in a party hat popping out of a gift box. The easy face drawing has big round ears and a wide smile."
 },
 {
 "id": "animals-ocean",
