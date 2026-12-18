@@ -410,6 +410,11 @@
 "description": "Ladybug coloring pages show a beetle spreading its wings, climbing an ear of wheat and sleeping on a crescent moon. Large spots on a mushroom scene give preschoolers space to color, while flowers and paisley curls fill a more detailed design."
 },
 {
+"id": "animals-leopard",
+"name": "Leopard",
+"description": "Leopard coloring pages highlight the markings of a resting big cat. Rounded ears and long whiskers stand out above two paws that curl over a tree branch."
+},
+{
 "id": "animals-lion",
 "name": "Lion",
 "description": "Lion coloring pages feature standing, roaming, resting, and grooming poses in savanna settings. Printable designs place a lion on a termite mound, roaring from a rocky outcrop, and walking along a winding trail. Quieter pictures show the animal sleeping beneath an acacia or drinking beside reeds at a waterhole. Stretching, scratching a tree, and shaking rain from a thick mane bring attention to movement and body position, with rocks, trees, grass, and water providing different surroundings."
@@ -500,9 +505,19 @@
 "description": "Reindeer coloring pages show the animal’s branching antlers, thick coat and split hooves. The grazing calf has small forks at the tips of its young antlers."
 },
 {
+"id": "animals-rhino",
+"name": "Rhino",
+"description": "Rhino coloring pages show a rhinoceros cooling off in the mud. Two horns, a broad muzzle and rounded shoulders form large spaces to color among the smaller bubbles and ripples."
+},
+{
 "id": "animals-rooster",
 "name": "Rooster",
 "description": "Rooster coloring pages show a scalloped comb above the beak and a wattle below it. The crowing rooster stretches its neck high, showing off the pointed feathers around its chest."
+},
+{
+"id": "animals-safari",
+"name": "Safari",
+"description": "Safari coloring pages pair a close encounter with a giraffe and a view across the grassland. The giraffe’s patches and the deep grooves in the jeep’s tires offer two different patterns to color."
 },
 {
 "id": "animals-seahorse",
@@ -598,6 +613,11 @@
 "id": "animals-wolf",
 "name": "Wolf",
 "description": "Wolf coloring pages range from a simple smiling face to a realistic profile with layers of fur. A wolf wades through a creek, a pup sleeps beneath a falling leaf, and two wolves sit together with their muzzles raised in a howl."
+},
+{
+"id": "animals-zebra",
+"name": "Zebra",
+"description": "Zebra coloring pages bring the stripes of a mother and foal into close view. The wide bands along their necks narrow into small curves around their eyes and noses."
 },
 {
 "id": "animals-zoo",
@@ -1515,6 +1535,11 @@
 "description": "Pizza coloring pages show a whole tomato and basil pizza, a slice with mushrooms and a pepperoni pizza with stretchy cheese. Two cat chefs show different stages of pizza making, from choosing toppings to opening the box."
 },
 {
+"id": "food-popcorn",
+"name": "Popcorn",
+"description": "Popcorn coloring pages feature a movie snack piled high above the rim of a striped tub. Each puffy kernel has its own outline, with a large star on the front to color separately."
+},
+{
 "id": "food-strawberry",
 "name": "Strawberry",
 "description": "Strawberry coloring pages show the fruit inside and out. Compare the seeds on a whole berry with the center of a sliced one, then follow the curved stems down to the pointed leaves."
@@ -2258,6 +2283,11 @@
 "id": "nature-garden",
 "name": "Garden",
 "description": "Garden coloring pages follow a path through flowers to a picket gate. Climbing roses cover an arched trellis, with daisies and a watering can beside the stepping stones."
+},
+{
+"id": "nature-jungle",
+"name": "Jungle",
+"description": "Jungle coloring pages follow the water from the top of a rocky cascade to a quiet pool. Hanging vines, tall trees and a large tropical flower frame the scene."
 },
 {
 "id": "nature-leaves",
@@ -3143,6 +3173,11 @@
 "id": "vehicles-boat",
 "name": "Boat",
 "description": "Boat coloring pages show a tugboat on the water near a lighthouse. Round fenders, a striped smokestack and a small flag distinguish the boat from the tower in the distance."
+},
+{
+"id": "vehicles-bus",
+"name": "Bus",
+"description": "Bus coloring pages feature a vintage coach ready for a trip. Its divided windshield, long row of side windows and striped body leave plenty of room to design a paint scheme."
 },
 {
 "id": "vehicles-car",
