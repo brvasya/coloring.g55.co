@@ -2835,6 +2835,11 @@
 "description": "Bowling coloring pages show a ball scattering four striped pins and a close-up of a ball with swirling bands. The wide stripes leave room for a different color in each curve."
 },
 {
+"id": "sports-boxing",
+"name": "Boxing",
+"description": "Boxing coloring pages show a bear practicing a straight punch on a heavy bag and a pair of gloves hanging by their laces. Look for the stitching along the palm of one glove and the stripes on both cuffs."
+},
+{
 "id": "sports-cheerleading",
 "name": "Cheerleading",
 "description": "Cheerleading coloring pages show a cheerleader balancing on one foot during a high kick. The ribbons in the pom-poms and the pleats in the uniform leave space for alternating team colors."
@@ -2848,6 +2853,21 @@
 "id": "sports-hockey",
 "name": "Hockey",
 "description": "Hockey coloring pages feature a goalie guarding the net, a striped jersey with gloves and a taped stick beside a puck. Try a team color on the jersey stripes and repeat it on the goalie’s pads."
+},
+{
+"id": "sports-karate",
+"name": "Karate",
+"description": "Karate coloring pages show a student performing a standing bow. The overlapping collar, knotted belt and folded cuffs divide the uniform into broad areas and narrow bands."
+},
+{
+"id": "sports-lacrosse",
+"name": "Lacrosse",
+"description": "Lacrosse coloring pages give a close look at the shape of a stick and its woven pocket. Small diamonds fill the wide head, while diagonal bands wrap around the long handle."
+},
+{
+"id": "sports-swimming",
+"name": "Swimming",
+"description": "Swimming coloring pages take you into a pool lane with a young swimmer. Rows of floats stretch into the distance on either side of the swim cap, and splashes rise above the ripples."
 },
 {
 "id": "sports-tennis",
