@@ -535,6 +535,11 @@
 "description": "Baseball coloring pages bring the details of the game into close view, from the stitches on a baseball to the leather laces of a glove and the grain of a wooden bat."
 },
 {
+"id": "basketball",
+"name": "Basketball",
+"description": "Basketball coloring pages range from a close-up of the ball to a full outdoor court seen from above. A player dribbles in midstride, a ball hovers above the hoop, and a smiling basketball wears sneakers. Separate designs feature a star jersey and high-tops with lightning bolts."
+},
+{
 "id": "batman",
 "name": "Batman",
 "description": "Batman coloring pages bring together different versions of the hero, his equipment, and encounters with allies and villains. Printable scenes include the Dark Knight on the Batpod, an armored confrontation with Superman, and an Arkham Knight investigation inside a factory. Batman Beyond introduces flight between Neo-Gotham skyscrapers, while an Animated Series encounter features Man-Bat in a laboratory. LEGO designs add the Batmobile, Scuttler, Robin, and a Phantom Zone projector, giving the collection distinct interpretations of Gotham adventures."
@@ -1573,6 +1578,11 @@
 "id": "holiday-valentines-day",
 "name": "Valentine's Day",
 "description": "Valentine's Day coloring pages bring together heart designs, Cupid, flowers, and treats in printable pictures. Large hearts, a mosaic, and a floral mandala offer different patterns, while rose bouquets, love letters, and chocolate boxes feature ribbons, petals, and other details. Animal scenes show a puppy carrying an envelope, a kitten playing with a ribbon, and penguins sharing a heart. Other pages feature children making and exchanging Valentine cards, a heart-shaped hot air balloon, and holiday scenes with Bluey and Hello Kitty."
+},
+{
+"id": "house",
+"name": "House",
+"description": "House coloring pages show homes of different sizes, from a tiny house on wheels to a mansion with a fountain. A ladder leads to a tree house, a vine curls around a fairy house, and an open dollhouse reveals four furnished rooms. Other designs feature a farmhouse porch, a glass balcony and a flower garden."
 },
 {
 "id": "i-spy",
