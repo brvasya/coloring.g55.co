@@ -190,6 +190,16 @@
 "description": "Bear coloring pages feature a round-eared cub sitting in the grass. A bee hovers just above the cub’s nose. Broad outlines leave plenty of room for coloring the fur and belly, with smaller spaces in the paw pads and the bee’s stripes."
 },
 {
+"id": "animals-bee",
+"name": "Bee",
+"description": "Bee coloring pages show striped bodies, curved antennae and delicate wing patterns. A smiling bee leaves a looping trail, a bumblebee rests on clover and a honey bee walks across dripping honeycomb. A woven hive offers a different pattern of coils and ties."
+},
+{
+"id": "animals-bird",
+"name": "Bird",
+"description": "Bird coloring pages feature a songbird carrying a twig, a blue jay with an acorn and a robin singing on holly. A sleeping bird in a teacup has broad, rounded shapes, while a nest with three eggs has bands of interwoven twigs."
+},
+{
 "id": "animals-bunny",
 "name": "Bunny",
 "description": "Bunny coloring pages mix rabbit portraits with flowers, food, decorative objects, and imaginative character designs. These printable pictures include a bunny carrying a vase, holding bouquets of lavender or lily of the valley, and pulling an oversized carrot. A bunny-shaped teapot with cherry blossoms and cake adds a different kind of subject to the gallery. Baby-rabbit and bunny-face designs focus on ears, whiskers, noses, and fluffy tails, while an anime bunny character introduces clothing details alongside the animal scenes."
@@ -228,6 +238,11 @@
 "id": "animals-dolphin",
 "name": "Dolphin",
 "description": "Dolphin coloring pages show a dolphin diving toward branching coral, a smiling calf beneath a heart-shaped bubble, and a dolphin peeking above the waves. The easy design has just a few wide shapes, while the underwater scenes add details such as tail flukes and bubbles."
+},
+{
+"id": "animals-duck",
+"name": "Duck",
+"description": "Duck coloring pages range from a simple smiling face to a mallard asleep on the water. Spread wings and splashes fill the landing scene. A sun hat with a bow and a bathtub full of bubbles appear in the playful duck pictures."
 },
 {
 "id": "animals-eagle",
@@ -398,6 +413,11 @@
 "id": "animals-turtle",
 "name": "Turtle",
 "description": "Turtle coloring pages feature hatchlings, pond turtles, and sea turtles in printable designs. A painted turtle basks on a log, a red-eared slider climbs onto a rock, and an eastern box turtle walks through oak leaves. Other pages show baby sea turtles crawling toward the waves, an overhead turtle shell pattern, and a sea turtle life cycle from egg to adult."
+},
+{
+"id": "animals-whale",
+"name": "Whale",
+"description": "Whale coloring pages highlight the long flippers and ridged throat of a humpback whale. A plume of spray rises over its head as it breaks through the waves."
 },
 {
 "id": "animals-wolf",
