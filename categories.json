@@ -250,6 +250,11 @@
 "description": "Caterpillar coloring pages feature a small caterpillar peeking out of a large apple. Rounded antennae and curved body segments stand out against the broad shape of the fruit."
 },
 {
+"id": "animals-cheetah",
+"name": "Cheetah",
+"description": "Cheetah coloring pages show the markings of this spotted cat up close. The curved lines on the face stand out among rows of small spots, with tall grasses and a distant tree framing the portrait."
+},
+{
 "id": "animals-chicken",
 "name": "Chicken",
 "description": "Chicken coloring pages show a nesting hen with eggs tucked beneath her wing. The rounded comb, layers of feathers and straw nest give young artists different shapes to color."
@@ -448,6 +453,11 @@
 "id": "animals-penguin",
 "name": "Penguin",
 "description": "Penguin coloring pages include fluffy chicks, winter sports, and Antarctic wildlife. A baby penguin hatches from a cracked egg, an emperor balances an egg on his feet, and a gentoo carries a pebble to its nest. Playful scenes show skiing, ice fishing, and hanging a Christmas ornament, while geometric triangles and a snowflake mandala add patterned designs."
+},
+{
+"id": "animals-pets",
+"name": "Pets",
+"description": "Pet coloring pages bring a puppy, a kitten and a goldfish together. The collar tag, striped tail and pebbles at the bottom of the bowl give each part of the picture a different detail to color."
 },
 {
 "id": "animals-polar-bear",
@@ -1400,6 +1410,11 @@
 "description": "Fruit coloring pages range from printable orchard and market scenes to kitchen arrangements and picnics with whole fruits and smiling characters. Apples, mangoes, cherries, blueberries, peaches, bananas, pears, and watermelons appear in baskets, crates, bowls, and lunchboxes. Other pages pair fruit with lemonade, smoothies, toast, breakfast dishes, or juice glasses. The settings move from growing fruit on branches to market stalls and served snacks, giving the collection a range of individual fruit studies and small food arrangements."
 },
 {
+"id": "food-hot-chocolate",
+"name": "Hot Chocolate",
+"description": "Hot chocolate coloring pages feature a café cup with whipped cream and a Christmas mug shaped like a boot. Choose between chocolate curls and rolled wafers or a marshmallow topping with holly on the rim."
+},
+{
 "id": "food-ice-cream",
 "name": "Ice Cream",
 "description": "Printable Ice Cream coloring pages bring together cones, sundaes, sandwiches, floats, rolled ice cream, and frozen desserts with character faces. Designs include unicorn ice cream beneath a rainbow, a smiling truck near a park, and carts on seaside boardwalks. Cafe counters, diner tables, festival booths, picnic blankets, and birthday settings provide different surroundings for the treats. An anime girl holding a giant ice cream adds a character scene alongside the collection's dessert-focused pictures."
@@ -1528,6 +1543,11 @@
 "id": "geometry-dash",
 "name": "Geometry Dash",
 "description": "Geometry Dash coloring pages follow the player icon through obstacle courses built from simple shapes. The cube jumps between floating blocks, a row of sharp spikes and a gear."
+},
+{
+"id": "gnome",
+"name": "Gnome",
+"description": "Gnome coloring pages feature a bearded garden gnome in a floppy pointed hat. A large mushroom serves as his seat, with two daisies growing below his boots."
 },
 {
 "id": "godzilla",
@@ -2550,6 +2570,11 @@
 "description": "Snow globe coloring pages hold miniature scenes of a lighthouse, a mountain lake and a decorated Christmas tree. Other globes feature a penguin in earmuffs, a waving snowman and a stocking filled with gifts."
 },
 {
+"id": "seasons-snowfall",
+"name": "Snow",
+"description": "Snow coloring pages capture a park during a snowfall. A snow-covered bench, a lamppost and two footprints sit beneath a mix of large flakes and small drifting dots."
+},
+{
 "id": "seasons-snowflakes",
 "name": "Snowflakes",
 "description": "These printable coloring pages feature snowflakes with wide points, rounded tips, heart-shaped ends, and playful faces. Detailed designs include fernlike ice crystals, repeating geometric patterns, a concentric snowflake mandala, and an arched stained glass window. Winter scenes show a child catching snowflakes and a snowman watching them fall. Christmas designs include a faceted ornament hanging from a pine branch and a snowflake tipped with holly leaves."
@@ -2948,6 +2973,11 @@
 "id": "vehicles-fire-truck",
 "name": "Fire Truck",
 "description": "Fire truck coloring pages give a close look at firefighting equipment. The front view shows a roof cannon spraying water above the light bar. Broad windshield panels leave plenty of space for color, with smaller sections in the grille, headlights, and tire treads."
+},
+{
+"id": "vehicles-helicopter",
+"name": "Helicopter",
+"description": "Helicopter coloring pages show a helicopter in flight above the mountains. The side view makes it easy to spot the cockpit windows, landing skids and two different rotors."
 },
 {
 "id": "vehicles-hot-air-balloon",
