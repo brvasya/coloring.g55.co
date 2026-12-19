@@ -210,6 +210,11 @@
 "description": "Bear coloring pages feature a round-eared cub sitting in the grass. A bee hovers just above the cub’s nose. Broad outlines leave plenty of room for coloring the fur and belly, with smaller spaces in the paw pads and the bee’s stripes."
 },
 {
+"id": "animals-beaver",
+"name": "Beaver",
+"description": "Beaver coloring pages show a leafy twig in a beaver’s paws and a dam built from much larger branches. Look for the two wide front teeth, the diamond pattern on the paddle-shaped tail and the trickle of water between the sticks."
+},
+{
 "id": "animals-bee",
 "name": "Bee",
 "description": "Bee coloring pages show striped bodies, curved antennae and delicate wing patterns. A smiling bee leaves a looping trail, a bumblebee rests on clover and a honey bee walks across dripping honeycomb. A woven hive offers a different pattern of coils and ties."
@@ -365,6 +370,11 @@
 "description": "Hamster coloring pages show a small pet with round ears and fluffy cheeks. The exercise wheel frames its whiskers, tiny paws and open smile."
 },
 {
+"id": "animals-hippo",
+"name": "Hippo",
+"description": "Hippo coloring pages show a calf taking a step, a smiling face behind a water lily and a full-grown hippopotamus opening its jaws in a yawn. The simple outlines of the walking calf leave broad spaces for color."
+},
+{
 "id": "animals-horse",
 "name": "Horse",
 "description": "Horse coloring pages show grazing, running, bathing, and stable life across a variety of outdoor settings. Printable scenes include a horse beside a pasture fence, one galloping along the beach, and another drinking beneath a willow by a stream. A sandy paddock, an open corral, and a hay-filled stable introduce different places to focus on the animal's pose. Weather changes appear in a horse sheltering under an oak during rain and another wearing a winter blanket in a snowy field."
@@ -388,6 +398,11 @@
 "id": "animals-jellyfish",
 "name": "Jellyfish",
 "description": "This jellyfish coloring page shows a sea nettle with a scalloped bell, ruffled arms and curling tentacles. Oval markings line the edge of the bell, with bubbles on either side."
+},
+{
+"id": "animals-jungle",
+"name": "Jungle Animals",
+"description": "Jungle animal coloring pages take a close look at life in the treetops. A sloth grips a leafy branch with long curved claws while a toucan balances just above it, its beak tilted toward the sloth."
 },
 {
 "id": "animals-kangaroo",
@@ -423,6 +438,11 @@
 "id": "animals-lizard",
 "name": "Lizard",
 "description": "Lizard coloring pages feature a spotted lizard on a desert rock and a striped chameleon on a branch. Compare the wide toes on the rock with the curled feet gripping the twig."
+},
+{
+"id": "animals-lobster",
+"name": "Lobster",
+"description": "Lobster coloring pages show how a pair of large claws compares with the eight narrow legs below them. Follow the long antennae over the claws and the overlapping plates down to the fan at the tip of the tail."
 },
 {
 "id": "animals-monkey",
@@ -768,6 +788,11 @@
 "id": "beach",
 "name": "Beach",
 "description": "Beach coloring pages follow the shoreline from a lifeguard tower to a hammock between coconut palms. A seal balances a beach ball, a hibiscus decorates a surfboard, and a floral spiral fills a nautilus shell beside the waves."
+},
+{
+"id": "beach-seashell",
+"name": "Seashell",
+"description": "Seashell coloring pages range from a simple trio of shells to a tall spiral filled with flowers and paisley patterns. Follow the flared lip of a conch, the wavy edges of an open clam or the five petals on a sand dollar."
 },
 {
 "id": "bible",
@@ -2278,6 +2303,11 @@
 "id": "nature-cactus",
 "name": "Cactus",
 "description": "Cactus coloring pages feature a tall cactus with two curved arms and three blossoms. Long vertical lines contrast with the zigzags on the flowerpot."
+},
+{
+"id": "nature-coral-reef",
+"name": "Coral Reef",
+"description": "Coral reef coloring pages feature the winding ridges of brain coral, the delicate branches of a sea fan and the broad shelves of plate coral. Striped fish swim above the reef, and a sea turtle dives toward a starfish."
 },
 {
 "id": "nature-garden",
