@@ -1585,6 +1585,11 @@
 "description": "Dress coloring pages feature a button-front sundress, a princess dress with puff sleeves, a floral wedding gown, a one-shoulder dress and a prom dress. Color broad skirt panels, follow the folds of a ruffle or pick out the flowers along a bridal train."
 },
 {
+"id": "fashion-hat",
+"name": "Hat",
+"description": "Hat coloring pages feature the curved crown and broad brim of a sun hat. A large ribbon bow leaves room for bold colors, with smaller spaces in the daisy petals at its center."
+},
+{
 "id": "fashion-jewelry",
 "name": "Jewelry",
 "description": "Jewelry coloring pages feature a pearl necklace and heart earrings, a diamond ring in an open box and loose gemstones in five different cuts. Compare the long points of a crystal cluster with the triangular facets of a single diamond."
@@ -1758,6 +1763,11 @@
 "id": "food-lollipop",
 "name": "Lollipop",
 "description": "Lollipop coloring pages feature candy shapes on sticks. In this bouquet, a round swirl sits between a striped heart and a flower with six petals. A wide ribbon ties all three sticks together."
+},
+{
+"id": "food-pickle",
+"name": "Pickle",
+"description": "Pickle coloring pages include a whole dill pickle with two crinkle-cut slices and a smiling pickle peeking out of a jar. Look for the small groups of seeds in the slices and the bubbles in the brine."
 },
 {
 "id": "food-pizza",
