@@ -510,6 +510,11 @@
 "description": "Lynx coloring pages focus on the wild cat’s tufted ears and thick cheek ruffs. The front view makes it easy to match the markings on both sides of the face."
 },
 {
+"id": "animals-mammoth",
+"name": "Mammoth",
+"description": "Mammoth coloring pages show the shaggy coat and sweeping tusks of a woolly mammoth. In the front view, the trunk curls up between the tusks just below a thick fringe of hair."
+},
+{
 "id": "animals-monkey",
 "name": "Monkey",
 "description": "Monkey coloring pages include a grinning monkey peeking through banana leaves and a laughing monkey in a party hat popping out of a gift box. The easy face drawing has big round ears and a wide smile."
@@ -630,6 +635,11 @@
 "description": "Rooster coloring pages show a scalloped comb above the beak and a wattle below it. The crowing rooster stretches its neck high, showing off the pointed feathers around its chest."
 },
 {
+"id": "animals-saber-tooth-tiger",
+"name": "Saber-Toothed Tiger",
+"description": "Saber-toothed tiger coloring pages feature the long, curved teeth of Smilodon. The close-up portrait leaves room to color each spot and follow the pointed tufts of fur around the cheeks."
+},
+{
 "id": "animals-safari",
 "name": "Safari",
 "description": "Safari coloring pages pair a close encounter with a giraffe and a view across the grassland. The giraffe’s patches and the deep grooves in the jeep’s tires offer two different patterns to color."
@@ -705,6 +715,11 @@
 "description": "Starfish coloring pages show a smiling sea star above a scallop shell. Follow the circles along its five arms or give each arm a different color."
 },
 {
+"id": "animals-sugar-glider",
+"name": "Sugar Glider",
+"description": "Sugar glider coloring pages show how a fold of skin stretches between the front and back legs in flight. A view from the front puts the wide eyes, forehead stripe and long tail in sight."
+},
+{
 "id": "animals-tiger",
 "name": "Tiger",
 "description": "Tiger coloring pages include cub portraits and playful scenes with logs, flowers, leaves, and shallow water. These printable designs show a seated cub with its paws together, one chasing a butterfly, and another peeking from a hollow fallen trunk. Climbing and balancing compositions place the cub on a sloping tree or above a puddle. A reflection in a pond, a roll through fallen leaves, and a tentative paw in a pool give the collection several ways to depict exploration and movement."
@@ -738,6 +753,11 @@
 "id": "animals-wolf",
 "name": "Wolf",
 "description": "Wolf coloring pages range from a simple smiling face to a realistic profile with layers of fur. A wolf wades through a creek, a pup sleeps beneath a falling leaf, and two wolves sit together with their muzzles raised in a howl."
+},
+{
+"id": "animals-wombat",
+"name": "Wombat",
+"description": "Wombat coloring pages feature a stocky Australian marsupial with small ears and a broad nose. The seated wombat faces forward with its claws just above a sprig of eucalyptus."
 },
 {
 "id": "animals-zebra",
