@@ -515,6 +515,16 @@
 "description": "Octopus coloring pages show how these sea animals curl their arms and use objects on the ocean floor for shelter. In the coconut shell scene, small circles trace the suckers on two arms, while larger spots dot the octopus’s head."
 },
 {
+"id": "animals-opossum",
+"name": "Opossum",
+"description": "Opossum coloring pages feature a round-eared opossum resting on a tree branch. Its pointed snout, fine whiskers and long curling tail stand out against the broad leaves."
+},
+{
+"id": "animals-ostrich",
+"name": "Ostrich",
+"description": "Ostrich coloring pages show the bird’s long neck and two-toed feet. In the standing pose, the small folded wing and curved tail feathers stand out against the fluffy body."
+},
+{
 "id": "animals-otter",
 "name": "Otter",
 "description": "Otter coloring pages show a whiskered otter with its catch. Look for the fins on the fish, the curved tail on the rock and the ripples around the reeds."
@@ -653,6 +663,11 @@
 "id": "animals-spring",
 "name": "Spring Animal",
 "description": "Spring animal coloring pages pair wildlife with fresh shoots and flowers. A young badger peers out of its burrow at a butterfly perched on a tulip."
+},
+{
+"id": "animals-squid",
+"name": "Squid",
+"description": "Squid coloring pages range from a smiling squid waving under two hearts to a giant squid swimming below a submarine. Look for the two long tentacles that reach beyond the shorter arms."
 },
 {
 "id": "animals-squirrel",
