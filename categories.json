@@ -190,6 +190,11 @@
 "description": "Alligator coloring pages focus on the broad snout, rows of teeth and bumpy ridges of this wetland reptile. Tall reeds frame the smiling alligator in a close-up portrait."
 },
 {
+"id": "animals-ant",
+"name": "Ant",
+"description": "See how an ant’s six legs spread across a leaf, then follow tunnels through an ant farm to four chambers of eggs. Two smiling ants peek out from different hiding places, one inside an anthill and the other behind a strawberry."
+},
+{
 "id": "animals-arctic",
 "name": "Arctic Animals",
 "description": "Arctic animal coloring pages pair a walrus on the ice with a narwhal in the water. Compare the walrus’s two smooth tusks with the stripes on the narwhal’s single tusk."
@@ -303,6 +308,11 @@
 "id": "animals-dolphin",
 "name": "Dolphin",
 "description": "Dolphin coloring pages show a dolphin diving toward branching coral, a smiling calf beneath a heart-shaped bubble, and a dolphin peeking above the waves. The easy design has just a few wide shapes, while the underwater scenes add details such as tail flukes and bubbles."
+},
+{
+"id": "animals-dragonfly",
+"name": "Dragonfly",
+"description": "Four wings spread across a daisy, a ring of lotus petals or a cluster of hearts in these dragonfly coloring pages. Choose the smiling dragonfly for broad spaces or follow the small curls and teardrops in the mandala."
 },
 {
 "id": "animals-duck",
@@ -850,6 +860,11 @@
 "description": "Book coloring pages give readers space to design their own covers and bookmarks. The stack of three hardcovers has a different picture on each spine, from a crescent moon to a sprig of leaves."
 },
 {
+"id": "books-library",
+"name": "Library",
+"description": "Library coloring pages take you from the steps of a columned building to the checkout desk and a cozy reading chair. Follow a cart of books through the library or find the kitten sleeping beneath shelves built into a tree."
+},
+{
 "id": "books-three-little-pigs",
 "name": "Three Little Pigs",
 "description": "Three Little Pigs coloring pages feature the piglets from the classic fairy tale. Look for all three in the arched window of their brick house. One wears a straw hat, and the other two have matching collars."
@@ -1015,6 +1030,11 @@
 "description": "Cute Christmas coloring pages feature smiling holiday decorations, bundled-up animals, and simple scenes with bold outlines. A baby reindeer wears a bow, a kitten peeks out of a stocking, and two penguins share a sled. Kawaii designs include a tree with a smiling face, a ribbon-tied candy cane, and a mug of hot chocolate with marshmallows. The printable collection also includes Santa, gingerbread cookies, and a snowman inside a snow globe."
 },
 {
+"id": "christmas-dog",
+"name": "Christmas Dog",
+"description": "Christmas dog coloring pages include a golden retriever in a holly wreath, a corgi wearing antlers and a dachshund sniffing a candy cane. Look for a beagle puppy in a stocking and a sleepy pup curled around a starry ornament."
+},
+{
 "id": "christmas-easy",
 "name": "Easy Christmas",
 "description": "Easy Christmas coloring pages use simple holiday shapes with plenty of room for crayons. The striped candle has a single flame, broad bands and a sprig of holly at its base."
@@ -1093,6 +1113,11 @@
 "id": "community-helpers",
 "name": "Community Helpers",
 "description": "Community Helpers coloring pages show people at work and the tools they use. A teacher holds up a picture book, a police officer signals traffic to stop, and a doctor gives a teddy bear a checkup. Look for the wrench, dental mirror and rolled plans in the other portraits."
+},
+{
+"id": "community-helpers-teacher",
+"name": "Teacher",
+"description": "A teacher at a globe, a guitar lesson and a gym teacher with a soccer ball show different parts of a school day. Color a bouquet of pencils and daisies for teacher appreciation, or draw a lesson on the empty classroom board."
 },
 {
 "id": "construction",
@@ -1988,6 +2013,11 @@
 "id": "holiday-new-year",
 "name": "New Year",
 "description": "New Year coloring pages cover the countdown to midnight with printable pictures of clocks, fireworks, and the Times Square ball drop. The collection includes Happy New Year lettering, a 2027 design, a January 1 calendar, and a child writing resolutions. Other scenes show family celebrations, children blowing party horns, and dancers under a disco ball. Simple designs feature balloons, bells, and party hats, while a mandala, fireworks over famous landmarks, and festive animals offer different shapes and details to color."
+},
+{
+"id": "holiday-ramadan",
+"name": "Ramadan",
+"description": "Crescent moons and hanging lanterns appear above mosque domes and on a sleepy cloud in these Ramadan coloring pages. A boy raises his hands in prayer, and dates, water and soup are set out for iftar."
 },
 {
 "id": "holiday-st-patricks-day",
