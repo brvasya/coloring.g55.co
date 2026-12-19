@@ -1475,6 +1475,11 @@
 "description": "Fashion coloring pages pair a cropped jacket and pleated skirt with accessories such as a quilted purse and a high-top sneaker. Explore garment details from the stitched pockets on overalls to the pins holding a wrap blouse on a dress form."
 },
 {
+"id": "fashion-crown",
+"name": "Crown",
+"description": "Crown coloring pages include a diamond crown, a princess crown with heart jewels and a tiara with curling vines. A king’s crown has jeweled arches and fur trim, while a queen’s crown rests on a tasseled cushion."
+},
+{
 "id": "fashion-dress",
 "name": "Dress",
 "description": "Dress coloring pages feature a button-front sundress, a princess dress with puff sleeves, a floral wedding gown, a one-shoulder dress and a prom dress. Color broad skirt panels, follow the folds of a ruffle or pick out the flowers along a bridal train."
@@ -2333,6 +2338,11 @@
 "id": "moana",
 "name": "Moana",
 "description": "Moana coloring pages bring the voyage out onto the ocean. The canoe’s curved sail has a spiral sun at its center, with smaller patterns along the hull and rope loops around the mast."
+},
+{
+"id": "money",
+"name": "Money",
+"description": "Money coloring pages show bills, stacked coins, an open wallet and a bank with four columns. Kids can count coins on a stack, spot a coin going into a piggy bank and see how many have collected in a savings jar."
 },
 {
 "id": "monster",
