@@ -1000,6 +1000,11 @@
 "description": "Camping coloring pages start with a packed backpack and a lakeside hammock. Choose a camper trailer under a string of pennants or a motorhome parked in the mountains. Two stacked s’mores show the layers of a campfire treat, and a sleepy bunny snuggles into a sleeping bag."
 },
 {
+"id": "candle",
+"name": "Candle",
+"description": "Candle coloring pages start with a single flame above a tall pillar of melting wax. A daisy rests beside the candleholder, with two leaves spreading along its rim."
+},
+{
 "id": "care-bears",
 "name": "Care Bears",
 "description": "Care Bears coloring pages feature the bears and their distinctive belly badges. Cheer Bear has a rainbow on her tummy and a heart on each foot."
@@ -1765,6 +1770,11 @@
 "description": "Lollipop coloring pages feature candy shapes on sticks. In this bouquet, a round swirl sits between a striped heart and a flower with six petals. A wide ribbon ties all three sticks together."
 },
 {
+"id": "food-muffin",
+"name": "Muffin",
+"description": "Muffin coloring pages pair a cracked chocolate chip top with a blueberry muffin dotted with star-shaped berry centers. Both muffins sit in pleated wrappers with a few extra toppings scattered below."
+},
+{
 "id": "food-pickle",
 "name": "Pickle",
 "description": "Pickle coloring pages include a whole dill pickle with two crinkle-cut slices and a smiling pickle peeking out of a jar. Look for the small groups of seeds in the slices and the bubbles in the brine."
@@ -1903,6 +1913,11 @@
 "id": "geometry-dash",
 "name": "Geometry Dash",
 "description": "Geometry Dash coloring pages follow the player icon through obstacle courses built from simple shapes. The cube jumps between floating blocks, a row of sharp spikes and a gear."
+},
+{
+"id": "gift",
+"name": "Gift",
+"description": "Gift coloring pages feature a tall present wrapped in polka dots. Two wide loops form the bow above the lid, and a heart-shaped tag hangs over the ribbon."
 },
 {
 "id": "gnome",
@@ -2223,6 +2238,11 @@
 "id": "kids-kindergarten",
 "name": "Kindergarten",
 "description": "Kindergarten coloring pages include a first day in the classroom, a picture book with shape blocks and a toy train for counting practice. Match the hearts and circles on a butterfly or explore the seasons with a spring chick, a beach pail, a squirrel and a snowman. Thanksgiving and Christmas pictures feature a cornucopia and a stocking."
+},
+{
+"id": "kids-playground",
+"name": "Playground",
+"description": "Playground coloring pages show a play tower with a ladder, slide and swing, plus a schoolyard scene with a girl jumping rope at recess."
 },
 {
 "id": "kindness",
