@@ -875,6 +875,11 @@
 "description": "Calico Critters coloring pages feature the animal families also known as Sylvanian Families. Freya, the Chocolate Rabbit sister, wears a polka-dot dress beside a watering can and a tulip."
 },
 {
+"id": "camping",
+"name": "Camping",
+"description": "Camping coloring pages start with a packed backpack and a lakeside hammock. Choose a camper trailer under a string of pennants or a motorhome parked in the mountains. Two stacked s’mores show the layers of a campfire treat, and a sleepy bunny snuggles into a sleeping bag."
+},
+{
 "id": "care-bears",
 "name": "Care Bears",
 "description": "Care Bears coloring pages feature the bears and their distinctive belly badges. Cheer Bear has a rainbow on her tummy and a heart on each foot."
@@ -1400,6 +1405,11 @@
 "description": "Fallout coloring pages focus on the equipment found in the wasteland. The power armor portrait pairs broad shoulder plates with smaller mechanical details around the helmet and collar."
 },
 {
+"id": "farm",
+"name": "Farm",
+"description": "Farm coloring pages follow a winding lane to a barn and silo, then take a closer look at a farmer among cornstalks and a combine beside tall wheat. A piglet peeks over a stable door. At the market, crates of fresh produce sit above a basket of eggs."
+},
+{
 "id": "firefighter",
 "name": "Firefighter",
 "description": "Firefighter coloring pages highlight the gear firefighters wear and carry. A helmet, gloves, boots and a hose appear in this full-length portrait of a waving firefighter."
@@ -1900,9 +1910,24 @@
 "description": "Fourth of July coloring pages feature stars, stripes and fireworks for Independence Day. A parade hat has a wide brim and a band of three stars, with curling streamers on either side."
 },
 {
+"id": "holiday-earth-day",
+"name": "Earth Day",
+"description": "Earth Day coloring pages show a sprout growing from the globe, a recycling bin ready for collection and an oak sapling planted in fresh soil. A smiling planet rests on a cloud, while a heart-shaped Earth with two flowers offers wide spaces for younger children."
+},
+{
 "id": "holiday-easter",
 "name": "Easter",
 "description": "Easter coloring pages feature bunnies, decorated eggs, woven baskets, and spring animals in printable designs. Children search for eggs in a garden, dip them in dye, and balance them on spoons, while other pictures show an Easter bonnet, an egg garland, and Ukrainian pysanky. Christian Easter scenes include Palm Sunday, the empty tomb, and a cross surrounded by lilies. An egg mandala and a stained-glass design offer more detail, while Bluey, Hello Kitty, and Snoopy appear in their own Easter scenes."
+},
+{
+"id": "holiday-fathers-day",
+"name": "Father's Day",
+"description": "Father’s Day coloring pages feature a dad in a crown, a father and daughter touching noses and a father and son in matching baseball caps. A pair of teddy bears wear bow ties. For a gift, color a shirt-shaped card or a necktie decorated with stars."
+},
+{
+"id": "holiday-mothers-day",
+"name": "Mother's Day",
+"description": "Mother’s Day coloring pages include a butterfly card, a breakfast tray and a heart pendant with room for a message. A son kisses his mother’s cheek, Grandma shares a gift with her granddaughter, and a kitten snuggles against its mother. The duck and duckling have especially simple outlines."
 },
 {
 "id": "holiday-new-year",
@@ -1923,6 +1948,11 @@
 "id": "holiday-valentines-day",
 "name": "Valentine's Day",
 "description": "Valentine's Day coloring pages bring together heart designs, Cupid, flowers, and treats in printable pictures. Large hearts, a mosaic, and a floral mandala offer different patterns, while rose bouquets, love letters, and chocolate boxes feature ribbons, petals, and other details. Animal scenes show a puppy carrying an envelope, a kitten playing with a ribbon, and penguins sharing a heart. Other pages feature children making and exchanging Valentine cards, a heart-shaped hot air balloon, and holiday scenes with Bluey and Hello Kitty."
+},
+{
+"id": "holiday-veterans-day",
+"name": "Veterans Day",
+"description": "Veterans Day coloring pages feature a smiling veteran in dress uniform, a star medal between laurel branches and a service cap resting on a striped heart. The simple heart design has broad spaces, while the portrait includes smaller details on the jacket and cap."
 },
 {
 "id": "hot-wheels",
