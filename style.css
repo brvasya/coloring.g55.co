@@ -454,6 +454,20 @@ html:has(.viewer[open]) { overflow: hidden; }
 .pagination [rel=prev] { grid-column: 1; justify-self: start; }
 .pagination span { grid-column: 2; font-size: 14px; font-weight: 500; color: var(--copy); }
 .pagination [rel=next] { grid-column: 3; justify-self: end; }
+.policy {
+    max-width: 72ch;
+    padding-block: clamp(28px, 5vw, 64px);
+}
+.policy h2 {
+    margin-top: 1.5em;
+}
+.policy p {
+    margin-top: 10px;
+}
+.policy a {
+    text-decoration: underline;
+    text-underline-offset: .2em;
+}
 footer {
     margin-top: 42px;
     background-color: var(--footer);
