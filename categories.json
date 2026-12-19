@@ -860,6 +860,11 @@
 "description": "Book coloring pages give readers space to design their own covers and bookmarks. The stack of three hardcovers has a different picture on each spine, from a crescent moon to a sprig of leaves."
 },
 {
+"id": "books-fairy-tales",
+"name": "Fairy Tales",
+"description": "Fairy tale coloring pages show Jack looking up at a castle in the clouds and Little Red Riding Hood stepping across an open book. Spot the flowers on Goldilocks’ quilt, trace the trail of pebbles with Hansel and Gretel, or color the swan that the Ugly Duckling sees in the water."
+},
+{
 "id": "books-library",
 "name": "Library",
 "description": "Library coloring pages take you from the steps of a columned building to the checkout desk and a cozy reading chair. Follow a cart of books through the library or find the kitten sleeping beneath shelves built into a tree."
@@ -963,6 +968,11 @@
 "id": "christian-christmas",
 "name": "Christian Christmas",
 "description": "Christian Christmas coloring pages feature traditions such as the Christingle. A candle stands in a ribbon-wrapped orange with four sticks of sweets and a sprig of holly."
+},
+{
+"id": "christian-church",
+"name": "Church",
+"description": "Church coloring pages feature a bell tower topped with a cross. Follow the stepping stones through a patch of daisies to the double doors, then look for the flower shape in the round window above them."
 },
 {
 "id": "christian-cross",
