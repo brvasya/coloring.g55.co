@@ -230,6 +230,11 @@
 "description": "Bird coloring pages feature a songbird carrying a twig, a blue jay with an acorn and a robin singing on holly. A sleeping bird in a teacup has broad, rounded shapes, while a nest with three eggs has bands of interwoven twigs."
 },
 {
+"id": "animals-buffalo",
+"name": "Buffalo",
+"description": "Buffalo coloring pages show a water buffalo among lily pads, a Cape buffalo with a bird on its horn and an American bison grazing on the prairie. Compare the long curved horns, thick horn bases and short pointed horns in the three drawings."
+},
+{
 "id": "animals-bugs",
 "name": "Bugs",
 "description": "Bug coloring pages show a dragonfly above rippling water, a grasshopper on a blade of grass and an ant approaching a wedge of cheese. Follow the spots on a caterpillar’s back or compare the pincers, stripes and spots of three beetles."
@@ -283,6 +288,11 @@
 "id": "animals-cow",
 "name": "Cow",
 "description": "Cow coloring pages range from an easy smiling face to a realistic side view of a cow in a halter. Try the long, wavy locks of a Highland cow or the big patches on a calf resting beside a pumpkin."
+},
+{
+"id": "animals-coyote",
+"name": "Coyote",
+"description": "Coyote coloring pages show a long-legged coyote walking past a prickly pear cactus and a second coyote howling under a crescent moon. Look for the pointed ears and bushy tail in both poses."
 },
 {
 "id": "animals-crab",
@@ -518,6 +528,11 @@
 "id": "animals-panda",
 "name": "Panda",
 "description": "Panda coloring pages leave the round ears, eye patches and paws open for coloring. In the giant panda family portrait, a cub nestles between two large paws beside a stalk of bamboo."
+},
+{
+"id": "animals-panther",
+"name": "Panther",
+"description": "Panther coloring pages include a big cat stepping between jungle leaves, a Florida panther beside a palmetto and a smiling cub hugging a leaf. The front and side views show how the long tail curves behind each cat."
 },
 {
 "id": "animals-parakeet",
