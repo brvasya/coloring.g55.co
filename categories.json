@@ -1600,9 +1600,19 @@
 "description": "Cupcake coloring pages feature swirls of frosting topped with a cherry, fresh strawberries or a unicorn horn. A cat face pairs with a paw print on the wrapper. Holiday cupcakes wear a witch hat or a Christmas tree made of icing, and one cupcake sits beside a double scoop of ice cream."
 },
 {
+"id": "food-dessert",
+"name": "Dessert",
+"description": "Dessert coloring pages range from a simple cherry-topped jelly to a strawberry parfait in a flowered glass. A smiling pudding and a two-tier stand filled with small pastries offer more treats to color."
+},
+{
 "id": "food-donut",
 "name": "Donut",
 "description": "Donut coloring pages range from a simple ring with a bite missing to a three-layer stack on a cake stand. A kitten sleeps in one donut, while another has a unicorn horn and a crown of roses."
+},
+{
+"id": "food-egg",
+"name": "Egg",
+"description": "Egg coloring pages show plain chicken eggs in a woven basket, an open carton and a striped egg cup. A breakfast plate pairs two sunny-side-up eggs with wavy strips of bacon."
 },
 {
 "id": "food-fruit",
@@ -1633,6 +1643,11 @@
 "id": "food-popcorn",
 "name": "Popcorn",
 "description": "Popcorn coloring pages feature a movie snack piled high above the rim of a striped tub. Each puffy kernel has its own outline, with a large star on the front to color separately."
+},
+{
+"id": "food-popsicle",
+"name": "Popsicle",
+"description": "Popsicle coloring pages include a simple ice pop with two grooves, a sprinkle-covered pop beside an ice cream cone and a rainbow pop on two sticks. The curved rainbow bands end in a pair of clouds."
 },
 {
 "id": "food-strawberry",
@@ -3123,6 +3138,16 @@
 "id": "sprunki-mr-black",
 "name": "Sprunki Mr. Black",
 "description": "Mr. Black coloring pages feature the Sprunki character in his signature top hat and necktie. His normal form has a smooth round head, two oval eyes and a simple flared body."
+},
+{
+"id": "squishies",
+"name": "Squishies",
+"description": "Squishies coloring pages feature soft toys shaped like a kitten, a unicorn, a slice of toast and a cat paw. A stack of smiling toys and a set of NeeDoh shapes offer a choice between little facial details and broad, smooth surfaces."
+},
+{
+"id": "squishies-dumpling",
+"name": "Squishy Dumpling",
+"description": "Squishy dumpling coloring pages follow a round toy with a pleated top from its star clasp case to a crescent moon bed. Holiday pictures tuck the dumpling into a pumpkin pail and a snowflake stocking."
 },
 {
 "id": "squishmallows",
