@@ -285,6 +285,11 @@
 "description": "Crab coloring pages show a smiling crab in a beach bucket. Two open claws reach above the rim, with a shell and starfish nestled in the sand below."
 },
 {
+"id": "animals-crocodile",
+"name": "Crocodile",
+"description": "Choose an easy crocodile face with three teeth, a hatchling in a spotted egg or a swimming crocodile with a long, curved tail. The close-up of a crocodile among water lilies has smaller scales to color."
+},
+{
 "id": "animals-deer",
 "name": "Deer",
 "description": "Deer coloring pages feature a buck with branching antlers, a white-tailed doe looking back and a mule deer beside a cactus. Look for the small oval spots on the sleeping fawn and the fawn touching noses with its mother."
@@ -368,6 +373,11 @@
 "id": "animals-hamster",
 "name": "Hamster",
 "description": "Hamster coloring pages show a small pet with round ears and fluffy cheeks. The exercise wheel frames its whiskers, tiny paws and open smile."
+},
+{
+"id": "animals-hedgehog",
+"name": "Hedgehog",
+"description": "A hedgehog meets a snail on a rock, and a smaller one peeks over the rim of a teacup. Both hedgehog coloring pages have broad rows of pointed quills and rounded paws."
 },
 {
 "id": "animals-hippo",
@@ -700,6 +710,11 @@
 "description": "Art coloring pages put the tools of a painter’s studio within reach. Choose a different color for each dab on the palette or match the stripes on the brush pot to the paint coming out of the tube."
 },
 {
+"id": "art-crayon",
+"name": "Crayon",
+"description": "Three crayons fan out under a rainbow on one coloring page. On the other, a smiling crayon wears a heart-covered wrapper surrounded by little stars. Both designs leave plenty of space to decorate the paper sleeves."
+},
+{
 "id": "aztec",
 "name": "Aztec",
 "description": "Aztec coloring pages draw on the mythology and art of the Mexica. The feathered serpent Quetzalcoatl combines a winding snake body with a crest of long plumes and bands of geometric ornament."
@@ -988,6 +1003,11 @@
 "id": "christmas-candy-cane",
 "name": "Candy Cane",
 "description": "Candy Cane coloring pages feature simple striped canes, blank outlines, and crossed pairs tied with bows. Christmas designs include candy cane hearts, a stocking, a snow globe, and a mug of hot chocolate. Santa and a reindeer each hold a candy cane, and candy cane ornaments hang on a Christmas tree. A repeating pattern and a mandala offer more sections to color."
+},
+{
+"id": "christmas-cat",
+"name": "Christmas Cat",
+"description": "Christmas cat coloring pages feature a tabby wearing a bell, a kitten in a gift box and a fluffy cat asleep on evergreen branches. A striped candy cane and a puppy beneath the mistletoe appear in two more holiday scenes."
 },
 {
 "id": "christmas-cute",
@@ -1725,6 +1745,11 @@
 "description": "Gorilla Tag coloring pages feature the long-armed Monkes from the VR game. A banana peel hat gives this forest avatar a curved outline above its angular face and broad shoulders."
 },
 {
+"id": "graduation",
+"name": "Graduation",
+"description": "Graduation coloring pages include a portrait with falling confetti, a preschool boy holding balloons and a kindergarten girl behind picture blocks. Color a teddy bear graduate or choose a close-up of a cap or a rolled diploma."
+},
+{
 "id": "grand-canyon",
 "name": "Grand Canyon",
 "description": "Grand Canyon coloring pages show the layers of rock along the Colorado River. Follow one band across a cliff face, then look for the same band on the other side of the canyon."
@@ -2370,6 +2395,11 @@
 "description": "Coral reef coloring pages feature the winding ridges of brain coral, the delicate branches of a sea fan and the broad shelves of plate coral. Striped fish swim above the reef, and a sea turtle dives toward a starfish."
 },
 {
+"id": "nature-forest",
+"name": "Forest",
+"description": "Follow a hiker to a waterfall, look for a fairy door in an oak or color the ferns beneath giant trees. The forest coloring pages range from three simple treetops in the sunshine to a fallen log surrounded by flames."
+},
+{
 "id": "nature-garden",
 "name": "Garden",
 "description": "Garden coloring pages follow a path through flowers to a picket gate. Climbing roses cover an arched trellis, with daisies and a watering can beside the stepping stones."
@@ -3008,6 +3038,11 @@
 "id": "sports-cheerleading",
 "name": "Cheerleading",
 "description": "Cheerleading coloring pages show a cheerleader balancing on one foot during a high kick. The ribbons in the pom-poms and the pleats in the uniform leave space for alternating team colors."
+},
+{
+"id": "sports-fishing",
+"name": "Fishing",
+"description": "Fishing coloring pages show a boy with a bending rod, a bass approaching a lure and a boat carrying a net. Look closer at the reel, hooks and bobber, or color a bearded fisherman with a lighthouse behind him."
 },
 {
 "id": "sports-golf",
