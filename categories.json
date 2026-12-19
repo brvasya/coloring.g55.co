@@ -935,6 +935,11 @@
 "description": "Christian Christmas coloring pages feature traditions such as the Christingle. A candle stands in a ribbon-wrapped orange with four sticks of sweets and a sprig of holly."
 },
 {
+"id": "christian-cross",
+"name": "Cross",
+"description": "Cross coloring pages range from a simple double outline with a circle in the center to a Celtic cross with interlaced knots. Roses wind around a wooden cross, daisies fill another, and feathered wings spread behind a jewel. A hilltop scene shows three crosses at sunrise."
+},
+{
 "id": "christian-cute",
 "name": "Cute Christian",
 "description": "Cute Christian coloring pages feature smiling animals and simple symbols of faith. A lamb wears a cross on its collar, with a butterfly just above its ears."
@@ -1033,6 +1038,11 @@
 "id": "christmas-ornament",
 "name": "Christmas Ornament",
 "description": "Christmas ornament coloring pages include round baubles with wide stripes, blank outlines for drawing your own patterns, and ornament shapes to cut out. Other designs feature stars, bells, snowflakes, and character ornaments shaped like Santa, a reindeer, and a snowman. Vintage glass ornaments, filigree patterns, and a floral mandala offer smaller details to color, while a decorated tree, a wreath, and a storage box bring several baubles together."
+},
+{
+"id": "christmas-polar-express",
+"name": "The Polar Express",
+"description": "The Polar Express coloring pages follow a steam train around a snowy bend and show a ticket with a locomotive in the center. The engine has detailed wheels and connecting rods, while the ticket has open panels and a star made of small holes."
 },
 {
 "id": "christmas-rudolph",
@@ -1403,6 +1413,11 @@
 "id": "fallout",
 "name": "Fallout",
 "description": "Fallout coloring pages focus on the equipment found in the wasteland. The power armor portrait pairs broad shoulder plates with smaller mechanical details around the helmet and collar."
+},
+{
+"id": "family",
+"name": "Family",
+"description": "Family coloring pages include grandparents smiling cheek to cheek, parents with a swaddled baby and siblings sharing a high five. A family gathers on a picnic blanket, and a printable family tree has seven open spaces for portraits."
 },
 {
 "id": "farm",
@@ -1910,6 +1925,11 @@
 "description": "Fourth of July coloring pages feature stars, stripes and fireworks for Independence Day. A parade hat has a wide brim and a band of three stars, with curling streamers on either side."
 },
 {
+"id": "holiday-cinco-de-mayo",
+"name": "Cinco de Mayo",
+"description": "Cinco de Mayo coloring pages feature a folklórico dancer, a mariachi musician and a donkey piñata above three pieces of candy. A sombrero with a braided cord and a pair of maracas have repeating bands of diamonds, zigzags and triangles."
+},
+{
 "id": "holiday-earth-day",
 "name": "Earth Day",
 "description": "Earth Day coloring pages show a sprout growing from the globe, a recycling bin ready for collection and an oak sapling planted in fresh soil. A smiling planet rests on a cloud, while a heart-shaped Earth with two flowers offers wide spaces for younger children."
@@ -1923,6 +1943,16 @@
 "id": "holiday-fathers-day",
 "name": "Father's Day",
 "description": "Father’s Day coloring pages feature a dad in a crown, a father and daughter touching noses and a father and son in matching baseball caps. A pair of teddy bears wear bow ties. For a gift, color a shirt-shaped card or a necktie decorated with stars."
+},
+{
+"id": "holiday-hanukkah",
+"name": "Hanukkah",
+"description": "Hanukkah coloring pages show a boy opening a bag of gelt and a girl serving potato latkes. A Star of David hangs from a bow around nine striped candles. A plate of jelly doughnuts includes one cut open to show the filling."
+},
+{
+"id": "holiday-memorial-day",
+"name": "Memorial Day",
+"description": "Memorial Day coloring pages pair remembrance poppies with a helmet resting on a cross and a folded American flag beside a candle. The petals and stars have broad open shapes, while the helmet strap and flower centers add smaller details."
 },
 {
 "id": "holiday-mothers-day",
