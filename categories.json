@@ -375,6 +375,11 @@
 "description": "Golden Retriever coloring pages show the breed’s floppy ears, broad muzzle and feathery coat. In the front view, the dog holds a stick that stretches past both ears, with its paws side by side below."
 },
 {
+"id": "animals-goose",
+"name": "Goose",
+"description": "Goose coloring pages feature a Canada goose among lily pads, a fluffy gosling and a tall goose beside cattails. Mother Goose reads a storybook, and a silly goose wears a cooking pot for a hat."
+},
+{
 "id": "animals-gorilla",
 "name": "Gorilla",
 "description": "Gorilla coloring pages bring the expressive face of a great ape into close view. The rounded ears and broad nose contrast with the pointed tufts of fur around the cheeks."
@@ -578,6 +583,11 @@
 "id": "animals-safari",
 "name": "Safari",
 "description": "Safari coloring pages pair a close encounter with a giraffe and a view across the grassland. The giraffe’s patches and the deep grooves in the jeep’s tires offer two different patterns to color."
+},
+{
+"id": "animals-scorpion",
+"name": "Scorpion",
+"description": "Scorpion coloring pages give a close look at the eight jointed legs, large pincers and curved tail of this arachnid. A view from above shows how the segments fit together from the body to the stinger."
 },
 {
 "id": "animals-seahorse",
