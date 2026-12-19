@@ -1470,6 +1470,16 @@
 "description": "Farm coloring pages follow a winding lane to a barn and silo, then take a closer look at a farmer among cornstalks and a combine beside tall wheat. A piglet peeks over a stable door. At the market, crates of fresh produce sit above a basket of eggs."
 },
 {
+"id": "fashion",
+"name": "Fashion",
+"description": "Fashion coloring pages pair a cropped jacket and pleated skirt with accessories such as a quilted purse and a high-top sneaker. Explore garment details from the stitched pockets on overalls to the pins holding a wrap blouse on a dress form."
+},
+{
+"id": "fashion-dress",
+"name": "Dress",
+"description": "Dress coloring pages feature a button-front sundress, a princess dress with puff sleeves, a floral wedding gown, a one-shoulder dress and a prom dress. Color broad skirt panels, follow the folds of a ruffle or pick out the flowers along a bridal train."
+},
+{
 "id": "firefighter",
 "name": "Firefighter",
 "description": "Firefighter coloring pages highlight the gear firefighters wear and carry. A helmet, gloves, boots and a hose appear in this full-length portrait of a waving firefighter."
