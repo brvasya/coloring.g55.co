@@ -200,6 +200,11 @@
 "description": "Arctic animal coloring pages pair a walrus on the ice with a narwhal in the water. Compare the walrus’s two smooth tusks with the stripes on the narwhal’s single tusk."
 },
 {
+"id": "animals-armadillo",
+"name": "Armadillo",
+"description": "Armadillo coloring pages feature the broad bands and small armor plates that cover this animal’s back. Look for the curved tail above the shell and the tiny flower just below the snout."
+},
+{
 "id": "animals-axolotl",
 "name": "Axolotl",
 "description": "Axolotl coloring pages feature swimming, resting, and exploring among freshwater plants and lake-bottom objects. Printable scenes include an axolotl on a smooth stone, a young one emerging from an egg, and two swimming around water lily stems. Submerged roots, a hollow log, and an arch of aquatic plants create distinct settings without changing the main subject. Feeding and investigation scenes add a small worm and a freshwater snail, placing the axolotl's curved tail and body poses in a variety of underwater situations."
@@ -430,6 +435,11 @@
 "description": "Husky coloring pages pair a Siberian husky looking up at the moon with a puppy nestled in a winter mitten. Both dogs have pointed ears and distinctive facial markings. The adult’s layered fur offers finer detail, while the puppy design has broad shapes and a bold snowflake."
 },
 {
+"id": "animals-hyena",
+"name": "Hyena",
+"description": "Hyena coloring pages show the rounded ears, high shoulders and short mane of a spotted hyena. The large spots leave room to try different patterns across the coat."
+},
+{
 "id": "animals-jaguar",
 "name": "Jaguar",
 "description": "Jaguar coloring pages highlight the big cat’s rounded ears and spotted coat. In the sleeping portrait, small rosettes cover the forehead and front paws, with wide tropical leaves on either side."
@@ -465,6 +475,11 @@
 "description": "Ladybug coloring pages show a beetle spreading its wings, climbing an ear of wheat and sleeping on a crescent moon. Large spots on a mushroom scene give preschoolers space to color, while flowers and paisley curls fill a more detailed design."
 },
 {
+"id": "animals-lemur",
+"name": "Lemur",
+"description": "Lemur coloring pages feature a ring-tailed lemur with large eyes and a long striped tail. Follow the rings from behind the seated lemur’s leg to the tip high above its ears."
+},
+{
 "id": "animals-leopard",
 "name": "Leopard",
 "description": "Leopard coloring pages highlight the markings of a resting big cat. Rounded ears and long whiskers stand out above two paws that curl over a tree branch."
@@ -488,6 +503,11 @@
 "id": "animals-lobster",
 "name": "Lobster",
 "description": "Lobster coloring pages show how a pair of large claws compares with the eight narrow legs below them. Follow the long antennae over the claws and the overlapping plates down to the fan at the tip of the tail."
+},
+{
+"id": "animals-lynx",
+"name": "Lynx",
+"description": "Lynx coloring pages focus on the wild cat’s tufted ears and thick cheek ruffs. The front view makes it easy to match the markings on both sides of the face."
 },
 {
 "id": "animals-monkey",
@@ -588,6 +608,11 @@
 "id": "animals-raccoon",
 "name": "Raccoon",
 "description": "Raccoon coloring pages show a masked woodland animal at the edge of a stream. Wide bands curve around its bushy tail as its front paws make ripples in the water."
+},
+{
+"id": "animals-red-panda",
+"name": "Red Panda",
+"description": "Red panda coloring pages highlight the markings around the eyes and the wide rings on the tail. A red panda draped over a branch gives a close look at its face and front paws."
 },
 {
 "id": "animals-reindeer",
