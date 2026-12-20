@@ -1690,6 +1690,11 @@
 "description": "Shoe coloring pages show a pair of Mary Janes from above. Color the daisy buttons and scalloped toes to match, or try a different color combination on each shoe."
 },
 {
+"id": "fashion-spa",
+"name": "Spa and Skin Care",
+"description": "Spa coloring pages include a lotus beside stacked stones, a robe with matching slippers and rolled towels tied with bows. For skin care designs, try a tray of creams, a sheet mask with cucumber slices or a bar of soap surrounded by bubbles."
+},
+{
 "id": "fashion-ugly-sweater",
 "name": "Ugly Sweater",
 "description": "Ugly sweater coloring pages mix holiday pictures with mismatched sleeve patterns. Start with a goose tangled in Christmas lights, then pick different colors for the polka dots, zigzags and rows of snowflakes."
@@ -2313,6 +2318,21 @@
 "id": "house",
 "name": "House",
 "description": "House coloring pages show homes of different sizes, from a tiny house on wheels to a mansion with a fountain. A ladder leads to a tree house, a vine curls around a fairy house, and an open dollhouse reveals four furnished rooms. Other designs feature a farmhouse porch, a glass balcony and a flower garden."
+},
+{
+"id": "house-furniture",
+"name": "Furniture",
+"description": "Furniture coloring pages range from a single rocking chair to a bedroom set with matching tulips. Choose a sleigh bed or stacked bunks, follow the curves of a rolltop desk or plan a repeating pattern for a patchwork blanket."
+},
+{
+"id": "house-kitchen",
+"name": "Kitchen",
+"description": "Kitchen coloring pages include a country sink with a sleeping cat nearby and a strawberry kitchen with a matching clock and cake. Pick out the loops of a whisk, decorate a plate with daisies or color the fruit in a blender."
+},
+{
+"id": "house-rooms",
+"name": "Rooms",
+"description": "Room coloring pages take you inside a home, from a study with an open window to a bedroom with a bunny bed. Find a book by the fireplace, two socks hanging in the laundry room and a record player beneath trailing plants."
 },
 {
 "id": "i-spy",
