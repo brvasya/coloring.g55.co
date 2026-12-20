@@ -1270,6 +1270,11 @@
 "description": "Circus coloring pages take you inside the striped big top. Color a clown’s spotted bow tie, a lion’s little crown or the beach ball a seal balances on its nose. A giraffe rides in a starry wagon behind a steam engine."
 },
 {
+"id": "city",
+"name": "City",
+"description": "City coloring pages take you from a striped crosswalk to a skyline reflected in the water. Look for the bakery under a striped awning, a rowboat beneath a stone bridge and the tall spire of an Art Deco skyscraper. In London and Paris, follow the river walk or take a seat outside a cafe."
+},
+{
 "id": "community-helpers",
 "name": "Community Helpers",
 "description": "Community Helpers coloring pages show people at work and the tools they use. A teacher holds up a picture book, a police officer signals traffic to stop, and a doctor gives a teddy bear a checkup. Look for the wrench, dental mirror and rolled plans in the other portraits."
@@ -2753,6 +2758,11 @@
 "id": "nature-coral-reef",
 "name": "Coral Reef",
 "description": "Coral reef coloring pages feature the winding ridges of brain coral, the delicate branches of a sea fan and the broad shelves of plate coral. Striped fish swim above the reef, and a sea turtle dives toward a starfish."
+},
+{
+"id": "nature-desert",
+"name": "Desert",
+"description": "Desert coloring pages pair wide stretches of sand and rock with close views of desert life. Follow a trail past sandstone buttes, find the reflections of three palms in an oasis and pick out the tiny spines on a barrel cactus. A camel wears a blanket edged with tassels."
 },
 {
 "id": "nature-forest",
