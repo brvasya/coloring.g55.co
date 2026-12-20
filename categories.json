@@ -2580,6 +2580,11 @@
 "description": "Music coloring pages pair a swirling treble clef and notes with an acoustic guitar. The flowing lines of the staff and the straight strings of the guitar make two different patterns to color."
 },
 {
+"id": "music-instruments",
+"name": "Musical Instruments",
+"description": "Musical instrument coloring pages feature a violin and bow, an electric guitar, a trumpet and several kinds of drums. Compare the four strings on the violin with the six on the guitar, or try out patterns on the maracas and congas."
+},
+{
 "id": "my-little-pony",
 "name": "My Little Pony",
 "description": "My Little Pony coloring pages feature printable character portraits, magical adventures and everyday activities across Equestria. Twilight Sparkle's books, Rainbow Dash's flight scenes, Fluttershy's animal companions and Rarity's dressmaking give the ponies different subjects. Applejack appears around Sweet Apple Acres, while Pinkie Pie brings cakes, balloons and a party cannon into the gallery. Royal ponies, Spike, younger characters and newer-generation figures expand the selection across libraries, farms, castles and fantasy locations, combining individual designs with recognizable objects and shared settings."
@@ -3128,6 +3133,11 @@
 "id": "seasons-summer",
 "name": "Summer",
 "description": "Summer coloring pages bring together beach scenes, frozen treats, water activities, and outdoor adventures in printable outline drawings. Sandcastles, seashells, palm trees, beach toys, and a lighthouse appear alongside swimming, surfing, snorkeling, sailing, and kayaking. Children fly a kite, ride a bicycle, toss water balloons, and roast marshmallows, while picnic food and a barbecue add familiar summer subjects. Flowers, insects, a hammock, a coastal road trip, and a summer mandala complete the collection, with broad white areas and clear outlines throughout."
+},
+{
+"id": "seasons-tornado",
+"name": "Tornado",
+"description": "Tornado coloring pages show two shapes a funnel can take. Broad bands of wind sweep leaves over a field in one drawing. In the more realistic scene, a slender funnel twists down from layered clouds beyond a country road."
 },
 {
 "id": "seasons-weather",
