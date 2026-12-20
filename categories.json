@@ -1845,6 +1845,11 @@
 "description": "Donut coloring pages range from a simple ring with a bite missing to a three-layer stack on a cake stand. A kitten sleeps in one donut, while another has a unicorn horn and a crown of roses."
 },
 {
+"id": "food-drinks",
+"name": "Drinks",
+"description": "Drinks coloring pages include a glass of fizzy soda, a pineapple juice box and a pitcher with cucumber and mint. Choose a patterned cup or color the mountain sunrise on a reusable water bottle."
+},
+{
 "id": "food-egg",
 "name": "Egg",
 "description": "Egg coloring pages show plain chicken eggs in a woven basket, an open carton and a striped egg cup. A breakfast plate pairs two sunny-side-up eggs with wavy strips of bacon."
@@ -1903,6 +1908,11 @@
 "id": "food-strawberry",
 "name": "Strawberry",
 "description": "Strawberry coloring pages show the fruit inside and out. Compare the seeds on a whole berry with the center of a sliced one, then follow the curved stems down to the pointed leaves."
+},
+{
+"id": "food-tea",
+"name": "Tea",
+"description": "Set the table for a tea party, join two teddy bears on a picnic or color a rose teacup. These tea coloring pages also show how loose leaves, a matcha whisk and a glass of iced tea look close up."
 },
 {
 "id": "food-vegetable",
@@ -2773,6 +2783,11 @@
 "id": "nature-volcano",
 "name": "Volcano",
 "description": "Volcano coloring pages show an eruption from the crater to the foot of the mountain. Follow the streams of lava past rocky ridges toward the two palm trees."
+},
+{
+"id": "nature-water",
+"name": "Water",
+"description": "Trace a river under a stone bridge, follow a forest stream or watch a drop splash into a pool. Water coloring pages also show a garden rain barrel, a stone well and a fish swimming below floating litter."
 },
 {
 "id": "nfl",
