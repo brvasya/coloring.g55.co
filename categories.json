@@ -2770,6 +2770,11 @@
 "description": "Jungle coloring pages follow the water from the top of a rocky cascade to a quiet pool. Hanging vines, tall trees and a large tropical flower frame the scene."
 },
 {
+"id": "nature-landscape",
+"name": "Landscape",
+"description": "Landscape coloring pages follow a winding road through terraced fields, stone steps into a sheep pasture and a stream under a snowy bridge. Watch the sun rise between mountain peaks or set behind a marsh. A smiling sun over two hills offers an easy design with wide spaces."
+},
+{
 "id": "nature-leaves",
 "name": "Leaves",
 "description": "Leaf coloring pages range from a simple heart shape to the fine teeth of an elm leaf. Follow the folds of a fan palm, compare three tropical leaves, or color a repeating pattern of ginkgo fans and pointed leaves."
@@ -3665,6 +3670,11 @@
 "description": "Transformers coloring pages show how vehicle parts fit into a robot’s body. Look for the truck windows on Optimus Prime’s chest and the exhaust stacks beside his shoulders."
 },
 {
+"id": "travel",
+"name": "Travel",
+"description": "Travel coloring pages feature landmarks and scenery from around the world. Follow the Great Wall of China over the hills, climb the steps of the pyramid at Chichen Itza or spot a sailboat in Sydney Harbour. Other designs include the Eiffel Tower, the Leaning Tower of Pisa, Mount Fuji, a Hawaiian hibiscus and an Egyptian pharaoh mask."
+},
+{
 "id": "tree",
 "name": "Tree",
 "description": "Tree coloring pages show how a trunk divides into branches. The bare tree outline leaves room between the boughs to draw spring buds, summer leaves or small patches of snow."
@@ -3723,6 +3733,11 @@
 "id": "unicorn-rainbow",
 "name": "Rainbow Unicorn",
 "description": "Rainbow unicorn coloring pages place printable unicorn scenes beneath arches, across cloud bridges, and along rainbow trails. The designs include galloping unicorns, winged flights, mothers with foals, and two companions touching horns beneath heart-shaped clouds. Rainbows also appear reflected in a lake, above shallow water, and after a puddle-splashing rain shower. Hills, floating islands, meadows, woodland mushrooms, birthday decorations, and shooting stars provide different settings for the collection's recurring rainbow motif."
+},
+{
+"id": "usa",
+"name": "USA",
+"description": "USA coloring pages feature the Liberty Bell, the Statue of Liberty and city views from New York to Seattle. Look for a taxi beneath the Empire State Building, the Chicago skyline reflected in Cloud Gate and a sailboat under the Golden Gate Bridge. San Francisco’s Painted Ladies have three different gables to color."
 },
 {
 "id": "vehicles",
