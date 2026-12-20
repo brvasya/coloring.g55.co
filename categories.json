@@ -835,6 +835,11 @@
 "description": "Three crayons fan out under a rainbow on one coloring page. On the other, a smiling crayon wears a heart-covered wrapper surrounded by little stars. Both designs leave plenty of space to decorate the paper sleeves."
 },
 {
+"id": "art-supplies",
+"name": "Art Supplies",
+"description": "Open a paint box, pick a color for each marker and fill the palette with your own mix of paints. These art supplies coloring pages also show the tools for a paper collage, from colored pencils to glue."
+},
+{
 "id": "aztec",
 "name": "Aztec",
 "description": "Aztec coloring pages draw on the mythology and art of the Mexica. The feathered serpent Quetzalcoatl combines a winding snake body with a crest of long plumes and bands of geometric ornament."
@@ -968,6 +973,11 @@
 "id": "books",
 "name": "Books",
 "description": "Book coloring pages give readers space to design their own covers and bookmarks. The stack of three hardcovers has a different picture on each spine, from a crescent moon to a sprig of leaves."
+},
+{
+"id": "books-bookmarks",
+"name": "Bookmarks",
+"description": "Color a butterfly and sunflower on a tasseled bookmark or follow a trail of paw prints up to a kitten. Cut around the outside of the design to save your place in a book."
 },
 {
 "id": "books-charlottes-web",
