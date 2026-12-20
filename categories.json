@@ -3355,6 +3355,11 @@
 "description": "Cheerleading coloring pages show a cheerleader balancing on one foot during a high kick. The ribbons in the pom-poms and the pleats in the uniform leave space for alternating team colors."
 },
 {
+"id": "sports-chess",
+"name": "Chess",
+"description": "A small pawn faces a king in a long cape, and six smiling pieces pose together for a closer look. The chessboard coloring page leaves all 64 squares open so you can choose your own pair of alternating colors."
+},
+{
 "id": "sports-fishing",
 "name": "Fishing",
 "description": "Fishing coloring pages show a boy with a bending rod, a bass approaching a lure and a boat carrying a net. Look closer at the reel, hooks and bobber, or color a bearded fisherman with a lighthouse behind him."
@@ -3363,6 +3368,11 @@
 "id": "sports-golf",
 "name": "Golf",
 "description": "Golf coloring pages follow a ball from the tee to the putting green. Color the rows of dimples in a close-up, the flag beside the hole or a golf cart with a bag of clubs on the back."
+},
+{
+"id": "sports-gym",
+"name": "Gym",
+"description": "Step inside a gym with a treadmill and a rack of weights, then follow a side stretch on a mat and a run around the track. For bigger spaces to color, try the smiling dumbbell or the jump rope with striped handles."
 },
 {
 "id": "sports-gymnastics",
@@ -3385,6 +3395,11 @@
 "description": "Lacrosse coloring pages give a close look at the shape of a stick and its woven pocket. Small diamonds fill the wide head, while diagonal bands wrap around the long handle."
 },
 {
+"id": "sports-roller-skating",
+"name": "Roller Skating",
+"description": "Look closely at the wheels in these roller skating coloring pages. A high-top skate and a girl gliding in protective pads show the side-by-side style, while an inline skater passes a small cone."
+},
+{
 "id": "sports-skateboarding",
 "name": "Skateboarding",
 "description": "Skateboarding coloring pages show a rider balancing on a curved ramp. The broad deck and helmet leave space for custom designs, with smaller details on the pads and sneakers."
@@ -3400,6 +3415,11 @@
 "description": "Tennis coloring pages show a player preparing to serve, a racket with a wrapped grip and three fuzzy tennis balls. Follow the curved seams on the balls or try a checkerboard pattern between the racket strings."
 },
 {
+"id": "sports-trophies",
+"name": "Trophies",
+"description": "A star and two laurel branches decorate a cup with curled handles. The other trophy coloring pages feature a football on a tapered stand and two figures lifting a globe on the World Cup trophy."
+},
+{
 "id": "sports-volleyball",
 "name": "Volleyball",
 "description": "Volleyball coloring pages feature a ball and the gear players wear on court. The broad panels of the volleyball sit beside a pair of knee pads and laced shoes."
@@ -3408,6 +3428,11 @@
 "id": "sports-wrestling",
 "name": "Wrestling",
 "description": "Wrestling coloring pages feature a wrestler in ear guards, a sumo wrestler in a wide stance and an eagle mask from lucha libre. Follow the ropes around an empty ring or fill the stars and leafy branches on a championship belt."
+},
+{
+"id": "sports-yoga",
+"name": "Yoga",
+"description": "Try a quiet seated pose, a one-legged tree pose or a playful stretch with a striped kitten. These yoga coloring pages leave space around each pose, with small details in the plants, clothing and patterned fur."
 },
 {
 "id": "sprunki",
