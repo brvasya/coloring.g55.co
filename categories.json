@@ -2740,6 +2740,16 @@
 "description": "Northern lights coloring pages show the aurora winding across the sky like a curtain. Try blending two colors along the curves and leaving the small stars white."
 },
 {
+"id": "olympics",
+"name": "Olympics",
+"description": "Olympics coloring pages bring together a podium celebration, a swimmer in the pool and a young athlete carrying the Olympic flag. Follow the five rings where they overlap, then look for olive leaves on the torch and laurel branches on the medal."
+},
+{
+"id": "olympics-winter",
+"name": "Winter Olympics",
+"description": "Winter Olympics coloring pages take you from the ski jump to the ice track. A skier wears a snowflake medal, two racers steer a bobsled around a bend and a speed skater leans into a turn. A curling stone and broom give a closer look at the equipment."
+},
+{
 "id": "one-piece",
 "name": "One Piece",
 "description": "One Piece coloring pages collect printable scenes of the Straw Hat crew and other characters at sea, on islands, and in battle. Luffy adjusts his straw hat or appears in Gear 5, while Zoro trains with swords, Nami charts a route, and Sanji cooks at the Baratie. Chopper, Robin, Usopp, Franky, Brook, Jinbe, and Ace add medical, musical, repair, and combat subjects. Tropical beaches, ship decks, ancient ruins, festival grounds, and moonlit balconies give the gallery a broad range of character activities and settings."
@@ -3355,6 +3365,11 @@
 "description": "Golf coloring pages follow a ball from the tee to the putting green. Color the rows of dimples in a close-up, the flag beside the hole or a golf cart with a bag of clubs on the back."
 },
 {
+"id": "sports-gymnastics",
+"name": "Gymnastics",
+"description": "Gymnastics coloring pages follow a gymnast through a cartwheel, a tucked somersault and a ribbon routine. Try the wide spaces on a simple heart outfit or the tiny circles on a starburst leotard. The high bar and still rings show two different ways gymnasts support their weight."
+},
+{
 "id": "sports-hockey",
 "name": "Hockey",
 "description": "Hockey coloring pages feature a goalie guarding the net, a striped jersey with gloves and a taped stick beside a puck. Try a team color on the jersey stripes and repeat it on the goalie’s pads."
@@ -3388,6 +3403,11 @@
 "id": "sports-volleyball",
 "name": "Volleyball",
 "description": "Volleyball coloring pages feature a ball and the gear players wear on court. The broad panels of the volleyball sit beside a pair of knee pads and laced shoes."
+},
+{
+"id": "sports-wrestling",
+"name": "Wrestling",
+"description": "Wrestling coloring pages feature a wrestler in ear guards, a sumo wrestler in a wide stance and an eagle mask from lucha libre. Follow the ropes around an empty ring or fill the stars and leafy branches on a championship belt."
 },
 {
 "id": "sprunki",
