@@ -3680,6 +3680,11 @@
 "description": "Airplane coloring pages bring together printable passenger jets, historic aircraft, special-purpose planes, and airport operations. Designs show takeoffs, landings, runway movements, a ground marshaller, and suitcases loading onto an Airbus A320. A firefighting drop, a ski-equipped bush plane, a Fokker triplane, and a Spitfire above coastal cliffs introduce different aircraft roles and appearances. Boeing, Cessna, Gulfstream, Antonov, and military transport subjects add model-specific designs alongside smiling cartoon airplanes and city flights."
 },
 {
+"id": "vehicles-bicycle",
+"name": "Bicycles",
+"description": "Compare the high handlebars of a BMX bike with the thick tires of a mountain bike. These bicycle coloring pages also show a cyclist signaling a turn, a helmet with a lightning bolt and a BMX rider in midair."
+},
+{
 "id": "vehicles-boat",
 "name": "Boat",
 "description": "Boat coloring pages show a tugboat on the water near a lighthouse. Round fenders, a striped smokestack and a small flag distinguish the boat from the tower in the distance."
@@ -3693,6 +3698,11 @@
 "id": "vehicles-car",
 "name": "Car",
 "description": "Car coloring pages feature printable everyday vehicles, classic models, performance cars, taxis, and off-road adventures. A hatchback on a city street, a police car by its station, and a limousine outside a hotel introduce familiar road scenes. Other designs focus on a lowrider's hydraulic suspension, a hot rod's exposed engine, drifting, rally racing, and an electric charging stop. Named cars such as the Lamborghini Aventador and Ferrari F40 sit alongside convertibles, stock cars, and a rocky Jeep trail."
+},
+{
+"id": "vehicles-dirt-bike",
+"name": "Dirt Bikes",
+"description": "A motocross rider jumps a dirt mound and another rider pops a wheelie. These dirt bike coloring pages include a simple bike with chunky tires, a helmet with flames and a rider in full protective gear."
 },
 {
 "id": "vehicles-fire-truck",
@@ -3748,6 +3758,11 @@
 "id": "waterfall",
 "name": "Waterfall",
 "description": "Waterfall coloring pages trace the path of falling water from the cliff top to the pool below. The broad streams leave space to blend colors, with smaller patches of foam to pick out along the way."
+},
+{
+"id": "western",
+"name": "Western",
+"description": "Visit a Wild West storefront, color a desert sunset or watch a cowboy wave his hat at the rodeo. Western coloring pages also include a cowgirl in fringed gear, a coiled lasso and cowboy boots decorated with tulips."
 },
 {
 "id": "windmill",
