@@ -1265,6 +1265,11 @@
 "description": "Community Helpers coloring pages show people at work and the tools they use. A teacher holds up a picture book, a police officer signals traffic to stop, and a doctor gives a teddy bear a checkup. Look for the wrench, dental mirror and rolled plans in the other portraits."
 },
 {
+"id": "community-helpers-police",
+"name": "Police",
+"description": "A police officer wears a shoulder radio and a badge that matches the star on her cap. Other police coloring pages show the station, a patrol boat cutting through waves and a helicopter above the clouds. Look closely at the badges to find an eagle and a desert scene."
+},
+{
 "id": "community-helpers-teacher",
 "name": "Teacher",
 "description": "A teacher at a globe, a guitar lesson and a gym teacher with a soccer ball show different parts of a school day. Color a bouquet of pencils and daisies for teacher appreciation, or draw a lesson on the empty classroom board."
@@ -2475,6 +2480,11 @@
 "description": "McDonald’s coloring pages feature a retro restaurant with twin arches, a Happy Meal with a toy race car and a Halloween Boo Bucket. Grimace appears with his arms open wide and on a shake topped with whipped cream."
 },
 {
+"id": "medical",
+"name": "Medical",
+"description": "Step through the hospital doors into a collection of medical coloring pages. Follow the curved tube of a stethoscope, count the fingers on a hand X-ray or color the supplies inside an open first aid kit. A teddy bear tucked into bed keeps a digital thermometer close by."
+},
+{
 "id": "mermaid",
 "name": "Mermaid",
 "description": "Mermaid coloring pages for kids feature underwater scenes with flowing hair and sweeping tails. A mermaid plays a ukulele among bubbles, with a flower above one ear and broad scalloped scales along her tail."
@@ -3553,6 +3563,11 @@
 "id": "teddy-bear",
 "name": "Teddy Bear",
 "description": "Teddy bear coloring pages include a patchwork bear, a picnic on a checked blanket and a tea party with a polka dot teapot. Other bears float with balloons, hold daisies and celebrate with a birthday cake."
+},
+{
+"id": "teeth",
+"name": "Teeth",
+"description": "A wind-up set of teeth wears sneakers, a smiling tooth sports a bow and a sore tooth balances an ice bag on its head. These teeth coloring pages also show a child brushing, a tube of mint toothpaste, a loop of dental floss and a smile with braces."
 },
 {
 "id": "totoro",
