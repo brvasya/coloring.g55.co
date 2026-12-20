@@ -1360,6 +1360,11 @@
 "description": "Kawaii coloring pages feature round animal portraits, smiling snacks, and simple fantasy characters with bold outlines. A koala hugs a eucalyptus branch, an axolotl shows its feathery gills, and a dragon curls its tail beneath its wings. Bubble tea, a bowl of ramen, and a mochi plate share the collection with a mermaid, a rainbow, and a smiling crescent moon. Broad white spaces leave plenty of room to color."
 },
 {
+"id": "dance",
+"name": "Dance",
+"description": "Dance coloring pages show a folk dancer mid-twirl, an Irish step dancer pointing one toe and a tap dancer tipping his hat. Color the laces on a hip hop dancer’s sneakers, fill in the tiles of a disco ball or join a bear and bunny at their dance party."
+},
+{
 "id": "demon-slayer",
 "name": "Demon Slayer",
 "description": "Demon Slayer coloring pages include printable chibi portraits, character pairings, expressive faces, and sword poses. Tanjiro's sword techniques, Nezuko's demon forms, Zenitsu's lightning attacks, and Inosuke's boar mask appear alongside Obanai, Muichiro, Mitsuri, and Tengen. Braided hair, wrapped snakes, small ghost companions, and swords give individual portraits different points of focus. Mountain trails, the Butterfly Mansion, wisteria gardens, and the Mugen Train provide settings for training, travel, and group encounters."
@@ -3703,6 +3708,11 @@
 "id": "winx-club-stella",
 "name": "Winx Club Stella",
 "description": "Winx Club Stella coloring pages follow printable fairy transformations, royal fashions, and scenes shaped around light magic. A sun scepter, a mirror brooch, a crescent-moon bag, a fairy-dust bottle, and an ancestral star wand distinguish her different forms. Gardenia rooftops, coral gardens, snowy forests, and crystal miniworlds provide varied surroundings. Princess gowns, dress shopping, shared bedroom scenes with Flora, concert lights, and a protective shield show Stella in both everyday and magical situations."
+},
+{
+"id": "wwe",
+"name": "WWE",
+"description": "WWE coloring pages put Hulk Hogan and Stone Cold Steve Austin face to face in the ring. The portraits give you a closer look at Rey Mysterio’s mask, Cody Rhodes’ starry jacket and The Undertaker’s wide-brimmed hat. Look for flowers on both Roman Reigns’ lei and The Rock’s shirt, and a skull on Randy Orton’s shoulder."
 },
 {
 "id": "zelda",
