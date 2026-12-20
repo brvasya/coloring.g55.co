@@ -1040,6 +1040,11 @@
 "description": "Care Bears coloring pages feature the bears and their distinctive belly badges. Cheer Bear has a rainbow on her tummy and a heart on each foot."
 },
 {
+"id": "carnival",
+"name": "Carnival",
+"description": "Carnival coloring pages follow a day on the midway, from a can toss with a teddy bear prize to a roller coaster at the top of a hill. Color the eight gondolas on the Ferris wheel or pick out the flowers on a carousel horse."
+},
+{
 "id": "castle",
 "name": "Castle",
 "description": "Castle coloring pages feature medieval towers, arched gateways and stone walls. Follow the curved staircase up the hillside to the gate and look for the narrow windows high in the keep."
@@ -1248,6 +1253,11 @@
 "id": "christmas-tree",
 "name": "Christmas Tree",
 "description": "Christmas Tree coloring pages offer printable designs centered on decorated fir trees, ornaments, gifts, and seasonal arrangements. The collection includes an undecorated tree as well as versions dressed with candy, paper chains, pinecones, flowers, ribbons, and Victorian candle holders. Other pages place a tree in a snow globe, shape it as a gingerbread cookie, or arrange small firs into a mandala. Tabletop trees, a train circling the trunk, and fireplace displays create distinct compositions around the same Christmas subject."
+},
+{
+"id": "circus",
+"name": "Circus",
+"description": "Circus coloring pages take you inside the striped big top. Color a clown’s spotted bow tie, a lion’s little crown or the beach ball a seal balances on its nose. A giraffe rides in a starry wagon behind a steam engine."
 },
 {
 "id": "community-helpers",
@@ -2448,6 +2458,11 @@
 "id": "mario-yoshi",
 "name": "Yoshi",
 "description": "Yoshi coloring pages include printable egg-hatching scenes, character pairings and designs inspired by different game appearances. Pictures show Yoshi waving, stretching out his tongue and appearing with Mario, Luigi, Toad or Baby Mario. Eggs and mushrooms join pixel, baby, Halloween and Rabbid versions, while Mario Kart subjects add a racing theme. The gallery also places Yoshi in fantasy locations such as sky kingdoms, block areas and caves, combining individual character studies with companion pictures and game-based variations."
+},
+{
+"id": "math",
+"name": "Math",
+"description": "Math coloring pages use apples and hearts to show addition and subtraction. Count pairs of daisies, divide six oranges among three bowls or color a pizza one quarter at a time. A drawing compass, patterned math symbols and a backpack full of tools offer more shapes to color."
 },
 {
 "id": "mcdonalds",
