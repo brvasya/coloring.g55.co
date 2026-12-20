@@ -1645,6 +1645,16 @@
 "description": "Fashion coloring pages pair a cropped jacket and pleated skirt with accessories such as a quilted purse and a high-top sneaker. Explore garment details from the stitched pockets on overalls to the pins holding a wrap blouse on a dress form."
 },
 {
+"id": "fashion-bow",
+"name": "Bows",
+"description": "Bow coloring pages range from a simple ribbon with a round knot to a cheer bow with a star and pom-pom. Try checks and stripes on a preppy bow, decorate a butterfly hair comb or color the holly and snowflakes on a Christmas ribbon."
+},
+{
+"id": "fashion-clothes",
+"name": "Clothes",
+"description": "Clothes coloring pages include a blank pocket T-shirt, daisy socks, star pajamas and a rainbow hoodie. Choose individual garments to decorate or coordinate a whole outfit with winter boots, a puffer jacket and a knitted hat."
+},
+{
 "id": "fashion-crown",
 "name": "Crown",
 "description": "Crown coloring pages include a diamond crown, a princess crown with heart jewels and a tiara with curling vines. A king’s crown has jeweled arches and fur trim, while a queen’s crown rests on a tasseled cushion."
@@ -1663,6 +1673,16 @@
 "id": "fashion-jewelry",
 "name": "Jewelry",
 "description": "Jewelry coloring pages feature a pearl necklace and heart earrings, a diamond ring in an open box and loose gemstones in five different cuts. Compare the long points of a crystal cluster with the triangular facets of a single diamond."
+},
+{
+"id": "fashion-makeup",
+"name": "Makeup",
+"description": "Makeup coloring pages feature lipstick, lip gloss, mascara and an open case with ten eyeshadows. Try out colors on a face with a knotted headband or decorate a cat-shaped pouch filled with makeup accessories."
+},
+{
+"id": "fashion-nails",
+"name": "Nails",
+"description": "Nail coloring pages offer blank fingernails for original designs, long French tips and tiny flowers, animals or Christmas decorations on individual nails. Other drawings show a polish bottle, a set of press-on nails and a manicure station in a salon."
 },
 {
 "id": "fashion-shoes",
