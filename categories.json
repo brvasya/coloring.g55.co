@@ -2635,6 +2635,11 @@
 "description": "Military coloring pages feature a soldier facing the mountains, a tent camp with a watchtower and vehicles on land and in the air. Try a camouflage pattern on a field jacket or a helicopter, then follow the laces on a pair of combat boots."
 },
 {
+"id": "military-tank",
+"name": "Tank",
+"description": "Tank coloring pages include a smiling cartoon tank, a simple three-wheel design and historical tanks from World War II. Compare the paired wheels of the Sherman with the overlapping wheels of the Tiger."
+},
+{
 "id": "minecraft",
 "name": "Minecraft",
 "description": "Minecraft coloring pages feature printable characters, creatures and imaginative variations on the game's block-based world. The gallery includes familiar mobs such as foxes, Wardens, Evokers, Drowned and Creepers alongside player characters and animal-inspired redesigns. Cat versions, plush-style animals, costume portraits and other fan-art interpretations sit beside adventures in forests, caves, snowy landscapes and Nether settings. Tools, weapons, blocks and recognizable mob features give the designs different subjects, ranging from individual character studies to action scenes and playful crossovers."
@@ -3213,6 +3218,11 @@
 "id": "pusheen-unicorn",
 "name": "Pusheen Unicorn",
 "description": "Pusheen Unicorn coloring pages feature printable fantasy scenes with flowing manes, curled tails, stars, hearts, and rainbow settings. Designs show the unicorn cat crossing a cloud bridge, sleeping on a crescent moon, hugging a star, or flying with feathered wings. Flower-braided hair, a fairy dress, a wand, and a hot air balloon provide different accessories and poses. Everyday activities such as drawing, drinking bubble tea, and relaxing in a cloud-shaped bathtub add playful variations to the celestial and garden scenes."
+},
+{
+"id": "queen",
+"name": "Queen",
+"description": "Queen coloring pages feature rulers from history, scripture and fairy tales. Compare the tall crown of Nefertiti with the small one on Queen Victoria’s veil, or look for the flowers in the fairy queen’s crown."
 },
 {
 "id": "rainbow",
