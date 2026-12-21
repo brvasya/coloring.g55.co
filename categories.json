@@ -125,6 +125,11 @@
 "description": "Ancient Egypt coloring pages follow a sailboat along the Nile and a pharaoh past a lotus column. Look for the cobra above King Tut’s forehead, the ankh on Anubis and the winged scarab on a sarcophagus."
 },
 {
+"id": "ancient-rome",
+"name": "Ancient Rome",
+"description": "Ancient Rome coloring pages include the arches of the Colosseum, the columns of the Roman Forum, and a bust of Julius Caesar. Look closely at the armor worn by a legionary and a gladiator, or color the eagle on a Roman shield."
+},
+{
 "id": "angry-birds",
 "name": "Angry Birds",
 "description": "Angry Birds coloring pages feature the flock defending its eggs and attacking the pigs' elaborate structures. Printable action scenes include Red guarding a nest, Chuck breaking wooden beams, and Bomb sending stone blocks tumbling from a fortress. Matilda, the Blues, Terence, Hal, and Bubbles introduce different attacks, flight paths, and body shapes. Palm trees, glass towers, wooden enclosures, and fortress gates distinguish the battles, with egg nests and broken blocks providing further objects around the birds' attacks."
@@ -3310,6 +3315,11 @@
 "description": "Robot coloring pages feature machines on wheels, treads and jointed legs. A repair robot holds a wrench, a mechanical cat has a plug for a tail, and a giant robot towers over three buildings. Choose a simple one-wheel design or tackle the rivets, claws and armor plates on a robot shark, dragon or dinosaur."
 },
 {
+"id": "samurai",
+"name": "Samurai",
+"description": "Samurai coloring pages show how the different pieces of Japanese armor fit together. A warrior wears a helmet with a tall crescent crest, and a separate close-up shows the lacing beneath a fierce samurai mask."
+},
+{
 "id": "science",
 "name": "Science",
 "description": "Science coloring pages take you from the tiny structures inside plant and animal cells to a telescope pointed at a ringed planet. Follow water from a lake to a rain cloud, compare the folds of the human brain, or see how a horseshoe magnet pulls on three nails. Simple lab tools have broad spaces to fill, while the cell diagrams offer smaller details."
@@ -4083,6 +4093,11 @@
 "id": "winx-club-stella",
 "name": "Winx Club Stella",
 "description": "Winx Club Stella coloring pages follow printable fairy transformations, royal fashions, and scenes shaped around light magic. A sun scepter, a mirror brooch, a crescent-moon bag, a fairy-dust bottle, and an ancestral star wand distinguish her different forms. Gardenia rooftops, coral gardens, snowy forests, and crystal miniworlds provide varied surroundings. Princess gowns, dress shopping, shared bedroom scenes with Flora, concert lights, and a protective shield show Stella in both everyday and magical situations."
+},
+{
+"id": "wizard",
+"name": "Wizard",
+"description": "Wizard coloring pages feature bearded spellcasters and the tools of their trade. Choose a wizard portrait, a magical scene with Merlin, or a single object such as a star wand, bubbling cauldron, or potion bottle."
 },
 {
 "id": "wwe",
