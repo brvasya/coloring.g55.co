@@ -1185,6 +1185,11 @@
 "description": "Christmas coloring pages gather printable holiday scenes with Santa, elves, reindeer, decorated trees, and seasonal treats. Santa carries presents through snowy villages and rides a sleigh above rooftops, while workshop and kitchen scenes feature toy-making and cookie decorating. Separate designs center on wreaths, stockings, candy canes, bells, patterned ornaments, gingerbread figures, and gingerbread houses. The collection ranges from single decorations to scenes with cottages, chimneys, gifts, and Christmas preparations, bringing characters and holiday objects together in one seasonal gallery."
 },
 {
+"id": "christmas-advent",
+"name": "Advent",
+"description": "Advent coloring pages include a gingerbread house calendar and a Jesse Tree. Color one star on the calendar each day as Christmas approaches, or follow the branches of the tree to find six ornaments with biblical symbols."
+},
+{
 "id": "christmas-animals",
 "name": "Christmas Animals",
 "description": "Christmas animal coloring pages show a seal pup and songbird beside a tree, a calf wearing holly and a panda hugging a candy cane. A monkey peeks out of a stocking, a turtle carries a gift and a giraffe wears hanging ornaments. Look for a cardinal, a llama in lights and a hamster in a snowflake sweater."
@@ -2418,6 +2423,11 @@
 "id": "holiday-passover",
 "name": "Passover",
 "description": "Passover coloring pages show a mother and son reading from a Haggadah, six foods arranged on a Seder plate and a Kiddush cup decorated with vines. Rows of tiny holes run across the stack of matzah on a striped napkin."
+},
+{
+"id": "holiday-purim",
+"name": "Purim",
+"description": "Purim coloring pages feature Mordecai riding the royal horse, a plate of triangular hamantaschen and a feathered mask. The cookies have wide folds to color, while the mask and the horse’s bridle have smaller beads and patterns."
 },
 {
 "id": "holiday-ramadan",
