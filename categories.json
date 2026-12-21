@@ -2395,6 +2395,11 @@
 "description": "New Year coloring pages cover the countdown to midnight with printable pictures of clocks, fireworks, and the Times Square ball drop. The collection includes Happy New Year lettering, a 2027 design, a January 1 calendar, and a child writing resolutions. Other scenes show family celebrations, children blowing party horns, and dancers under a disco ball. Simple designs feature balloons, bells, and party hats, while a mandala, fireworks over famous landmarks, and festive animals offer different shapes and details to color."
 },
 {
+"id": "holiday-passover",
+"name": "Passover",
+"description": "Passover coloring pages show a mother and son reading from a Haggadah, six foods arranged on a Seder plate and a Kiddush cup decorated with vines. Rows of tiny holes run across the stack of matzah on a striped napkin."
+},
+{
 "id": "holiday-ramadan",
 "name": "Ramadan",
 "description": "Crescent moons and hanging lanterns appear above mosque domes and on a sleepy cloud in these Ramadan coloring pages. A boy raises his hands in prayer, and dates, water and soup are set out for iftar."
@@ -3973,6 +3978,11 @@
 "id": "usa-black-history-month",
 "name": "Black History Month",
 "description": "Black History Month coloring pages feature portraits of Black Americans in science, sports, literature and the civil rights movement. Rosa Parks sits beside a bus window, Jackie Robinson smiles at the ballpark and Mae Jemison wears a spacesuit beneath a climbing shuttle."
+},
+{
+"id": "usa-hispanic-heritage-month",
+"name": "Hispanic Heritage Month",
+"description": "Hispanic Heritage Month coloring pages pair portraits of Frida Kahlo, Selena Quintanilla and Roberto Clemente with examples of Mexican folk art. Look for the striped tail of a winged alebrije, a songbird on a pitcher and two birds facing a heart on a papel picado banner."
 },
 {
 "id": "vehicles",
