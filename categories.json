@@ -2500,6 +2500,11 @@
 "description": "Lighthouse coloring pages bring the details of a coastal tower into view. Look up from the rocks at the water’s edge to find the balcony, the lantern room and a beam of light."
 },
 {
+"id": "love",
+"name": "Love",
+"description": "Love coloring pages show a couple sharing an umbrella, two cats curling their tails into a heart and a koala hugging her baby. A rose beside a candle and a cake topped with linked rings set the scene for a celebration. Look for tiny hearts among the bubbles in the potion bottle."
+},
+{
 "id": "mandala",
 "name": "Mandala",
 "description": "Mandala coloring pages range from simple rings, broad petals, and bold shapes to intricate flowers, interlaced knots, and detailed geometric patterns. Animal designs include butterflies, owls, sea turtles, and peacocks, with repeating shapes in wings, shells, and feathers. Sun and moon patterns sit alongside snowflakes, Halloween pumpkins, and Christmas ornaments. Each design is available to print or download as a PNG."
@@ -3708,6 +3713,11 @@
 "id": "totoro-soot-sprites",
 "name": "Soot Sprite",
 "description": "Soot Sprite coloring pages feature the round creatures in printable candy scenes, coal-carrying tasks, and woodland encounters. Star-shaped konpeito sweets appear in jars, between coal lumps, and shared between friends. Boiler-room designs include Kamaji's furnace, Chihiro lifting coal, and sprites gathering around her. Other scenes place the creatures near Small Totoro, Mei, a leafy tunnel, roadside Jizo statues, and sleeping Totoro, bringing together household corners, work areas, and forest settings."
+},
+{
+"id": "toys",
+"name": "Toys",
+"description": "Toys coloring pages range from a striped sock puppet and a starry yo-yo to a rocking horse and a remote control car. Follow the swirls inside five marbles, pick colors for the towers of a block castle or fill in the patches on a stuffed bunny beside a little elephant."
 },
 {
 "id": "transformers",
