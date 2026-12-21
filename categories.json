@@ -2350,6 +2350,11 @@
 "description": "Cinco de Mayo coloring pages feature a folklórico dancer, a mariachi musician and a donkey piñata above three pieces of candy. A sombrero with a braided cord and a pair of maracas have repeating bands of diamonds, zigzags and triangles."
 },
 {
+"id": "holiday-day-of-the-dead",
+"name": "Day of the Dead",
+"description": "Day of the Dead coloring pages feature La Catrina in a feathered hat, a butterfly mask and a two-tier ofrenda with candles and pan de muerto. Marigolds, hearts and petal patterns decorate the cat, dog and sugar skull owl."
+},
+{
 "id": "holiday-earth-day",
 "name": "Earth Day",
 "description": "Earth Day coloring pages show a sprout growing from the globe, a recycling bin ready for collection and an oak sapling planted in fresh soil. A smiling planet rests on a cloud, while a heart-shaped Earth with two flowers offers wide spaces for younger children."
@@ -2368,6 +2373,11 @@
 "id": "holiday-hanukkah",
 "name": "Hanukkah",
 "description": "Hanukkah coloring pages show a boy opening a bag of gelt and a girl serving potato latkes. A Star of David hangs from a bow around nine striped candles. A plate of jelly doughnuts includes one cut open to show the filling."
+},
+{
+"id": "holiday-mardi-gras",
+"name": "Mardi Gras",
+"description": "Mardi Gras coloring pages follow a high-stepping marcher and a crowned swan float along the parade route. A jester wears a crown of bells, an alligator sports two strands of beads and a little crown tops a braided king cake."
 },
 {
 "id": "holiday-memorial-day",
