@@ -2625,6 +2625,16 @@
 "description": "Step through the hospital doors into a collection of medical coloring pages. Follow the curved tube of a stethoscope, count the fingers on a hand X-ray or color the supplies inside an open first aid kit. A teddy bear tucked into bed keeps a digital thermometer close by."
 },
 {
+"id": "medieval",
+"name": "Medieval",
+"description": "Medieval coloring pages take you from a baker’s market stall to a royal court. Pick out the checks on a dancing jester’s tunic, color the jewels on a king’s crown or follow the cracks in the stone around King Arthur’s sword. A hanging shield offers three large fleurs-de-lis to color."
+},
+{
+"id": "medieval-knight",
+"name": "Knight",
+"description": "Knight coloring pages feature a rider at a joust, a guard beneath a stone arch and a young knight meeting a baby dragon. Start with the simple heart on a little knight’s armor or try the tiny rings of chain mail on a kneeling knight."
+},
+{
 "id": "mermaid",
 "name": "Mermaid",
 "description": "Mermaid coloring pages for kids feature underwater scenes with flowing hair and sweeping tails. A mermaid plays a ukulele among bubbles, with a flower above one ear and broad scalloped scales along her tail."
@@ -4003,6 +4013,11 @@
 "id": "video-game",
 "name": "Video Game",
 "description": "Video game coloring pages feature the equipment players use, from a controller with twin thumbsticks to a headset with a curved microphone. The stepped edges of three hearts echo the pixels in classic games."
+},
+{
+"id": "viking",
+"name": "Viking",
+"description": "Viking coloring pages follow a longship through a mountain fjord and across curling waves. A woman in a cloak watches from the rocks, while a bearded warrior stands guard with a spear. Compare his wooden shield with the five round shields along the ship’s side."
 },
 {
 "id": "waterfall",
