@@ -2620,6 +2620,11 @@
 "description": "Mermaid coloring pages for kids feature underwater scenes with flowing hair and sweeping tails. A mermaid plays a ukulele among bubbles, with a flower above one ear and broad scalloped scales along her tail."
 },
 {
+"id": "military",
+"name": "Military",
+"description": "Military coloring pages feature a soldier facing the mountains, a tent camp with a watchtower and vehicles on land and in the air. Try a camouflage pattern on a field jacket or a helicopter, then follow the laces on a pair of combat boots."
+},
+{
 "id": "minecraft",
 "name": "Minecraft",
 "description": "Minecraft coloring pages feature printable characters, creatures and imaginative variations on the game's block-based world. The gallery includes familiar mobs such as foxes, Wardens, Evokers, Drowned and Creepers alongside player characters and animal-inspired redesigns. Cat versions, plush-style animals, costume portraits and other fan-art interpretations sit beside adventures in forests, caves, snowy landscapes and Nether settings. Tools, weapons, blocks and recognizable mob features give the designs different subjects, ranging from individual character studies to action scenes and playful crossovers."
@@ -3033,6 +3038,11 @@
 "id": "pirate",
 "name": "Pirate",
 "description": "Pirate coloring pages follow a treasure map to a palm tree island. A captain with a curled mustache, eye patch and crossed bones on his hat holds the map open."
+},
+{
+"id": "pirate-ship",
+"name": "Pirate Ship",
+"description": "Pirate ship coloring pages range from a ship sailing between cliffs to a detailed view of the stern with a little rowboat behind it. Look closer at life on deck with a parrot in a tricorn hat, a rope-wrapped anchor and a flag above the crow’s nest."
 },
 {
 "id": "plants-vs-zombies",
@@ -3455,6 +3465,11 @@
 "description": "Space coloring pages take a closer look at the Moon, Saturn’s rings and the storms on Jupiter. Follow the eight planets in order from the Sun, color the arms of a spiral galaxy or join an astronaut on a spacewalk. A rocket, a winged spaceship and a three-eyed alien appear in separate scenes."
 },
 {
+"id": "space-astronaut",
+"name": "Astronaut",
+"description": "Astronaut coloring pages pair a portrait of Neil Armstrong with a Moon walk and a close view of Earth reflected in a helmet. Younger artists can color a smiling astronaut on a crescent moon or a child watching a rocket lift off."
+},
+{
 "id": "space-moon",
 "name": "Moon",
 "description": "Moon coloring pages show a sleepy crescent resting on a cloud. A striped cap, a fluffy pom-pom and scattered stars complete the nighttime scene."
@@ -3468,6 +3483,11 @@
 "id": "space-rocket",
 "name": "Rocket",
 "description": "Rocket coloring pages show a spacecraft on the Moon. Circular windows, curved fins and three landing legs stand out against a sky with Earth and stars."
+},
+{
+"id": "space-spaceship",
+"name": "Spaceship",
+"description": "Spaceship coloring pages follow a shuttle from the launch tower into orbit, where a satellite and a space station float above Earth. Land on the Moon with Apollo 11 or take a trip through an asteroid field in a twin-engine spacecraft."
 },
 {
 "id": "space-star",
@@ -3938,6 +3958,11 @@
 "id": "vehicles-racing",
 "name": "Car Racing",
 "description": "Car racing coloring pages follow drivers around the track. Two open-wheel cars round a bend between striped curbs, with wide wings, exposed tires and helmeted drivers visible from the front."
+},
+{
+"id": "vehicles-titanic",
+"name": "Titanic",
+"description": "Titanic coloring pages show the ocean liner tied to a pier, sailing through waves and sinking beneath the stars. Choose a simple side view with four large funnels or a detailed view from the stern. An underwater scene shows fish swimming past the wreck."
 },
 {
 "id": "vehicles-tractor",
