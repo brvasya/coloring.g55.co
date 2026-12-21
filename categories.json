@@ -1635,6 +1635,16 @@
 "description": "Easy Valentine's Day coloring pages feature big hearts and simple outlines. A smiling whale sends three hearts up in a fountain, with a fourth just above its flipper."
 },
 {
+"id": "education",
+"name": "Education",
+"description": "Education coloring pages take you from a school desk to a museum fossil exhibit. Choose a classroom globe, an easel with a sunflower painting or a field day sack race. The book fair stand has four cover designs to color across the shelves."
+},
+{
+"id": "education-stationery",
+"name": "Stationery",
+"description": "Stationery coloring pages include a fountain pen, a feather quill and a pair of highlighters. Color the pockets of a school folder or add a note to the scalloped paper inside a heart seal envelope."
+},
+{
 "id": "fairy",
 "name": "Fairy",
 "description": "Fairy coloring pages follow tiny winged characters through a moonlit garden. One fairy leans in to greet a frog perched on a leaf. Another looks across a wooden footbridge toward a mushroom house with a lantern by the door. The close-up scene has large wing panels and toadstool spots to color, while the cottage scene includes smaller details in the window box, bridge railings and flower crown."
@@ -1830,6 +1840,11 @@
 "description": "Boba coloring pages feature bubble tea with wide straws and round tapioca pearls. In the strawberry tea drawing, a whole berry and a sliced one sit on opposite sides of a clear cup."
 },
 {
+"id": "food-breakfast",
+"name": "Breakfast",
+"description": "Breakfast coloring pages feature eggs and toast on a tray, a smiling loaf of bread and a bowl of banana oatmeal. Try the broad shapes of a butter dish or work through the layers of berries and granola in a yogurt parfait."
+},
+{
 "id": "food-cake",
 "name": "Cake",
 "description": "Cake coloring pages feature printable birthday, wedding, seasonal, and bakery designs, including cakes with expressive character faces. The selection ranges from layered rainbow cakes and single slices to bundt cakes, carrot cakes, and decorated celebration cakes. Candles, cherries, sprinkles, ribbons, fruit, and unicorn decorations distinguish the individual desserts. Kitchen counters, decorating stations, party tables, wrapped gifts, and holiday settings place the cakes in scenes that vary between preparation, display, and celebration."
@@ -1880,9 +1895,19 @@
 "description": "Egg coloring pages show plain chicken eggs in a woven basket, an open carton and a striped egg cup. A breakfast plate pairs two sunny-side-up eggs with wavy strips of bacon."
 },
 {
+"id": "food-fast-food",
+"name": "Fast Food",
+"description": "Fast food coloring pages pair a double cheeseburger with pickle slices, a box of chicken nuggets with dipping sauce and a burger with fries. Look for matching stars on the takeout bag, drink and fries carton."
+},
+{
 "id": "food-fruit",
 "name": "Fruit",
 "description": "Fruit coloring pages range from printable orchard and market scenes to kitchen arrangements and picnics with whole fruits and smiling characters. Apples, mangoes, cherries, blueberries, peaches, bananas, pears, and watermelons appear in baskets, crates, bowls, and lunchboxes. Other pages pair fruit with lemonade, smoothies, toast, breakfast dishes, or juice glasses. The settings move from growing fruit on branches to market stalls and served snacks, giving the collection a range of individual fruit studies and small food arrangements."
+},
+{
+"id": "food-healthy",
+"name": "Healthy Food",
+"description": "Healthy food coloring pages bring together fresh produce, grains, dairy and protein foods. Pick a grocery bag packed with fruit and vegetables, a plate divided into four sections or a sack of grain topped with ears of wheat."
 },
 {
 "id": "food-hot-chocolate",
@@ -2983,6 +3008,11 @@
 "id": "peppa-pig-mummy-pig",
 "name": "Mummy Pig",
 "description": "Mummy Pig coloring pages collect printable scenes of cooking, work, celebrations, and outings with the family. She appears at her computer with Peppa, reading her Funny Onion book at playgroup, making pancakes, serving spaghetti, and baking a cake. Birthday breakfast, muddy puddles, castle visits, and caring for Baby Evie provide different settings and activities. Other designs show Mummy Pig wearing firefighter equipment or spending time outside the family house, bringing together her everyday dress, household objects, food, books, and family groups."
+},
+{
+"id": "picnic",
+"name": "Picnic",
+"description": "Picnic coloring pages include teddy bears sharing cookies, a woven basket with a bow and a hiker resting at a wooden table. Try a pattern on the fringed blanket or color the vegetables on two barbecue skewers."
 },
 {
 "id": "pirate",
