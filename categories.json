@@ -1280,6 +1280,11 @@
 "description": "City coloring pages take you from a striped crosswalk to a skyline reflected in the water. Look for the bakery under a striped awning, a rowboat beneath a stone bridge and the tall spire of an Art Deco skyscraper. In London and Paris, follow the river walk or take a seat outside a cafe."
 },
 {
+"id": "clock",
+"name": "Clock",
+"description": "Clock coloring pages include a flower-shaped wall clock, a wristwatch with a striped band and two clocks with hanging pendulums. Find the bird behind the shutters of a cuckoo clock, follow the weights inside a grandfather clock or color an hourglass with curved posts."
+},
+{
 "id": "community-helpers",
 "name": "Community Helpers",
 "description": "Community Helpers coloring pages show people at work and the tools they use. A teacher holds up a picture book, a police officer signals traffic to stop, and a doctor gives a teddy bear a checkup. Look for the wrench, dental mirror and rolled plans in the other portraits."
@@ -1645,6 +1650,11 @@
 "description": "Family coloring pages include grandparents smiling cheek to cheek, parents with a swaddled baby and siblings sharing a high five. A family gathers on a picnic blanket, and a printable family tree has seven open spaces for portraits."
 },
 {
+"id": "family-newborn",
+"name": "Newborn",
+"description": "Newborn coloring pages feature a sleeping baby wrapped in a crescent moon blanket and twins in contrasting swaddles. Other drawings show a stroller with spoked wheels, a starry diaper and a pacifier with a ring handle."
+},
+{
 "id": "farm",
 "name": "Farm",
 "description": "Farm coloring pages follow a winding lane to a barn and silo, then take a closer look at a farmer among cornstalks and a combine beside tall wheat. A piglet peeks over a stable door. At the market, crates of fresh produce sit above a basket of eggs."
@@ -1968,6 +1978,11 @@
 "id": "fortnite-peely",
 "name": "Peely",
 "description": "These printable Peely coloring pages bring the Fortnite banana character into a range of costumes, poses, and themed activities. Agent Peely carries spy equipment, Polar Peely emerges from a giftbox, and Unpeely relaxes in a beach chair. Robot, Roman-armored, cartoon, cybernetic, ice-cream, and Wolverine-inspired variants give the collection distinct silhouettes and accessories. A LEGO Fortnite scene with Klombo and a Nana Village adds another setting alongside the individual outfit studies and character poses."
+},
+{
+"id": "friendship",
+"name": "Friendship",
+"description": "Friendship coloring pages show school friends laughing together, two children riding a sled and animal friends sharing an umbrella. Look for the matching halves of a heart necklace or choose a bracelet design with chevrons, beads and a daisy charm."
 },
 {
 "id": "frozen",
@@ -3645,6 +3660,16 @@
 "description": "Taj Mahal coloring pages highlight the symmetry of the monument in Agra. Start at the central dome and work outward, matching the colors of the smaller domes, arches and minarets on either side."
 },
 {
+"id": "technology",
+"name": "Technology",
+"description": "Technology coloring pages show what appears on a screen and what comes out on paper. A butterfly hovers above a tulip on a laptop, a retro television shows a rocket in flight, and a dinosaur picture slides out of a printer. The collection also includes a desktop computer, an iPad and an instant camera."
+},
+{
+"id": "technology-phone",
+"name": "Phone",
+"description": "Phone coloring pages range from a ringing rotary telephone with a coiled cord to a flip phone and a waving iPhone. Color a smiling cat phone or work a checkerboard pattern around three smiling daisies on a phone case."
+},
+{
 "id": "teddy-bear",
 "name": "Teddy Bear",
 "description": "Teddy bear coloring pages include a patchwork bear, a picnic on a checked blanket and a tea party with a polka dot teapot. Other bears float with balloons, hold daisies and celebrate with a birthday cake."
@@ -3653,6 +3678,11 @@
 "id": "teeth",
 "name": "Teeth",
 "description": "A wind-up set of teeth wears sneakers, a smiling tooth sports a bow and a sore tooth balances an ice bag on its head. These teeth coloring pages also show a child brushing, a tube of mint toothpaste, a loop of dental floss and a smile with braces."
+},
+{
+"id": "tools",
+"name": "Tools",
+"description": "Tools coloring pages show the differences between a hammer’s curved claw, a saw’s pointed teeth and a drill’s spiral bit. A toolbox with two latches and a drawing of pliers, a wrench and a paintbrush add smaller details to color."
 },
 {
 "id": "totoro",
@@ -3843,6 +3873,11 @@
 "id": "waterfall",
 "name": "Waterfall",
 "description": "Waterfall coloring pages trace the path of falling water from the cliff top to the pool below. The broad streams leave space to blend colors, with smaller patches of foam to pick out along the way."
+},
+{
+"id": "wedding",
+"name": "Wedding",
+"description": "Wedding coloring pages follow a petal-strewn aisle toward a rose arch and a bride and groom leaning in for a kiss. A gown on a hanger shows the details along its hem. Other pages feature a bride holding daisies, wedding bands in a heart-shaped box and bells tied with a bow."
 },
 {
 "id": "western",
