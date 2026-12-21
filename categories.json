@@ -1175,6 +1175,11 @@
 "description": "Latter-day Saint coloring pages for kids feature familiar landmarks and symbols. A simple temple drawing shows the angel Moroni with a trumpet above three pointed towers."
 },
 {
+"id": "christian-lent",
+"name": "Lent",
+"description": "Lent coloring pages include a child with an Ash Wednesday cross and a draped cross above an open book. Color the narrow leaves of the palm fronds or the broad folds of cloth above the bread and alms bowl."
+},
+{
 "id": "christian-preschool",
 "name": "Christian Preschool",
 "description": "Christian coloring pages for preschoolers use bold outlines and large spaces for crayons. A smiling fish carries a simple cross on its side, with three round bubbles above its mouth."
@@ -2390,6 +2395,11 @@
 "description": "Easter coloring pages feature bunnies, decorated eggs, woven baskets, and spring animals in printable designs. Children search for eggs in a garden, dip them in dye, and balance them on spoons, while other pictures show an Easter bonnet, an egg garland, and Ukrainian pysanky. Christian Easter scenes include Palm Sunday, the empty tomb, and a cross surrounded by lilies. An egg mandala and a stained-glass design offer more detail, while Bluey, Hello Kitty, and Snoopy appear in their own Easter scenes."
 },
 {
+"id": "holiday-eid",
+"name": "Eid",
+"description": "Eid coloring pages feature flower-shaped patterns on Eid al-Fitr cookies and a sheep with curling horns for Eid al-Adha. Look for crescent moons on the mosque domes, above the hillside and on a small envelope."
+},
+{
 "id": "holiday-fathers-day",
 "name": "Father's Day",
 "description": "Father’s Day coloring pages feature a dad in a crown, a father and daughter touching noses and a father and son in matching baseball caps. A pair of teddy bears wear bow ties. For a gift, color a shirt-shaped card or a necktie decorated with stars."
@@ -2398,6 +2408,11 @@
 "id": "holiday-hanukkah",
 "name": "Hanukkah",
 "description": "Hanukkah coloring pages show a boy opening a bag of gelt and a girl serving potato latkes. A Star of David hangs from a bow around nine striped candles. A plate of jelly doughnuts includes one cut open to show the filling."
+},
+{
+"id": "holiday-holi",
+"name": "Holi",
+"description": "Holi coloring pages feature a flower-trimmed pichkari and bowls of gulal. Choose a different color for each mound of powder, then follow the curve of the splash above the water squirter."
 },
 {
 "id": "holiday-indigenous-peoples-day",
@@ -2445,9 +2460,19 @@
 "description": "Crescent moons and hanging lanterns appear above mosque domes and on a sleepy cloud in these Ramadan coloring pages. A boy raises his hands in prayer, and dates, water and soup are set out for iftar."
 },
 {
+"id": "holiday-rosh-hashanah",
+"name": "Rosh Hashanah",
+"description": "Rosh Hashanah coloring pages bring together a shofar, an apple and a jar of honey. The curved bands on the horn leave wide spaces to color, while the seeds in the apple slice and the bow around the jar are much smaller."
+},
+{
 "id": "holiday-st-patricks-day",
 "name": "St. Patrick's Day",
 "description": "St. Patrick's Day coloring pages feature leprechauns, shamrocks, and pots of gold in printable designs. A leprechaun dances an Irish jig in one scene, and another plays a fiddle. Simple designs feature a ribbon-tied horseshoe, a four-leaf clover, and a rainbow ending in a pot of coins. Celtic knotwork decorates a cross, an Irish harp, and a shamrock mandala. Other pages show Saint Patrick holding his staff, a puppy in a buckled hat, and a cat peeking out of a cauldron."
+},
+{
+"id": "holiday-sukkot",
+"name": "Sukkot",
+"description": "Sukkot coloring pages take you inside a sukkah with a leafy roof and wooden walls. Bunches of grapes hang above a table set for two, with more fruit to color in the bowl below."
 },
 {
 "id": "holiday-thanksgiving",
@@ -2463,6 +2488,11 @@
 "id": "holiday-veterans-day",
 "name": "Veterans Day",
 "description": "Veterans Day coloring pages feature a smiling veteran in dress uniform, a star medal between laurel branches and a service cap resting on a striped heart. The simple heart design has broad spaces, while the portrait includes smaller details on the jacket and cap."
+},
+{
+"id": "holiday-yom-kippur",
+"name": "Yom Kippur",
+"description": "Yom Kippur coloring pages feature a shofar, an open prayer book and a burning candle. The folded tallit beneath the book has broad stripes and knotted fringe to color."
 },
 {
 "id": "hot-wheels",
@@ -2493,6 +2523,11 @@
 "id": "i-spy",
 "name": "I Spy",
 "description": "I Spy coloring pages pair a picture search with a scene to color. In the underwater puzzle, look for three smiling starfish among the seaweed, coral and shells around a swimming turtle."
+},
+{
+"id": "inca",
+"name": "Inca",
+"description": "Inca coloring pages feature the stone buildings and terraces of Machu Picchu. Look for the stepped pattern on the llama’s blanket and a narrow flight of stairs climbing the hillside behind it."
 },
 {
 "id": "jurassic-park",
@@ -2690,6 +2725,11 @@
 "description": "Math coloring pages use apples and hearts to show addition and subtraction. Count pairs of daisies, divide six oranges among three bowls or color a pizza one quarter at a time. A drawing compass, patterned math symbols and a backpack full of tools offer more shapes to color."
 },
 {
+"id": "mayan",
+"name": "Mayan",
+"description": "Mayan coloring pages begin with a temple at Tikal rising above the treetops. A toucan on a branch fills the foreground, its long curved bill crossing the straight lines of the temple stairs."
+},
+{
 "id": "mcdonalds",
 "name": "McDonald’s",
 "description": "McDonald’s coloring pages feature a retro restaurant with twin arches, a Happy Meal with a toy race car and a Halloween Boo Bucket. Grimace appears with his arms open wide and on a shake topped with whipped cream."
@@ -2848,6 +2888,11 @@
 "id": "music-instruments",
 "name": "Musical Instruments",
 "description": "Musical instrument coloring pages feature a violin and bow, an electric guitar, a trumpet and several kinds of drums. Compare the four strings on the violin with the six on the guitar, or try out patterns on the maracas and congas."
+},
+{
+"id": "music-jazz",
+"name": "Jazz",
+"description": "Jazz coloring pages feature Louis Armstrong with a trumpet, Ella Fitzgerald at a microphone, Duke Ellington above piano keys and Billie Holiday singing with flowers in her hair. A double bass wears a tilted hat beside a snare drum in the instrument drawing."
 },
 {
 "id": "my-little-pony",
@@ -4033,6 +4078,11 @@
 "id": "usa-hispanic-heritage-month",
 "name": "Hispanic Heritage Month",
 "description": "Hispanic Heritage Month coloring pages pair portraits of Frida Kahlo, Selena Quintanilla and Roberto Clemente with examples of Mexican folk art. Look for the striped tail of a winged alebrije, a songbird on a pitcher and two birds facing a heart on a papel picado banner."
+},
+{
+"id": "usa-national-parks",
+"name": "National Parks",
+"description": "National parks coloring pages begin in Yellowstone, where Old Faithful erupts beyond a pair of evergreen trees. A bison stands beside a winding stream, with tufts of shaggy fur around its head and shoulders."
 },
 {
 "id": "usa-native-american",
