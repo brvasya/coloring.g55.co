@@ -1720,6 +1720,11 @@
 "description": "Ugly sweater coloring pages mix holiday pictures with mismatched sleeve patterns. Start with a goose tangled in Christmas lights, then pick different colors for the polka dots, zigzags and rows of snowflakes."
 },
 {
+"id": "fire",
+"name": "Fire",
+"description": "Fire coloring pages range from a single curling flame to a bonfire inside a ring of stones. Try different colors for the layers of a flame, the metal bands on a torch or the arch of bricks around a fireplace."
+},
+{
 "id": "firefighter",
 "name": "Firefighter",
 "description": "Firefighter coloring pages highlight the gear firefighters wear and carry. A helmet, gloves, boots and a hose appear in this full-length portrait of a waving firefighter."
@@ -2820,6 +2825,11 @@
 "description": "Plant coloring pages follow a bean seed as it sprouts and show the roots beneath a sunflower. Compare the curled tip of a fern with the pointed leaves of aloe vera, or color a Venus flytrap, trailing ivy and tall bamboo stalks."
 },
 {
+"id": "nature-rocks",
+"name": "Rocks",
+"description": "Rock coloring pages show how much variety fits into a handful of stones. Follow the bands around a geode, the spiral of an ammonite fossil or the layers in a block of rock. Other pages show smooth river pebbles, rough boulders and minerals in a collection box."
+},
+{
 "id": "nature-volcano",
 "name": "Volcano",
 "description": "Volcano coloring pages show an eruption from the crater to the foot of the mountain. Follow the streams of lava past rocky ridges toward the two palm trees."
@@ -3140,6 +3150,11 @@
 "description": "Rainbow coloring pages feature wide curved bands stretching from cloud to cloud. In the sailing scene, a smiling sun looks down on a tiny boat riding the waves."
 },
 {
+"id": "recycling",
+"name": "Recycling",
+"description": "Recycling coloring pages show where bottles, paper and cans go after sorting. Three folded arrows form the recycling symbol. A jar becomes a vase for a daisy, and an apple core and banana peel join the leaves in a compost bin."
+},
+{
 "id": "roblox",
 "name": "Roblox",
 "description": "Roblox coloring pages bring together printable avatars, game-inspired characters, costumes, and activities in block-built settings. Noob, Bacon Hair, Guest, and Builderman appear alongside robot, ninja, knight, samurai, zombie, and skeleton designs. Accessories include swords, shields, blueprints, hoods, helmets, and jack-o'-lanterns, with different clothing and roles shaping each avatar. Battle arenas, construction sites, castles, futuristic bases, dojos, city streets, and theme park scenes provide varied surroundings for individual poses, character groups, and adventures drawn from the gallery."
@@ -3193,6 +3208,16 @@
 "id": "science",
 "name": "Science",
 "description": "Science coloring pages take you from the tiny structures inside plant and animal cells to a telescope pointed at a ringed planet. Follow water from a lake to a rain cloud, compare the folds of the human brain, or see how a horseshoe magnet pulls on three nails. Simple lab tools have broad spaces to fill, while the cell diagrams offer smaller details."
+},
+{
+"id": "science-anatomy",
+"name": "Anatomy",
+"description": "Anatomy coloring pages show the shapes of organs, bones and muscles in the human body. Trace the branching airways inside a pair of lungs or follow the curves of a thigh bone from one end to the other. A close-up view of blood cells shows a lobed nucleus and tiny platelets."
+},
+{
+"id": "science-biology",
+"name": "Biology",
+"description": "Biology coloring pages range from a leaf and butterfly in an open book to the twisting strands of DNA. Look inside a cell nucleus, compare rod-shaped and round bacteria or follow a bean plant from a seed to its first pods."
 },
 {
 "id": "seasons",
