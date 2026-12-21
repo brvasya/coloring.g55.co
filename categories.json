@@ -1680,6 +1680,11 @@
 "description": "Education coloring pages take you from a school desk to a museum fossil exhibit. Choose a classroom globe, an easel with a sunflower painting or a field day sack race. The book fair stand has four cover designs to color across the shelves."
 },
 {
+"id": "education-geography",
+"name": "Geography",
+"description": "Trace a river from snowy mountains to the sea or color three national flags above a globe. These geography coloring pages pair a model of landforms with a view of the Atlantic Ocean between the continents."
+},
+{
 "id": "education-stationery",
 "name": "Stationery",
 "description": "Stationery coloring pages include a fountain pen, a feather quill and a pair of highlighters. Color the pockets of a school folder or add a note to the scalloped paper inside a heart seal envelope."
@@ -2423,6 +2428,11 @@
 "id": "holiday-indigenous-peoples-day",
 "name": "Indigenous Peoples Day",
 "description": "Indigenous Peoples Day coloring pages show an outdoor celebration in the fall. A woman in a ribbon skirt walks beneath drifting maple leaves. Match the flowers on her earrings to the blossoms along her hem or give each ribbon a different color."
+},
+{
+"id": "holiday-juneteenth",
+"name": "Juneteenth",
+"description": "Juneteenth coloring pages show a girl at a picnic and a dove flying above a broken chain. Find the five-pointed star inside a burst on the flag, then look for the same symbol above the dove’s wings."
 },
 {
 "id": "holiday-kwanzaa",
