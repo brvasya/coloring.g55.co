@@ -2820,6 +2820,11 @@
 "description": "Leaf coloring pages range from a simple heart shape to the fine teeth of an elm leaf. Follow the folds of a fan palm, compare three tropical leaves, or color a repeating pattern of ginkgo fans and pointed leaves."
 },
 {
+"id": "nature-natural-disasters",
+"name": "Natural Disasters",
+"description": "Natural disasters coloring pages show a tsunami approaching the coast, an earthquake splitting a road and an avalanche sweeping down a mountain. Other scenes show floodwater around a house and lightning beside an erupting volcano. An open emergency backpack gives kids a closer look at supplies for a disaster kit."
+},
+{
 "id": "nature-plants",
 "name": "Plants",
 "description": "Plant coloring pages follow a bean seed as it sprouts and show the roots beneath a sunflower. Compare the curled tip of a fern with the pointed leaves of aloe vera, or color a Venus flytrap, trailing ivy and tall bamboo stalks."
@@ -3218,6 +3223,11 @@
 "id": "science-biology",
 "name": "Biology",
 "description": "Biology coloring pages range from a leaf and butterfly in an open book to the twisting strands of DNA. Look inside a cell nucleus, compare rod-shaped and round bacteria or follow a bean plant from a seed to its first pods."
+},
+{
+"id": "science-energy",
+"name": "Energy",
+"description": "Energy coloring pages explore how water, wind and sunlight can supply electricity. Color a hydroelectric dam, a three-bladed wind turbine or a solar panel, then look for two of those energy sources at a cottage. A transmission tower carries power lines across the page, while a smiling balloon lifts scraps of paper with static electricity."
 },
 {
 "id": "seasons",
