@@ -830,9 +830,19 @@
 "description": "Art coloring pages put the tools of a painter’s studio within reach. Choose a different color for each dab on the palette or match the stripes on the brush pot to the paint coming out of the tube."
 },
 {
+"id": "art-crafts",
+"name": "Crafts",
+"description": "Folded paper wings turn a clothespin into a butterfly in these craft coloring pages. Follow a strand of yarn from a ball to a crochet hook or choose a color for each stripe of a knitted scarf."
+},
+{
 "id": "art-crayon",
 "name": "Crayon",
 "description": "Three crayons fan out under a rainbow on one coloring page. On the other, a smiling crayon wears a heart-covered wrapper surrounded by little stars. Both designs leave plenty of space to decorate the paper sleeves."
+},
+{
+"id": "art-sewing",
+"name": "Sewing",
+"description": "Explore a sewing box filled with thread, pins and fabric. These sewing coloring pages include a vintage machine, a jar of buttons and two embroidery hoops with different kinds of stitches."
 },
 {
 "id": "art-supplies",
@@ -2953,6 +2963,11 @@
 "id": "pattern-mosaic",
 "name": "Mosaic",
 "description": "Mosaic coloring pages break larger pictures into small tiles with irregular edges. In the seascape, bold curves separate the waves from the sun, so you can follow each shape across the finer tile lines."
+},
+{
+"id": "pattern-quilt",
+"name": "Quilt",
+"description": "Quilt coloring pages pair hearts with checkerboard patches and turn triangles into pinwheels. Try a tulip quilt square, a center diamond surrounded by feather shapes or a painted star above a pair of barn doors."
 },
 {
 "id": "pattern-zentangle",
