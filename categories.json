@@ -1910,6 +1910,11 @@
 "description": "Candy coloring pages feature smiling gummy bears, striped candy corn and jelly beans spilling from a polka dot bag. Visit a shop with two lollipops on the roof, fill a gumball machine with color or pick a pattern for each twisted wrapper. A tray of candy hearts and a box of nine chocolate truffles offer smaller shapes to color."
 },
 {
+"id": "food-chinese",
+"name": "Chinese Food",
+"description": "Chinese food coloring pages bring a bowl of wide noodles, crisp spring rolls and a pot of tea to the table. Match the flowers across the tea set and bowl, or give each blossom its own colors."
+},
+{
 "id": "food-coffee",
 "name": "Coffee",
 "description": "Coffee coloring pages pair the sharp angles of a stovetop moka pot with the round shapes of a cup and saucer. Three coffee beans lie beside the cup, and two curls of steam rise above it."
