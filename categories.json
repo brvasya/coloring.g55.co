@@ -95,6 +95,11 @@
 "description": "Aesthetic coloring pages explore decorative styles through everyday objects. A retro record sleeve pairs a sunburst and rolling hills with two daisies, while a crescent moon fills the label above."
 },
 {
+"id": "aesthetic-coquette",
+"name": "Coquette",
+"description": "Coquette coloring pages feature ribbons, scalloped lace and tiny hearts. A rose decorates a heart-shaped box with a strand of pearls at its base. On the ribbon bow, rows of little hearts follow the lace around both loops and down the tails."
+},
+{
 "id": "alice-in-wonderland",
 "name": "Alice in Wonderland",
 "description": "Alice in Wonderland coloring pages begin with Alice's journey from the riverbank into a world of unusual doors and changing sizes. Printable scenes show her making a flower crown for Dinah, following the White Rabbit, and falling past bookshelves and framed pictures. The Hall of Doors introduces a tiny key, a glass table, and a conversation with the Doorknob. The Drink Me bottle and Eat Me cake add further story objects to scenes around the small garden doorway."
@@ -4208,6 +4213,11 @@
 "id": "viking",
 "name": "Viking",
 "description": "Viking coloring pages follow a longship through a mountain fjord and across curling waves. A woman in a cloak watches from the rocks, while a bearded warrior stands guard with a spear. Compare his wooden shield with the five round shields along the ship’s side."
+},
+{
+"id": "warrior",
+"name": "Warrior",
+"description": "A crested helmet and a round shield with an olive branch mark the Spartan in these warrior coloring pages. In the fantasy portrait, a long braid falls over leaf-shaped armor beside a sun emblem. Both designs leave broad spaces for color between the finer details."
 },
 {
 "id": "waterfall",
