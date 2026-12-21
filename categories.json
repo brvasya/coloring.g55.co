@@ -2345,6 +2345,11 @@
 "description": "Fourth of July coloring pages feature stars, stripes and fireworks for Independence Day. A parade hat has a wide brim and a band of three stars, with curling streamers on either side."
 },
 {
+"id": "holiday-chinese-new-year",
+"name": "Chinese New Year",
+"description": "Chinese New Year coloring pages include a mandarin tree with lucky envelopes, a lion dance costume and a round lantern hanging from a flowering branch. Look for zodiac animals with a lucky coin, a drum and a tasseled knot."
+},
+{
 "id": "holiday-cinco-de-mayo",
 "name": "Cinco de Mayo",
 "description": "Cinco de Mayo coloring pages feature a folklórico dancer, a mariachi musician and a donkey piñata above three pieces of candy. A sombrero with a braided cord and a pair of maracas have repeating bands of diamonds, zigzags and triangles."
@@ -2353,6 +2358,11 @@
 "id": "holiday-day-of-the-dead",
 "name": "Day of the Dead",
 "description": "Day of the Dead coloring pages feature La Catrina in a feathered hat, a butterfly mask and a two-tier ofrenda with candles and pan de muerto. Marigolds, hearts and petal patterns decorate the cat, dog and sugar skull owl."
+},
+{
+"id": "holiday-diwali",
+"name": "Diwali",
+"description": "Diwali coloring pages feature a hanging paper lantern, clay lamps and flower rangoli designs. Choose a simple pattern with six petals or follow a ring of paisleys around a lotus. Portraits of Ganesha and Lakshmi include flower garlands and jeweled crowns."
 },
 {
 "id": "holiday-earth-day",
@@ -2373,6 +2383,11 @@
 "id": "holiday-hanukkah",
 "name": "Hanukkah",
 "description": "Hanukkah coloring pages show a boy opening a bag of gelt and a girl serving potato latkes. A Star of David hangs from a bow around nine striped candles. A plate of jelly doughnuts includes one cut open to show the filling."
+},
+{
+"id": "holiday-kwanzaa",
+"name": "Kwanzaa",
+"description": "Kwanzaa coloring pages show a harvest basket beside a unity cup and a girl with a wrapped gift. Look for ears of corn in both pictures. The woven mats, ribbons and patterned bands offer smaller spaces to color."
 },
 {
 "id": "holiday-mardi-gras",
@@ -2593,6 +2608,11 @@
 "id": "mandala-easy",
 "name": "Easy Mandala",
 "description": "Easy mandala coloring pages feature bold outlines and large areas to color. The collection includes spirals, wide geometric bands, and flowers with broad petals. Animal designs use repeating motifs such as owl faces, goldfish, and ladybugs. Seasonal pictures include round-ended snowflakes, smiling snowmen, and friendly ghosts. Each design can be printed or downloaded as a PNG."
+},
+{
+"id": "maps",
+"name": "Maps",
+"description": "Maps coloring pages range from a town with a bakery and a footbridge to a world map on a scroll. Find the koala inside Australia, the toucan in South America and the acacia trees in Africa. The simplified outlines leave room to draw your own landmarks."
 },
 {
 "id": "mario",
@@ -3973,6 +3993,11 @@
 "id": "usa",
 "name": "USA",
 "description": "USA coloring pages feature the Liberty Bell, the Statue of Liberty and city views from New York to Seattle. Look for a taxi beneath the Empire State Building, the Chicago skyline reflected in Cloud Gate and a sailboat under the Golden Gate Bridge. San Francisco’s Painted Ladies have three different gables to color."
+},
+{
+"id": "usa-american-history",
+"name": "American History",
+"description": "American history coloring pages include a Revolutionary War drummer, a Civil War camp and a view of Independence Hall. Benjamin Franklin looks up at a kite and key, while a spool of thread and a needle sit beside Betsy Ross."
 },
 {
 "id": "usa-black-history-month",
