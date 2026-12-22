@@ -295,6 +295,11 @@
 "description": "This Boston Terrier coloring page pairs a tilted head and tall ears with a striped bow tie. Outlined patches divide the face and chest into sections."
 },
 {
+"id": "animals-boxer",
+"name": "Boxer Dog",
+"description": "This Boxer coloring page shows a dog tilting its head with its tongue out. The close-up view leaves room to color the folded ears, the blaze down the forehead and the star on the collar."
+},
+{
 "id": "animals-buffalo",
 "name": "Buffalo",
 "description": "Buffalo coloring pages show a water buffalo among lily pads, a Cape buffalo with a bird on its horn and an American bison grazing on the prairie. Compare the long curved horns, thick horn bases and short pointed horns in the three drawings."
@@ -358,6 +363,11 @@
 "id": "animals-chipmunk",
 "name": "Chipmunk",
 "description": "Chipmunk coloring pages highlight the stripes along the face and back of this small woodland animal. A chipmunk perched on a rock grips a peanut in both paws, with its bushy tail curled up behind it."
+},
+{
+"id": "animals-cocker-spaniel",
+"name": "Cocker Spaniel",
+"description": "Cocker Spaniel coloring pages pair a dog carrying a basket of daisies with a puppy asleep on a round bed. Trace the waves in their long ears or pick separate colors for the petals and basket weave."
 },
 {
 "id": "animals-corgi",
@@ -508,6 +518,11 @@
 "id": "animals-gorilla",
 "name": "Gorilla",
 "description": "Gorilla coloring pages bring the expressive face of a great ape into close view. The rounded ears and broad nose contrast with the pointed tufts of fur around the cheeks."
+},
+{
+"id": "animals-great-dane",
+"name": "Great Dane",
+"description": "A Great Dane towers over a tiny snail in this printable coloring page. Give the dog’s large patches a pattern of your own, then follow the spiral of the snail’s shell."
 },
 {
 "id": "animals-groundhog",
@@ -810,6 +825,11 @@
 "description": "Saltwater fish coloring pages range from a frowning blobfish on the sand to a leaping marlin. A barracuda shows its teeth, a sailfish spreads its spotted fin and two reef fish swim around a sea fan."
 },
 {
+"id": "animals-schnauzer",
+"name": "Schnauzer",
+"description": "Schnauzer coloring pages feature a dog standing on a grassy hill and a Miniature Schnauzer peeking out of a flowerpot. Look for the long beard and bushy eyebrows in both drawings."
+},
+{
 "id": "animals-scorpion",
 "name": "Scorpion",
 "description": "Scorpion coloring pages give a close look at the eight jointed legs, large pincers and curved tail of this arachnid. A view from above shows how the segments fit together from the body to the stinger."
@@ -943,6 +963,11 @@
 "id": "animals-wombat",
 "name": "Wombat",
 "description": "Wombat coloring pages feature a stocky Australian marsupial with small ears and a broad nose. The seated wombat faces forward with its claws just above a sprig of eucalyptus."
+},
+{
+"id": "animals-yorkshire-terrier",
+"name": "Yorkshire Terrier",
+"description": "Yorkshire Terrier coloring pages show a long-haired Yorkie standing on a cushion and a puppy nestled in a high-top sneaker. Compare the adult’s neatly tied topknot with the puppy’s short tufts of fur."
 },
 {
 "id": "animals-zebra",
