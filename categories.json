@@ -230,6 +230,11 @@
 "description": "Armadillo coloring pages feature the broad bands and small armor plates that cover this animal’s back. Look for the curved tail above the shell and the tiny flower just below the snout."
 },
 {
+"id": "animals-australian-shepherd",
+"name": "Australian Shepherd",
+"description": "A seated Australian Shepherd faces forward with a flying disc on the grass. The coloring page leaves room to choose separate colors for the folded ears, patchy coat and broad blaze down the muzzle."
+},
+{
 "id": "animals-axolotl",
 "name": "Axolotl",
 "description": "Axolotl coloring pages feature swimming, resting, and exploring among freshwater plants and lake-bottom objects. Printable scenes include an axolotl on a smooth stone, a young one emerging from an egg, and two swimming around water lily stems. Submerged roots, a hollow log, and an arch of aquatic plants create distinct settings without changing the main subject. Feeding and investigation scenes add a small worm and a freshwater snail, placing the axolotl's curved tail and body poses in a variety of underwater situations."
@@ -273,6 +278,11 @@
 "id": "animals-birds-of-prey",
 "name": "Birds of Prey",
 "description": "Birds of prey coloring pages show an osprey with raised wings, a California condor with a feather ruff and a group portrait of an eagle, a barn owl and a falcon. The drawings range from broad flight feathers to the fine wrinkles around the condor’s eye."
+},
+{
+"id": "animals-border-collie",
+"name": "Border Collie",
+"description": "This Border Collie coloring page shows the dog up close with its head tilted and one ear raised. Fine lines pick out the fur inside the ears and around the cheeks, while a broad stripe runs down the nose."
 },
 {
 "id": "animals-boston-terrier",
