@@ -4295,9 +4295,19 @@
 "description": "Motorcycle coloring pages range from a simple bike with a smiling rider to a touring motorcycle with saddlebags and a sport bike on its kickstand. A motocross rider jumps a dirt mound while a road racer leans into a turn. Other pictures feature a rocky trail, a lightning bolt helmet and an alien riding a chopper."
 },
 {
+"id": "vehicles-porsche",
+"name": "Porsche",
+"description": "Porsche coloring pages include a 911 GT3 RS in the pit lane, a 918 Spyder by a boathouse and a Carrera GT on a canyon road. A Cayenne stands in the snow while a Taycan plugs in outside a modern home."
+},
+{
 "id": "vehicles-racing",
 "name": "Car Racing",
 "description": "Car racing coloring pages follow drivers around the track. Two open-wheel cars round a bend between striped curbs, with wide wings, exposed tires and helmeted drivers visible from the front."
+},
+{
+"id": "vehicles-tesla",
+"name": "Tesla",
+"description": "Tesla coloring pages show a Model Y near a wind turbine, a Model X with its falcon wing doors open and a Model 3 beside a greenhouse. An open Roadster at the beach gives a view of the two seats behind its low windshield."
 },
 {
 "id": "vehicles-titanic",
