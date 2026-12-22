@@ -200,6 +200,11 @@
 "description": "Animal coloring pages bring together wildlife, pets, playful animal characters, and imaginative costume designs. Printable subjects range from ladybugs among flowers and a mouse inside cheese to a ferret wearing a flower crown and a seal wrapped in a blanket. Some pictures add a humanlike twist, including a shark waitress with a sundae and an anime mouse character holding a little mouse. Additional designs show birds in a coffee shop and other characters underwater."
 },
 {
+"id": "animals-akita",
+"name": "Akita",
+"description": "The Akita’s curled tail and pointed ears stand out against a plain background. Three maple leaves add fine details to the broad, flat rock under its paws."
+},
+{
 "id": "animals-alligator",
 "name": "Alligator",
 "description": "Alligator coloring pages focus on the broad snout, rows of teeth and bumpy ridges of this wetland reptile. Tall reeds frame the smiling alligator in a close-up portrait."
@@ -375,6 +380,11 @@
 "description": "Chipmunk coloring pages highlight the stripes along the face and back of this small woodland animal. A chipmunk perched on a rock grips a peanut in both paws, with its bushy tail curled up behind it."
 },
 {
+"id": "animals-chow-chow",
+"name": "Chow Chow",
+"description": "This Chow Chow portrait pairs a fluffy mane with a striped bandana. The broad bands leave space to try different color combinations."
+},
+{
 "id": "animals-cocker-spaniel",
 "name": "Cocker Spaniel",
 "description": "Cocker Spaniel coloring pages pair a dog carrying a basket of daisies with a puppy asleep on a round bed. Trace the waves in their long ears or pick separate colors for the petals and basket weave."
@@ -533,6 +543,11 @@
 "id": "animals-great-dane",
 "name": "Great Dane",
 "description": "A Great Dane towers over a tiny snail in this printable coloring page. Give the dog’s large patches a pattern of your own, then follow the spiral of the snail’s shell."
+},
+{
+"id": "animals-great-pyrenees",
+"name": "Great Pyrenees",
+"description": "Two mountain peaks frame a Great Pyrenees at rest. Broad curves trace the dog’s thick coat, while small tufts of grass dot the hillside."
 },
 {
 "id": "animals-greyhound",
