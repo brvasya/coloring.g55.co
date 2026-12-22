@@ -310,6 +310,11 @@
 "description": "Chipmunk coloring pages highlight the stripes along the face and back of this small woodland animal. A chipmunk perched on a rock grips a peanut in both paws, with its bushy tail curled up behind it."
 },
 {
+"id": "animals-corgi",
+"name": "Corgi",
+"description": "Corgi coloring pages show short legs tucked above a jump, a fluffy chest in a standing pose and a pair of paws stretched out in front. A Christmas corgi wears a sweater with three fir trees beside a sled carrying a gift."
+},
+{
 "id": "animals-cow",
 "name": "Cow",
 "description": "Cow coloring pages range from an easy smiling face to a realistic side view of a cow in a halter. Try the long, wavy locks of a Highland cow or the big patches on a calf resting beside a pumpkin."
@@ -633,6 +638,11 @@
 "id": "animals-polar-bear",
 "name": "Polar Bear",
 "description": "Polar bear coloring pages follow a bear swimming beneath the ice, a cub peeking out of a snow den and a scarf-wearing bear riding a sled. The gallery also includes a realistic portrait and a simple bear reaching for a snowflake."
+},
+{
+"id": "animals-pug",
+"name": "Pug",
+"description": "Pug coloring pages include a wrinkled face in close-up, a pug following a leaf with its eyes and a puppy asleep in a basket. The upright candy cane and striped scarf offer small sections to color, while the easy seated pug has a wide open coat."
 },
 {
 "id": "animals-puppy",
