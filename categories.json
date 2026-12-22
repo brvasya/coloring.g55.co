@@ -240,6 +240,11 @@
 "description": "Axolotl coloring pages feature swimming, resting, and exploring among freshwater plants and lake-bottom objects. Printable scenes include an axolotl on a smooth stone, a young one emerging from an egg, and two swimming around water lily stems. Submerged roots, a hollow log, and an arch of aquatic plants create distinct settings without changing the main subject. Feeding and investigation scenes add a small worm and a freshwater snail, placing the axolotl's curved tail and body poses in a variety of underwater situations."
 },
 {
+"id": "animals-basset-hound",
+"name": "Basset Hound",
+"description": "Follow a Basset Hound’s nose down to a fallen maple leaf. This coloring page shows the hound’s short legs, long ears and broad saddle marking."
+},
+{
 "id": "animals-bat",
 "name": "Bat",
 "description": "Bat coloring pages show how bats use their wings in flight and at rest. A long-eared bat sleeps wrapped in its wings, a fruit bat reaches for a mango, and a bat family flies beneath a crescent moon. Choose a simple smiling bat or follow the fine bones across a realistic bat’s outstretched wings."
@@ -323,6 +328,11 @@
 "id": "animals-butterfly",
 "name": "Butterfly",
 "description": "Butterfly coloring pages range from patterned wing portraits to garden scenes and whimsical flying characters. Printable pictures include oval wing spots, heart motifs, a smiling butterfly on a mushroom, and one flying beneath a rainbow. Flower subjects introduce daisies, clover, zinnias, and milkweed, with nectar-feeding and side-view compositions providing different poses. Monarch wing veins appear alongside the more decorative designs, while a moth-themed makeup scene adds a playful variation within the wider winged-insect collection."
+},
+{
+"id": "animals-cane-corso",
+"name": "Cane Corso",
+"description": "The Cane Corso sits upright with its head turned slightly to one side. This full-body coloring page pairs broad spaces on the chest and legs with smaller folds around the muzzle."
 },
 {
 "id": "animals-capybara",
@@ -525,6 +535,11 @@
 "description": "A Great Dane towers over a tiny snail in this printable coloring page. Give the dog’s large patches a pattern of your own, then follow the spiral of the snail’s shell."
 },
 {
+"id": "animals-greyhound",
+"name": "Greyhound",
+"description": "A long muzzle and an arched neck give this Greyhound portrait its distinctive outline. The collar has three diamonds and a round tag to color."
+},
+{
 "id": "animals-groundhog",
 "name": "Groundhog",
 "description": "Groundhog coloring pages show two sides of this burrowing animal. One groundhog leans forward to study its shadow at sunrise on Groundhog Day. Another sits with its feet out in front and holds a daisy up to its nose."
@@ -563,6 +578,11 @@
 "id": "animals-hyena",
 "name": "Hyena",
 "description": "Hyena coloring pages show the rounded ears, high shoulders and short mane of a spotted hyena. The large spots leave room to try different patterns across the coat."
+},
+{
+"id": "animals-jack-russell-terrier",
+"name": "Jack Russell Terrier",
+"description": "This Jack Russell Terrier coloring page shows a smooth-coated dog carrying a forked stick. Look for the folded ears and the patch around one eye."
 },
 {
 "id": "animals-jaguar",
@@ -643,6 +663,11 @@
 "id": "animals-lynx",
 "name": "Lynx",
 "description": "Lynx coloring pages focus on the wild cat’s tufted ears and thick cheek ruffs. The front view makes it easy to match the markings on both sides of the face."
+},
+{
+"id": "animals-maltese",
+"name": "Maltese Dog",
+"description": "A Maltese dog sits on a braided rug with a bow above its eyes. Long curves divide the silky coat into wide sections that reach all the way to the rug."
 },
 {
 "id": "animals-mammoth",
