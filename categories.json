@@ -4350,6 +4350,11 @@
 "description": "Chevy truck coloring pages show a lifted pickup climbing rocks, a square body truck by a silo and a Duramax dually outside a log cabin. Older pickups include a C10 Stepside at a gas pump and a farm truck carrying pumpkins."
 },
 {
+"id": "vehicles-classic-car",
+"name": "Classic Car",
+"description": "Classic car coloring pages show how car shapes changed from upright sedans with running boards to low coupes with sweeping tailfins. A muscle car at a drive-in has twin hood scoops and four round headlights."
+},
+{
 "id": "vehicles-construction",
 "name": "Construction Vehicles",
 "description": "Construction vehicle coloring pages show a skid steer carrying rocks, a backhoe with two different buckets and a crane knocking bricks loose with a wrecking ball. The simple dump truck has wide spaces for coloring."
@@ -4478,6 +4483,11 @@
 "id": "vehicles-semi-truck",
 "name": "Semi Truck",
 "description": "Semi truck coloring pages feature a Peterbilt 379 at a desert truck stop, a Mack hauling pipes and a Scania pulling a grain trailer. Compare the long hoods of the American trucks with the flat fronts of the cabovers, or follow a big rig around a mountain bend."
+},
+{
+"id": "vehicles-sports-car",
+"name": "Sports Car",
+"description": "Sports car coloring pages show two different views of performance cars. Follow the stripe down the nose of an open two-seater on a hill road, or color the rear wing and twin exhaust pipes of a supercar on display."
 },
 {
 "id": "vehicles-tesla",
