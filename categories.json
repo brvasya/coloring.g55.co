@@ -580,6 +580,11 @@
 "description": "Mouse coloring pages show a field mouse holding an acorn under an oak leaf. Look for the tiny paws, long whiskers and curved tail in this woodland scene."
 },
 {
+"id": "animals-narwhal",
+"name": "Narwhal",
+"description": "A spotted narwhal meets a unicorn at the water’s edge in this narwhal coloring page. Look for the spiral patterns on the narwhal’s tusk and the unicorn’s horn beneath a little heart."
+},
+{
 "id": "animals-ocean",
 "name": "Ocean Animal",
 "description": "Ocean animal coloring pages bring different sea creatures together in underwater scenes. A seahorse and a clownfish meet above a starfish, with stripes, spots and a spiral tail to color."
@@ -808,6 +813,11 @@
 "id": "animals-turtle",
 "name": "Turtle",
 "description": "Turtle coloring pages feature hatchlings, pond turtles, and sea turtles in printable designs. A painted turtle basks on a log, a red-eared slider climbs onto a rock, and an eastern box turtle walks through oak leaves. Other pages show baby sea turtles crawling toward the waves, an overhead turtle shell pattern, and a sea turtle life cycle from egg to adult."
+},
+{
+"id": "animals-walrus",
+"name": "Walrus",
+"description": "This walrus coloring page shows a smiling walrus sitting beside a seashell. Two long tusks curve down from its whiskered cheeks, and the flippers spread out on either side of its belly."
 },
 {
 "id": "animals-whale",
@@ -2938,6 +2948,11 @@
 "id": "monster",
 "name": "Monster",
 "description": "Monster coloring pages feature make-believe creatures with unusual eyes, teeth and antennae. A spotted monster balances on one foot with both arms outstretched and two square teeth showing in its grin."
+},
+{
+"id": "monster-sea",
+"name": "Sea Monster",
+"description": "Sea monster coloring pages feature a kraken towering over a sailboat, a one-eyed creature leaping from the waves and a long sea serpent near a lighthouse. Follow the curling arms of the kraken or the ridges along the serpent’s back."
 },
 {
 "id": "moomin",
