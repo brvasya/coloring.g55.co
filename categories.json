@@ -245,6 +245,11 @@
 "description": "Bat coloring pages show how bats use their wings in flight and at rest. A long-eared bat sleeps wrapped in its wings, a fruit bat reaches for a mango, and a bat family flies beneath a crescent moon. Choose a simple smiling bat or follow the fine bones across a realistic bat’s outstretched wings."
 },
 {
+"id": "animals-beagle",
+"name": "Beagle",
+"description": "A Beagle howls beneath a crescent moon in this printable coloring page. Follow the sweep of its long ears, the patch across its back and the zigzag marking at the tip of its tail."
+},
+{
 "id": "animals-bear",
 "name": "Bear",
 "description": "Bear coloring pages feature a round-eared cub sitting in the grass. A bee hovers just above the cub’s nose. Broad outlines leave plenty of room for coloring the fur and belly, with smaller spaces in the paw pads and the bee’s stripes."
@@ -735,6 +740,11 @@
 "description": "Polar bear coloring pages follow a bear swimming beneath the ice, a cub peeking out of a snow den and a scarf-wearing bear riding a sled. The gallery also includes a realistic portrait and a simple bear reaching for a snowflake."
 },
 {
+"id": "animals-pomeranian",
+"name": "Pomeranian",
+"description": "Pomeranian coloring pages show a fluffy dog wearing a spotted bandana and a puppy playing with bubbles. Both drawings leave broad sections of fur to color between the pointed ears and plumed tail."
+},
+{
 "id": "animals-poodle",
 "name": "Poodle",
 "description": "Poodle coloring pages show a groomed show dog wearing a rosette, a standard poodle carrying a tennis ball and a toy poodle riding in a handbag. Follow the long curls in a close-up portrait or color the bubbles around a puppy in the bath."
@@ -780,6 +790,11 @@
 "description": "Rooster coloring pages show a scalloped comb above the beak and a wattle below it. The crowing rooster stretches its neck high, showing off the pointed feathers around its chest."
 },
 {
+"id": "animals-rottweiler",
+"name": "Rottweiler",
+"description": "Compare the markings on an adult Rottweiler and a sleeping puppy. One coloring page shows the dog’s broad muzzle and buckled collar up close. The other shows the puppy curled up on a buttoned cushion."
+},
+{
 "id": "animals-saber-tooth-tiger",
 "name": "Saber-Toothed Tiger",
 "description": "Saber-toothed tiger coloring pages feature the long, curved teeth of Smilodon. The close-up portrait leaves room to color each spot and follow the pointed tufts of fur around the cheeks."
@@ -823,6 +838,16 @@
 "id": "animals-sheep",
 "name": "Sheep",
 "description": "Sheep coloring pages show a woolly sheep with a flower in its mouth. Curled fleece, split hooves and a wooden fence give the farm scene a mix of rounded shapes and straight lines."
+},
+{
+"id": "animals-shiba-inu",
+"name": "Shiba Inu",
+"description": "A Shiba Inu looks over its shoulder at a falling leaf. This rear view leaves plenty of space to color the curled tail, while finer lines pick out the cheek marking and the veins of the maple leaf."
+},
+{
+"id": "animals-shih-tzu",
+"name": "Shih Tzu",
+"description": "A Shih Tzu peers over a basket with a ribbon tied around its topknot. The long curves of the coat and the short strips of the basket weave give this coloring page two different patterns to fill in."
 },
 {
 "id": "animals-sloth",
