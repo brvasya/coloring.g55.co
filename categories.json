@@ -305,6 +305,11 @@
 "description": "Chicken coloring pages show a nesting hen with eggs tucked beneath her wing. The rounded comb, layers of feathers and straw nest give young artists different shapes to color."
 },
 {
+"id": "animals-chihuahua",
+"name": "Chihuahua",
+"description": "Chihuahua coloring pages range from a dog carrying a forked stick to a tiny face above the rim of a teacup. Compare the long fur around a flower and a pair of pointed ears with the short coat of the Chihuahua wearing a bell. A puppy naps beside a striped ball."
+},
+{
 "id": "animals-chipmunk",
 "name": "Chipmunk",
 "description": "Chipmunk coloring pages highlight the stripes along the face and back of this small woodland animal. A chipmunk perched on a rock grips a peanut in both paws, with its bushy tail curled up behind it."
@@ -633,6 +638,11 @@
 "id": "animals-pig",
 "name": "Pig",
 "description": "Pig coloring pages feature a spotted sow with her piglet, two sleepy piglets in a basket and a pair of pigs riding in a hot air balloon. Compare the wild boar’s bristly back with the warthog’s long tusks and upright tail."
+},
+{
+"id": "animals-pitbull",
+"name": "Pit Bull",
+"description": "Pit Bull coloring pages show a dog walking in a harness, a puppy curled up beside a rope toy and a smiling face surrounded by mandala petals. Look for a ladybug on a nose or try the simple doghouse picture with its broad roof and round opening."
 },
 {
 "id": "animals-polar-bear",
