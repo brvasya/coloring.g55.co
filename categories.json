@@ -4255,6 +4255,11 @@
 "description": "Fire truck coloring pages give a close look at firefighting equipment. The front view shows a roof cannon spraying water above the light bar. Broad windshield panels leave plenty of space for color, with smaller sections in the grille, headlights, and tire treads."
 },
 {
+"id": "vehicles-ford-mustang",
+"name": "Ford Mustang",
+"description": "Ford Mustang coloring pages pair a classic fastback at a vintage gas pump with a modern Mustang GT on a coastal road. Look for the running horse on the classic grille and the twin stripes running down the back of the GT."
+},
+{
 "id": "vehicles-helicopter",
 "name": "Helicopter",
 "description": "Helicopter coloring pages show a helicopter in flight above the mountains. The side view makes it easy to spot the cockpit windows, landing skids and two different rotors."
@@ -4263,6 +4268,11 @@
 "id": "vehicles-hot-air-balloon",
 "name": "Hot Air Balloon",
 "description": "Hot air balloon coloring pages give you room to make repeating patterns across the curved fabric panels. Try alternating colors along the row of diamonds above the basket."
+},
+{
+"id": "vehicles-jeep",
+"name": "Jeep",
+"description": "Jeep coloring pages take an open-top Jeep to the beach and a Gladiator pickup to a mountain campsite. Compare the square headlights of a Cherokee XJ splashing through a creek with the narrow lights of a Grand Cherokee on a circular driveway."
 },
 {
 "id": "vehicles-lamborghini",
