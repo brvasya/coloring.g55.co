@@ -205,6 +205,11 @@
 "description": "Alligator coloring pages focus on the broad snout, rows of teeth and bumpy ridges of this wetland reptile. Tall reeds frame the smiling alligator in a close-up portrait."
 },
 {
+"id": "animals-amphibians",
+"name": "Amphibians",
+"description": "Amphibian coloring pages show a frog, a salamander and a toad peeking around a leaf. Compare the bumpy skin of a toad beside a wildflower with the round spots along a newt’s back and tail."
+},
+{
 "id": "animals-ant",
 "name": "Ant",
 "description": "See how an ant’s six legs spread across a leaf, then follow tunnels through an ant farm to four chambers of eggs. Two smiling ants peek out from different hiding places, one inside an anthill and the other behind a strawberry."
@@ -418,6 +423,11 @@
 "id": "animals-french-bulldog",
 "name": "French Bulldog",
 "description": "French Bulldog coloring pages feature a dog standing on a skateboard, a little passenger in a wagon with balloons and a Christmas stocking with two tall ears peeking out. The standing French bulldog has a diamond collar and fine lines around its muzzle."
+},
+{
+"id": "animals-freshwater-fish",
+"name": "Freshwater Fish",
+"description": "Freshwater fish coloring pages include a rainbow trout leaping out of the water, a walleye chasing a minnow and a bluegill swimming above a snail. Look for the long jaws of an alligator gar and the rows of spots on a northern pike."
 },
 {
 "id": "animals-frog",
@@ -700,6 +710,11 @@
 "description": "Reindeer coloring pages show the animal’s branching antlers, thick coat and split hooves. The grazing calf has small forks at the tips of its young antlers."
 },
 {
+"id": "animals-reptiles",
+"name": "Reptiles",
+"description": "Reptile coloring pages bring an iguana, a crocodile and a tortoise together in one picture. Other pages show a frilled lizard facing forward, a horned lizard beside a cactus, a snapping turtle in water and a giant tortoise chewing a leaf."
+},
+{
 "id": "animals-rhino",
 "name": "Rhino",
 "description": "Rhino coloring pages show a rhinoceros cooling off in the mud. Two horns, a broad muzzle and rounded shoulders form large spaces to color among the smaller bubbles and ripples."
@@ -718,6 +733,11 @@
 "id": "animals-safari",
 "name": "Safari",
 "description": "Safari coloring pages pair a close encounter with a giraffe and a view across the grassland. The giraffe’s patches and the deep grooves in the jeep’s tires offer two different patterns to color."
+},
+{
+"id": "animals-saltwater-fish",
+"name": "Saltwater Fish",
+"description": "Saltwater fish coloring pages range from a frowning blobfish on the sand to a leaping marlin. A barracuda shows its teeth, a sailfish spreads its spotted fin and two reef fish swim around a sea fan."
 },
 {
 "id": "animals-scorpion",
