@@ -4240,6 +4240,11 @@
 "description": "Chevy truck coloring pages show a lifted pickup climbing rocks, a square body truck by a silo and a Duramax dually outside a log cabin. Older pickups include a C10 Stepside at a gas pump and a farm truck carrying pumpkins."
 },
 {
+"id": "vehicles-construction",
+"name": "Construction Vehicles",
+"description": "Construction vehicle coloring pages show a skid steer carrying rocks, a backhoe with two different buckets and a crane knocking bricks loose with a wrecking ball. The simple dump truck has wide spaces for coloring."
+},
+{
 "id": "vehicles-corvette",
 "name": "Corvette",
 "description": "Corvette coloring pages range from a classic convertible outside a diner to a Z06 on a banked track. Follow a C6 across a stone bridge or take a closer look at the high rear wing and four exhaust tips of a ZR1 in the desert."
@@ -4278,6 +4283,11 @@
 "id": "vehicles-formula-1",
 "name": "Formula 1",
 "description": "Formula 1 coloring pages pair a vintage Mercedes with wire wheels and a modern Red Bull car with wide wings. A close-up of a racing helmet shows three stars, sweeping stripes and a hinged visor."
+},
+{
+"id": "vehicles-garbage-truck",
+"name": "Garbage Truck",
+"description": "In this garbage truck coloring page, a recycling truck pulls up beside a crate of bottles and paper. Three arrows on the truck form the recycling symbol."
 },
 {
 "id": "vehicles-helicopter",
