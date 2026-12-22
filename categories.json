@@ -260,6 +260,11 @@
 "description": "Beetle coloring pages show the curved jaws of a stag beetle, the fan-shaped antennae of a June bug and the spots on a smiling beetle’s back. A winged scarab holds a sun disk above its head."
 },
 {
+"id": "animals-bernese-mountain-dog",
+"name": "Bernese Mountain Dog",
+"description": "A Bernese mountain dog looks to the side in this portrait coloring page. A flower tag hangs against the shaggy chest below the dog’s broad head and floppy ears."
+},
+{
 "id": "animals-bird",
 "name": "Bird",
 "description": "Bird coloring pages feature a songbird carrying a twig, a blue jay with an acorn and a robin singing on holly. A sleeping bird in a teacup has broad, rounded shapes, while a nest with three eggs has bands of interwoven twigs."
@@ -268,6 +273,11 @@
 "id": "animals-birds-of-prey",
 "name": "Birds of Prey",
 "description": "Birds of prey coloring pages show an osprey with raised wings, a California condor with a feather ruff and a group portrait of an eagle, a barn owl and a falcon. The drawings range from broad flight feathers to the fine wrinkles around the condor’s eye."
+},
+{
+"id": "animals-boston-terrier",
+"name": "Boston Terrier",
+"description": "This Boston Terrier coloring page pairs a tilted head and tall ears with a striped bow tie. Outlined patches divide the face and chest into sections."
 },
 {
 "id": "animals-buffalo",
@@ -365,9 +375,19 @@
 "description": "Dachshund coloring pages show the long body and short legs of a smooth-coated dog and the feathery ears of a long-haired one. Find a puppy asleep in a round bed, a little face peeking out of a rain boot and a dachshund in a snowflake sweater beside a Christmas tree."
 },
 {
+"id": "animals-dalmatian",
+"name": "Dalmatian",
+"description": "A spotted puppy looks out of a cardboard box in this Dalmatian coloring page. Each patch has a separate outline, from the small cheek spot to the one on its forehead."
+},
+{
 "id": "animals-deer",
 "name": "Deer",
 "description": "Deer coloring pages feature a buck with branching antlers, a white-tailed doe looking back and a mule deer beside a cactus. Look for the small oval spots on the sleeping fawn and the fawn touching noses with its mother."
+},
+{
+"id": "animals-doberman",
+"name": "Doberman",
+"description": "This Doberman coloring page shows a seated dog with folded ears and a buckled collar. Fine lines outline the markings on its muzzle, chest and legs."
 },
 {
 "id": "animals-dog",
@@ -460,6 +480,11 @@
 "description": "Golden Retriever coloring pages show the breed’s floppy ears, broad muzzle and feathery coat. In the front view, the dog holds a stick that stretches past both ears, with its paws side by side below."
 },
 {
+"id": "animals-goldendoodle",
+"name": "Goldendoodle",
+"description": "The Goldendoodle in this coloring page sits beside a tennis ball with its tongue out. Broad curls shape the dog’s ears, muzzle and tail."
+},
+{
 "id": "animals-goose",
 "name": "Goose",
 "description": "Goose coloring pages feature a Canada goose among lily pads, a fluffy gosling and a tall goose beside cattails. Mother Goose reads a storybook, and a silly goose wears a cooking pot for a hat."
@@ -538,6 +563,16 @@
 "id": "animals-koala",
 "name": "Koala",
 "description": "Koala coloring pages include a joey riding on an adult’s back, a little koala hugging a heart and a Christmas koala peeking over a present. Start with a smiling face in bold outlines or color the fine tufts of fur and long eucalyptus leaves in a realistic sleeping koala portrait."
+},
+{
+"id": "animals-labradoodle",
+"name": "Labradoodle",
+"description": "A Labradoodle leaps forward with a flying disc in this coloring page. Its ears spread wide, with curved lines following the waves in its coat."
+},
+{
+"id": "animals-labrador",
+"name": "Labrador Retriever",
+"description": "This Labrador coloring page shows a floppy-eared puppy stretched out with a rope toy. The smooth coat leaves wide spaces around the small twists of the knot."
 },
 {
 "id": "animals-ladybug",
@@ -4368,6 +4403,11 @@
 "id": "vehicles-hot-air-balloon",
 "name": "Hot Air Balloon",
 "description": "Hot air balloon coloring pages give you room to make repeating patterns across the curved fabric panels. Try alternating colors along the row of diamonds above the basket."
+},
+{
+"id": "vehicles-jdm",
+"name": "JDM Cars",
+"description": "JDM car coloring pages feature Japanese sports cars such as the Nissan Skyline and Mazda RX-7. The two coupes appear from opposite angles beneath Mount Fuji."
 },
 {
 "id": "vehicles-jeep",
