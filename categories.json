@@ -1120,6 +1120,11 @@
 "description": "Fairy tale coloring pages show Jack looking up at a castle in the clouds and Little Red Riding Hood stepping across an open book. Spot the flowers on Goldilocks’ quilt, trace the trail of pebbles with Hansel and Gretel, or color the swan that the Ugly Duckling sees in the water."
 },
 {
+"id": "books-frog-and-toad",
+"name": "Frog and Toad",
+"description": "Frog and Toad coloring pages feature the two friends from Arnold Lobel’s books. Tall Frog holds an umbrella over his shorter companion, whose striped vest and pants peek out from under a buttoned jacket."
+},
+{
 "id": "books-library",
 "name": "Library",
 "description": "Library coloring pages take you from the steps of a columned building to the checkout desk and a cozy reading chair. Follow a cart of books through the library or find the kitten sleeping beneath shelves built into a tree."
@@ -4293,6 +4298,11 @@
 "id": "vehicles-car",
 "name": "Car",
 "description": "Car coloring pages feature printable everyday vehicles, classic models, performance cars, taxis, and off-road adventures. A hatchback on a city street, a police car by its station, and a limousine outside a hotel introduce familiar road scenes. Other designs focus on a lowrider's hydraulic suspension, a hot rod's exposed engine, drifting, rally racing, and an electric charging stop. Named cars such as the Lamborghini Aventador and Ferrari F40 sit alongside convertibles, stock cars, and a rocky Jeep trail."
+},
+{
+"id": "vehicles-chevrolet",
+"name": "Chevrolet",
+"description": "Chevrolet coloring pages pair a 1957 Bel Air with a vintage gas pump and a Chevy Nova with drag strip lights. Look into the open bed of an El Camino, spot a surfboard on a Tahoe or find a Suburban parked beside a tent."
 },
 {
 "id": "vehicles-chevy-truck",
