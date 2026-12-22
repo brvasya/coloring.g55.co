@@ -4410,6 +4410,11 @@
 "description": "Hot air balloon coloring pages give you room to make repeating patterns across the curved fabric panels. Try alternating colors along the row of diamonds above the basket."
 },
 {
+"id": "vehicles-hot-rod",
+"name": "Hot Rod",
+"description": "Hot rod coloring pages put custom engines and oversized tires in view. Look for the supercharger rising through the hood of a muscle car and the small wheels on the bars behind its rear tires."
+},
+{
 "id": "vehicles-jdm",
 "name": "JDM Cars",
 "description": "JDM car coloring pages feature Japanese sports cars such as the Nissan Skyline and Mazda RX-7. The two coupes appear from opposite angles beneath Mount Fuji."
@@ -4423,6 +4428,11 @@
 "id": "vehicles-lamborghini",
 "name": "Lamborghini",
 "description": "Lamborghini coloring pages feature the Urus on a cliff road, the Huracán by the sea and the Veneno on a racetrack. Compare the open cockpit of the Gallardo Spyder with the raised headlights of the Diablo. Each printable drawing leaves room to color the body panels, wheels and scenery."
+},
+{
+"id": "vehicles-lowrider",
+"name": "Lowrider",
+"description": "Lowrider coloring pages feature custom cars that sit close to the ground. On the Chicano lowrider, sweeping pinstripes follow the curves of the hood and fenders. Two roses sit below the front bumper."
 },
 {
 "id": "vehicles-mclaren",
