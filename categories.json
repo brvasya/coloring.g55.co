@@ -4235,6 +4235,11 @@
 "description": "Car coloring pages feature printable everyday vehicles, classic models, performance cars, taxis, and off-road adventures. A hatchback on a city street, a police car by its station, and a limousine outside a hotel introduce familiar road scenes. Other designs focus on a lowrider's hydraulic suspension, a hot rod's exposed engine, drifting, rally racing, and an electric charging stop. Named cars such as the Lamborghini Aventador and Ferrari F40 sit alongside convertibles, stock cars, and a rocky Jeep trail."
 },
 {
+"id": "vehicles-chevy-truck",
+"name": "Chevy Truck",
+"description": "Chevy truck coloring pages show a lifted pickup climbing rocks, a square body truck by a silo and a Duramax dually outside a log cabin. Older pickups include a C10 Stepside at a gas pump and a farm truck carrying pumpkins."
+},
+{
 "id": "vehicles-corvette",
 "name": "Corvette",
 "description": "Corvette coloring pages range from a classic convertible outside a diner to a Z06 on a banked track. Follow a C6 across a stone bridge or take a closer look at the high rear wing and four exhaust tips of a ZR1 in the desert."
@@ -4258,6 +4263,11 @@
 "id": "vehicles-ford-mustang",
 "name": "Ford Mustang",
 "description": "Ford Mustang coloring pages pair a classic fastback at a vintage gas pump with a modern Mustang GT on a coastal road. Look for the running horse on the classic grille and the twin stripes running down the back of the GT."
+},
+{
+"id": "vehicles-formula-1",
+"name": "Formula 1",
+"description": "Formula 1 coloring pages pair a vintage Mercedes with wire wheels and a modern Red Bull car with wide wings. A close-up of a racing helmet shows three stars, sweeping stripes and a hinged visor."
 },
 {
 "id": "vehicles-helicopter",
@@ -4298,6 +4308,11 @@
 "id": "vehicles-motorcycle",
 "name": "Motorcycle",
 "description": "Motorcycle coloring pages range from a simple bike with a smiling rider to a touring motorcycle with saddlebags and a sport bike on its kickstand. A motocross rider jumps a dirt mound while a road racer leans into a turn. Other pictures feature a rocky trail, a lightning bolt helmet and an alien riding a chopper."
+},
+{
+"id": "vehicles-nascar",
+"name": "NASCAR",
+"description": "NASCAR coloring pages show two stock cars racing past the grandstand in the Daytona 500 and a collision on a curved track. Look for window nets, rear spoilers and the dents where the cars meet."
 },
 {
 "id": "vehicles-nissan",
