@@ -295,6 +295,11 @@
 "description": "Birds of prey coloring pages show an osprey with raised wings, a California condor with a feather ruff and a group portrait of an eagle, a barn owl and a falcon. The drawings range from broad flight feathers to the fine wrinkles around the condor’s eye."
 },
 {
+"id": "animals-bloodhound",
+"name": "Bloodhound",
+"description": "A magnifying glass rests beside a seated Bloodhound. Trace the folds above the dog’s eyes and the long ears that hang on either side of its buckled collar."
+},
+{
 "id": "animals-border-collie",
 "name": "Border Collie",
 "description": "This Border Collie coloring page shows the dog up close with its head tilted and one ear raised. Fine lines pick out the fur inside the ears and around the cheeks, while a broad stripe runs down the nose."
@@ -358,6 +363,11 @@
 "id": "animals-caterpillar",
 "name": "Caterpillar",
 "description": "Caterpillar coloring pages feature a small caterpillar peeking out of a large apple. Rounded antennae and curved body segments stand out against the broad shape of the fruit."
+},
+{
+"id": "animals-cavalier-king-charles-spaniel",
+"name": "Cavalier King Charles Spaniel",
+"description": "A Cavalier King Charles Spaniel nestles into a cushion covered in stars. Curved lines trace the waves in its long ears and the markings around its eyes."
 },
 {
 "id": "animals-cheetah",
@@ -4410,6 +4420,16 @@
 "description": "Airplane coloring pages bring together printable passenger jets, historic aircraft, special-purpose planes, and airport operations. Designs show takeoffs, landings, runway movements, a ground marshaller, and suitcases loading onto an Airbus A320. A firefighting drop, a ski-equipped bush plane, a Fokker triplane, and a Spitfire above coastal cliffs introduce different aircraft roles and appearances. Boeing, Cessna, Gulfstream, Antonov, and military transport subjects add model-specific designs alongside smiling cartoon airplanes and city flights."
 },
 {
+"id": "vehicles-ambulance",
+"name": "Ambulance",
+"description": "Look inside an ambulance through its open rear doors. The stretcher, wall monitor and overhead cabinets have small details to color alongside the broad side panels and roof lights."
+},
+{
+"id": "vehicles-atv",
+"name": "ATV",
+"description": "A four-wheeler carries a bundle of logs through a clearing. The ATV’s chunky tires, cargo racks and exposed springs give each part a different pattern to color."
+},
+{
 "id": "vehicles-bicycle",
 "name": "Bicycles",
 "description": "Compare the high handlebars of a BMX bike with the thick tires of a mountain bike. These bicycle coloring pages also show a cyclist signaling a turn, a helmet with a lightning bolt and a BMX rider in midair."
@@ -4475,6 +4495,11 @@
 "description": "Dodge coloring pages show a striped Viper on a desert road, a Durango at the lake and a Ram 3500 by a barn. Compare the Charger Hellcat at the drag strip with a police Charger at a roadblock, or color the crossed flags above the Challenger Demon."
 },
 {
+"id": "vehicles-excavator",
+"name": "Excavator",
+"description": "A tracked excavator hoists a bucketful of rocks. Follow the hydraulic lines along the boom, then pick out the bucket teeth, cab controls and individual track links."
+},
+{
 "id": "vehicles-ferrari",
 "name": "Ferrari",
 "description": "Ferrari coloring pages feature a vintage 250 GTO in a vineyard, a Formula 1 car at a bend and an F50 roadster by a dock. Compare the Enzo’s raised doors with the low rooflines of the SF90 Stradale and 458 Italia."
@@ -4528,6 +4553,11 @@
 "id": "vehicles-jeep",
 "name": "Jeep",
 "description": "Jeep coloring pages take an open-top Jeep to the beach and a Gladiator pickup to a mountain campsite. Compare the square headlights of a Cherokee XJ splashing through a creek with the narrow lights of a Grand Cherokee on a circular driveway."
+},
+{
+"id": "vehicles-jet",
+"name": "Jet",
+"description": "Jet coloring pages range from an aerobatic loop to a fighter jet landing with a parachute. Compare the upper decks of a Boeing 747 and an Airbus A380, or trace the wing shape of an F-16 from above."
 },
 {
 "id": "vehicles-lamborghini",
