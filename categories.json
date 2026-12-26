@@ -455,6 +455,11 @@
 "description": "Deer coloring pages feature a buck with branching antlers, a white-tailed doe looking back and a mule deer beside a cactus. Look for the small oval spots on the sleeping fawn and the fawn touching noses with its mother."
 },
 {
+"id": "animals-desert",
+"name": "Desert Animals",
+"description": "Desert animal coloring pages show a jackrabbit meeting a tortoise beside a saguaro and a kangaroo rat standing over scattered seeds. Compare the rabbit’s long ears with the rat’s oversized feet and tufted tail."
+},
+{
 "id": "animals-doberman",
 "name": "Doberman",
 "description": "This Doberman coloring page shows a seated dog with folded ears and a buckled collar. Fine lines outline the markings on its muzzle, chest and legs."
@@ -743,6 +748,11 @@
 "id": "animals-narwhal",
 "name": "Narwhal",
 "description": "A spotted narwhal meets a unicorn at the water’s edge in this narwhal coloring page. Look for the spiral patterns on the narwhal’s tusk and the unicorn’s horn beneath a little heart."
+},
+{
+"id": "animals-nocturnal",
+"name": "Nocturnal Animals",
+"description": "Nocturnal animal coloring pages show an owl and a raccoon looking at each other under the stars, a striped badger beside two mushrooms and an aardvark exploring a termite mound. Look for a crescent moon in each scene."
 },
 {
 "id": "animals-ocean",
