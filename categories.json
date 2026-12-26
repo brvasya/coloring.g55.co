@@ -4475,9 +4475,29 @@
 "description": "Brazil coloring pages take you from a cable car on Sugarloaf Mountain to the statue of Christ the Redeemer in Rio de Janeiro. Color a soccer jersey, a feathered Carnival mask or a samba drummer, then look for tropical birds among the leaves."
 },
 {
+"id": "travel-canada",
+"name": "Canada",
+"description": "Canada coloring pages feature the Peace Tower in Ottawa, the CN Tower in Toronto and a stone inukshuk on a rocky shore. Look for a maple leaf on the Canadian flag and another on the lawn at Parliament Hill."
+},
+{
+"id": "travel-china",
+"name": "China",
+"description": "China coloring pages take you from a moon bridge over a lotus pond to the steps of the Forbidden City. Color the five stars on the Chinese flag or follow a branch of plum blossoms across a folding fan."
+},
+{
+"id": "travel-england",
+"name": "England",
+"description": "England coloring pages feature a raven at the Tower of London, a British soldier at his post and the gates of Buckingham Palace. Beyond the city, color a thatched cottage with a pillar box or the standing stones at Stonehenge."
+},
+{
 "id": "travel-france",
 "name": "France",
 "description": "France coloring pages take you from a windmill in the lavender fields of Provence to a sidewalk café in Paris. Look for the Eiffel Tower behind the awning, compare the Louvre pyramid with the arches of Notre Dame or color the three bands of the French flag."
+},
+{
+"id": "travel-germany",
+"name": "Germany",
+"description": "Germany coloring pages feature a half-timbered house with flower boxes, a German flag above an Alpine village home and an Oktoberfest pretzel. Look for the diamond shapes in the timber beams and the festival pennants."
 },
 {
 "id": "travel-greece",
@@ -4490,6 +4510,11 @@
 "description": "Hawaii coloring pages explore the shores and islands of the Hawaiian archipelago. On Lanikai Beach, a sea turtle rests under palm fronds with the two Mokulua Islands just offshore."
 },
 {
+"id": "travel-india",
+"name": "India",
+"description": "India coloring pages include the Indian flag with its 24-spoke wheel and a view through the arch of India Gate in New Delhi. A floral border winds along the pleats of a sari."
+},
+{
 "id": "travel-ireland",
 "name": "Ireland",
 "description": "Ireland coloring pages feature a sheep in a pasture below a castle and an Irish setter on a country path. A close look at a Claddagh ring reveals two hands holding a crowned heart beneath three shamrocks."
@@ -4498,6 +4523,21 @@
 "id": "travel-japan",
 "name": "Japan",
 "description": "Japan coloring pages feature the floating torii gate at Miyajima, Tokyo Tower and a garden with a stone lantern. A folded paper crane has sharp triangular wings, while a dragon curls out of the waves. Other pages show the Japanese flag and a kimono with plum blossoms."
+},
+{
+"id": "travel-korea",
+"name": "Korea",
+"description": "Korea coloring pages include a tiled courtyard gate, a hanbok with a long ribbon and a bowl of bibimbap. Look for the flowers along the hem of the skirt and the different vegetables arranged around the fried egg."
+},
+{
+"id": "travel-philippines",
+"name": "Philippines",
+"description": "Philippines coloring pages show Mayon Volcano behind the Cagsawa Ruins, a jeepney with stars along its side and a bahay kubo beside a banana plant. Find the three stars and eight rays of the sun on the Philippine flag."
+},
+{
+"id": "travel-spain",
+"name": "Spain",
+"description": "Spain coloring pages pair a windmill in La Mancha with a flamenco dancer in a ruffled dress. Follow the straight lines of the four sails or the curves of the skirt as the dancer lifts it with both hands."
 },
 {
 "id": "tree",
