@@ -3380,6 +3380,11 @@
 "description": "Cactus coloring pages feature a tall cactus with two curved arms and three blossoms. Long vertical lines contrast with the zigzags on the flowerpot."
 },
 {
+"id": "nature-cave",
+"name": "Cave",
+"description": "Cave coloring pages take a young explorer past stalagmites and a tall stone column. Look up to find a bat hanging by its feet, then look for a handprint above a bison on the cave wall. A caveman kneels beside a campfire on another page."
+},
+{
 "id": "nature-coral-reef",
 "name": "Coral Reef",
 "description": "Coral reef coloring pages feature the winding ridges of brain coral, the delicate branches of a sea fan and the broad shelves of plate coral. Striped fish swim above the reef, and a sea turtle dives toward a starfish."
@@ -3400,9 +3405,24 @@
 "description": "Garden coloring pages follow a path through flowers to a picket gate. Climbing roses cover an arched trellis, with daisies and a watering can beside the stepping stones."
 },
 {
+"id": "nature-habitats",
+"name": "Habitats",
+"description": "Habitats coloring pages show where animals find shelter, from a hollow in an oak tree to a beaver lodge in a pond. Look for two prairie dogs peeking out of their burrows, a caribou beside a tundra stream and a spreading acacia on the savanna."
+},
+{
+"id": "nature-island",
+"name": "Island",
+"description": "Island coloring pages follow a winding staircase up to a lighthouse and a stream down from a tropical waterfall. On a tiny patch of sand beneath a palm tree, a pirate chest holds a crown, jewels and a string of pearls."
+},
+{
 "id": "nature-jungle",
 "name": "Jungle",
 "description": "Jungle coloring pages follow the water from the top of a rocky cascade to a quiet pool. Hanging vines, tall trees and a large tropical flower frame the scene."
+},
+{
+"id": "nature-lake",
+"name": "Lake",
+"description": "Lake coloring pages feature a loon swimming past a wooded island, a canoe tied to a dock and a Great Lakes freighter passing a lighthouse. Try different patterns on the loon’s feathers and the stones of the lake house chimney."
 },
 {
 "id": "nature-landscape",
