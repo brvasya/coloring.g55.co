@@ -4465,6 +4465,11 @@
 "description": "Africa coloring pages feature a baobab beside a thatched hut, a giraffe in Kenya and a penguin on the South African coast. Look for repeating patterns in the tiles of a Moroccan courtyard and on an Ethiopian coffee pot."
 },
 {
+"id": "travel-asia",
+"name": "Asia",
+"description": "Asia coloring pages feature a sailing junk in Vietnam’s Ha Long Bay and a Thai long-tail boat near Wat Arun. On a folding fan, cherry blossoms stretch toward Mount Fuji and a pagoda."
+},
+{
 "id": "travel-australia",
 "name": "Australia",
 "description": "Australia coloring pages pair Sydney Harbour Bridge and Uluru with scenes of Australian wildlife. A koala climbs above a wombat, and a wrasse swims over a giant clam on the Great Barrier Reef. The Australian flag and a decorated boomerang offer bold geometric shapes."
@@ -4480,6 +4485,11 @@
 "description": "Canada coloring pages feature the Peace Tower in Ottawa, the CN Tower in Toronto and a stone inukshuk on a rocky shore. Look for a maple leaf on the Canadian flag and another on the lawn at Parliament Hill."
 },
 {
+"id": "travel-caribbean",
+"name": "Caribbean",
+"description": "Caribbean coloring pages include a classic convertible in Havana, a fortress in Haiti and a doctor bird hovering beside a Jamaican hibiscus. Compare the curved steel pans with the zigzag lacing on a Dominican tambora."
+},
+{
 "id": "travel-china",
 "name": "China",
 "description": "China coloring pages take you from a moon bridge over a lotus pond to the steps of the Forbidden City. Color the five stars on the Chinese flag or follow a branch of plum blossoms across a folding fan."
@@ -4488,6 +4498,11 @@
 "id": "travel-england",
 "name": "England",
 "description": "England coloring pages feature a raven at the Tower of London, a British soldier at his post and the gates of Buckingham Palace. Beyond the city, color a thatched cottage with a pillar box or the standing stones at Stonehenge."
+},
+{
+"id": "travel-europe",
+"name": "Europe",
+"description": "Europe coloring pages bring together a Scottish castle, a Norwegian stave church and a Swiss cowbell beneath the Matterhorn. Look for the windmill on a Dutch clog and the heart on the wing of a Portuguese rooster."
 },
 {
 "id": "travel-france",
@@ -4520,6 +4535,11 @@
 "description": "Ireland coloring pages feature a sheep in a pasture below a castle and an Irish setter on a country path. A close look at a Claddagh ring reveals two hands holding a crowned heart beneath three shamrocks."
 },
 {
+"id": "travel-israel",
+"name": "Israel",
+"description": "Israel coloring pages include a fishing boat tied up at the old port of Jaffa and a view of the Dome of the Rock through a stone arch in Jerusalem. An olive branch lies beneath the Israeli flag on a simpler page."
+},
+{
 "id": "travel-japan",
 "name": "Japan",
 "description": "Japan coloring pages feature the floating torii gate at Miyajima, Tokyo Tower and a garden with a stone lantern. A folded paper crane has sharp triangular wings, while a dragon curls out of the waves. Other pages show the Japanese flag and a kimono with plum blossoms."
@@ -4533,6 +4553,11 @@
 "id": "travel-philippines",
 "name": "Philippines",
 "description": "Philippines coloring pages show Mayon Volcano behind the Cagsawa Ruins, a jeepney with stars along its side and a bahay kubo beside a banana plant. Find the three stars and eight rays of the sun on the Philippine flag."
+},
+{
+"id": "travel-russia",
+"name": "Russia",
+"description": "Russia coloring pages feature three nesting dolls with different flowers on the front, a flag beside birch trees and St. Basil’s Cathedral in Moscow. Look for stripes, diamonds and zigzags on the domes."
 },
 {
 "id": "travel-spain",
@@ -4663,6 +4688,11 @@
 "id": "usa-black-history-month",
 "name": "Black History Month",
 "description": "Black History Month coloring pages feature portraits of Black Americans in science, sports, literature and the civil rights movement. Rosa Parks sits beside a bus window, Jackie Robinson smiles at the ballpark and Mae Jemison wears a spacesuit beneath a climbing shuttle."
+},
+{
+"id": "usa-california",
+"name": "California",
+"description": "California coloring pages take you along the Big Sur coast and into Yosemite Valley. Follow the curve of Bixby Creek Bridge above the waves, then look for smooth rocks in the river below Half Dome."
 },
 {
 "id": "usa-florida",
