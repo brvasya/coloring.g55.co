@@ -2080,6 +2080,16 @@
 "description": "Flower coloring pages include simple blooms with broad petals and botanical drawings of roses, sunflowers, tulips, and orchids. The printable collection includes mixed bouquets, flowers in pots and vases, and a garden path beneath a rose arch. A flower mandala, a stained-glass panel of irises, and a heart made of blossoms offer more detailed shapes to color. Other scenes show butterflies above daisies, a pollinating bee, and a hummingbird at a trumpet-shaped flower."
 },
 {
+"id": "flower-bluebonnet",
+"name": "Bluebonnet",
+"description": "A Texas bluebonnet grows in a tall spike with small buds at the tip and open flowers below. The printable drawing shows the folded petals and two fans of pointed leaflets near the base."
+},
+{
+"id": "flower-california-poppy",
+"name": "California Poppy",
+"description": "California poppies grow on long curved stems above finely divided leaves. The printable design shows a capped bud, a cup-shaped bloom and an open flower with four broad petals."
+},
+{
 "id": "flower-daisy",
 "name": "Daisy",
 "description": "Daisy coloring pages feature a bouquet of three flowers in a glass vase. Round centers, long petals and a ribbon bow give the arrangement simple shapes to color."
@@ -2095,9 +2105,29 @@
 "description": "Hibiscus coloring pages show the rippled edges of tropical blossoms. See how the broad petals overlap when you look at the same kind of flower from the front and the side."
 },
 {
+"id": "flower-lilac",
+"name": "Lilac",
+"description": "A cut lilac sprig carries a cluster of four-petaled flowers between two heart-shaped leaves. Small oval buds extend past the open blossoms at the top and sides."
+},
+{
+"id": "flower-lily",
+"name": "Lily",
+"description": "Two lily coloring pages show how differently the flowers open. The tiger lily hangs from a curved stem with its petals swept back. The Stargazer lily faces forward, with six pointed petals spread in a star. Both drawings leave the spots open for coloring."
+},
+{
+"id": "flower-pot",
+"name": "Flower Pot",
+"description": "An empty flower pot sits in a shallow saucer with a band of three daisies around its sides. The open rim leaves space to draw stems and flowers above the patterned pot."
+},
+{
 "id": "flower-rose",
 "name": "Rose",
 "description": "Rose coloring pages show how tightly curled petals open into wider layers around a bloom. In the overhead view of a floating rose, two loose petals drift on the water below the flower."
+},
+{
+"id": "flower-shop",
+"name": "Flower Shop",
+"description": "A flower shop with a daisy sign displays three vases under a scalloped awning. Potted tulips stand by the door, and a window box sits beneath the peak of the roof."
 },
 {
 "id": "flower-sunflower",
@@ -2108,6 +2138,11 @@
 "id": "flower-tulip",
 "name": "Tulip",
 "description": "Tulip coloring pages show how a flower grows from a bulb. Follow the stem up between the long leaves to the cupped petals, or color the fine roots below the bulb."
+},
+{
+"id": "flower-zinnia",
+"name": "Zinnia",
+"description": "A single zinnia fills the page with overlapping rows of rounded petals. A cluster of tiny florets forms the center, and two leaves grow opposite each other on the stem."
 },
 {
 "id": "fnaf",
