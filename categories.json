@@ -3425,9 +3425,19 @@
 "description": "Pond coloring pages range from a single lily pad covered in water drops to a garden pond with a footbridge and a willow tree. A duck meets a frog among the reeds, and three cattails rise between smooth stones."
 },
 {
+"id": "nature-river",
+"name": "River",
+"description": "River coloring pages feature a felucca on the Nile, a paddle steamboat on the Mississippi and a bend in the Jordan River. For a faster ride, follow a young rafter through foaming rapids between boulders."
+},
+{
 "id": "nature-rocks",
 "name": "Rocks",
 "description": "Rock coloring pages show how much variety fits into a handful of stones. Follow the bands around a geode, the spiral of an ammonite fossil or the layers in a block of rock. Other pages show smooth river pebbles, rough boulders and minerals in a collection box."
+},
+{
+"id": "nature-sunset",
+"name": "Sunset",
+"description": "Sunset coloring pages follow the last rays of the day from a country road to a city waterfront. A smiling sun behind a tulip has wide spaces for younger children, while the desert canyon scene has layers of sandstone and flowering prickly pear."
 },
 {
 "id": "nature-volcano",
@@ -4070,6 +4080,11 @@
 "description": "Astronaut coloring pages pair a portrait of Neil Armstrong with a Moon walk and a close view of Earth reflected in a helmet. Younger artists can color a smiling astronaut on a crescent moon or a child watching a rocket lift off."
 },
 {
+"id": "space-constellation",
+"name": "Constellation",
+"description": "Constellation coloring pages pair familiar star patterns with scenes on the ground. Trace the five stars of Cassiopeia above an observatory or count the seven stars of the Big Dipper over a quiet lake."
+},
+{
 "id": "space-moon",
 "name": "Moon",
 "description": "Moon coloring pages show a sleepy crescent resting on a cloud. A striped cap, a fluffy pom-pom and scattered stars complete the nighttime scene."
@@ -4433,6 +4448,11 @@
 "id": "travel",
 "name": "Travel",
 "description": "Travel coloring pages feature landmarks and scenery from around the world. Follow the Great Wall of China over the hills, climb the steps of the pyramid at Chichen Itza or spot a sailboat in Sydney Harbour. Other designs include the Eiffel Tower, the Leaning Tower of Pisa, Mount Fuji, a Hawaiian hibiscus and an Egyptian pharaoh mask."
+},
+{
+"id": "travel-hawaii",
+"name": "Hawaii",
+"description": "Hawaii coloring pages explore the shores and islands of the Hawaiian archipelago. On Lanikai Beach, a sea turtle rests under palm fronds with the two Mokulua Islands just offshore."
 },
 {
 "id": "tree",
