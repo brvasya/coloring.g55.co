@@ -1120,6 +1120,11 @@
 "description": "African art coloring pages feature a carved Akan stool, an antelope mask and a kente-inspired textile. Follow the rings around each horn or choose a repeating color sequence for the stepped diamonds and zigzags in the cloth."
 },
 {
+"id": "art-chinese",
+"name": "Chinese Art",
+"description": "Chinese art coloring pages explore traditional decorative motifs. On a porcelain vase, a peony opens among curling stems and leaves. Small clouds repeat around the neck, while pointed petals form a band above the foot."
+},
+{
 "id": "art-crafts",
 "name": "Crafts",
 "description": "Folded paper wings turn a clothespin into a butterfly in these craft coloring pages. Follow a strand of yarn from a ball to a crochet hook or choose a color for each stripe of a knitted scarf."
@@ -1128,6 +1133,11 @@
 "id": "art-crayon",
 "name": "Crayon",
 "description": "Three crayons fan out under a rainbow on one coloring page. On the other, a smiling crayon wears a heart-covered wrapper surrounded by little stars. Both designs leave plenty of space to decorate the paper sleeves."
+},
+{
+"id": "art-japanese",
+"name": "Japanese Art",
+"description": "Japanese art coloring pages pair a crane beside bamboo with a round uchiwa fan decorated with goldfish. Compare the long feathers on the crane’s folded wing with the flowing fins of the fish. Ripples echo through both designs."
 },
 {
 "id": "art-sewing",
@@ -2153,6 +2163,11 @@
 "id": "flower-petunia",
 "name": "Petunia",
 "description": "Two views of a petunia show the star at the center of an open bloom and the trumpet shape of a flower seen from the side. Two pairs of leaves fill the lower half of the drawing."
+},
+{
+"id": "flower-plumeria",
+"name": "Plumeria",
+"description": "Plumeria coloring pages show how five petals overlap to form a pinwheel. Follow the twist of the unopened buds beside two open flowers, then look for the fine veins on the long leaves. Plumeria is also known as frangipani."
 },
 {
 "id": "flower-pot",
@@ -3913,6 +3928,11 @@
 "id": "science-anatomy",
 "name": "Anatomy",
 "description": "Anatomy coloring pages show the shapes of organs, bones and muscles in the human body. Trace the branching airways inside a pair of lungs or follow the curves of a thigh bone from one end to the other. A close-up view of blood cells shows a lobed nucleus and tiny platelets."
+},
+{
+"id": "science-astronomy",
+"name": "Astronomy",
+"description": "Astronomy coloring pages show how people study the night sky. Inside a domed observatory, a girl adjusts the focus of a telescope. Look above the open roof for a crescent moon and five stars."
 },
 {
 "id": "science-biology",
