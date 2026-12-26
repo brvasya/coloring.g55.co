@@ -2730,6 +2730,11 @@
 "description": "Fourth of July coloring pages feature stars, stripes and fireworks for Independence Day. A parade hat has a wide brim and a band of three stars, with curling streamers on either side."
 },
 {
+"id": "holiday-arbor-day",
+"name": "Arbor Day",
+"description": "Arbor Day coloring pages celebrate planting trees. A young sapling, a shovel and a freshly dug hole show what goes into giving a new tree a place to grow."
+},
+{
 "id": "holiday-chinese-new-year",
 "name": "Chinese New Year",
 "description": "Chinese New Year coloring pages include a mandarin tree with lucky envelopes, a lion dance costume and a round lantern hanging from a flowering branch. Look for zodiac animals with a lucky coin, a drum and a tasseled knot."
@@ -4428,6 +4433,56 @@
 "id": "tree",
 "name": "Tree",
 "description": "Tree coloring pages show how a trunk divides into branches. The bare tree outline leaves room between the boughs to draw spring buds, summer leaves or small patches of snow."
+},
+{
+"id": "tree-banana",
+"name": "Banana Tree",
+"description": "A banana tree has long, broad leaves that split along the edges. Look under the leaves for rows of bananas growing along a curved stalk and a single blossom hanging below the fruit."
+},
+{
+"id": "tree-bonsai",
+"name": "Bonsai",
+"description": "Bonsai coloring pages show a miniature tree growing in a shallow container. The bends in the trunk and the spaces between branches give each cluster of foliage a distinct shape."
+},
+{
+"id": "tree-fruit",
+"name": "Fruit Tree",
+"description": "Fruit tree coloring pages range from a potted fig to a pear tree trained against a trellis. Compare the narrow leaves of an olive tree with the deeply lobed leaves of a fig, or count the oranges among the blossoms."
+},
+{
+"id": "tree-maple",
+"name": "Maple Tree",
+"description": "A maple tree bears pointed leaves and pairs of winged seeds. Follow the steps of maple sugaring from a bucket collecting sap at the trunk to a sugar shack with steam rising from its roof."
+},
+{
+"id": "tree-oak",
+"name": "Oak Tree",
+"description": "An old oak has a broad crown and heavy branches that twist away from the trunk. Look for the rounded lobes on the leaves and the overlapping scales on the acorn caps."
+},
+{
+"id": "tree-of-life",
+"name": "Tree of Life",
+"description": "The Tree of Life spreads in two directions. Leafy branches reach up from a woven trunk, while the roots spread out below in a matching pattern. Follow one strand at a time to color the braid."
+},
+{
+"id": "tree-pine",
+"name": "Pine Tree",
+"description": "Pine tree coloring pages feature tufts of long needles and cones that hang from woody branches. The needle clusters fan out at the tips of the boughs, leaving space between the tiers."
+},
+{
+"id": "tree-redwood",
+"name": "Redwood Tree",
+"description": "Redwood trees tower over the plants on the forest floor. Follow the long grooves in the bark from the wide base up to the high branches, then look for the tiny ferns below."
+},
+{
+"id": "tree-spooky",
+"name": "Spooky Tree",
+"description": "Crooked branches and pointed roots give a spooky tree its silhouette. A pair of hollow eyes and a jagged smile turn the trunk into a Halloween face."
+},
+{
+"id": "tree-willow",
+"name": "Willow Tree",
+"description": "Long branches sweep toward the water in this collection of willow tree coloring pages. The slender leaves hang in rows, with broad curves of foliage behind them."
 },
 {
 "id": "undertale",
