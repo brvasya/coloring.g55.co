@@ -3540,6 +3540,11 @@
 "description": "Animal print coloring pages put spots, stripes, and patches on everyday objects. A cheetah print covers a backpack, giraffe markings wrap around a water bottle, and three different prints share a surfboard."
 },
 {
+"id": "pattern-celtic",
+"name": "Celtic Designs",
+"description": "Celtic coloring pages feature a shield with three spirals, a trinity knot and a winged dragon. Follow the wide band around the three points of the knot or trace the path of the dragon’s tail as it loops over and under itself."
+},
+{
 "id": "pattern-geometric",
 "name": "Geometric",
 "description": "Geometric coloring pages use repeating shapes to form recognizable objects. The hot air balloon has a row of diamonds around its widest point, with smaller triangles near the basket."
@@ -4465,14 +4470,29 @@
 "description": "Australia coloring pages pair Sydney Harbour Bridge and Uluru with scenes of Australian wildlife. A koala climbs above a wombat, and a wrasse swims over a giant clam on the Great Barrier Reef. The Australian flag and a decorated boomerang offer bold geometric shapes."
 },
 {
+"id": "travel-brazil",
+"name": "Brazil",
+"description": "Brazil coloring pages take you from a cable car on Sugarloaf Mountain to the statue of Christ the Redeemer in Rio de Janeiro. Color a soccer jersey, a feathered Carnival mask or a samba drummer, then look for tropical birds among the leaves."
+},
+{
 "id": "travel-france",
 "name": "France",
 "description": "France coloring pages take you from a windmill in the lavender fields of Provence to a sidewalk café in Paris. Look for the Eiffel Tower behind the awning, compare the Louvre pyramid with the arches of Notre Dame or color the three bands of the French flag."
 },
 {
+"id": "travel-greece",
+"name": "Greece",
+"description": "Greece coloring pages include a windmill, the Greek flag, a church in Santorini and a cafe in Athens. Explore ancient Greece through the columns of the Parthenon, a discus thrower, a decorated amphora and a pair of theater masks."
+},
+{
 "id": "travel-hawaii",
 "name": "Hawaii",
 "description": "Hawaii coloring pages explore the shores and islands of the Hawaiian archipelago. On Lanikai Beach, a sea turtle rests under palm fronds with the two Mokulua Islands just offshore."
+},
+{
+"id": "travel-ireland",
+"name": "Ireland",
+"description": "Ireland coloring pages feature a sheep in a pasture below a castle and an Irish setter on a country path. A close look at a Claddagh ring reveals two hands holding a crowned heart beneath three shamrocks."
 },
 {
 "id": "travel-japan",
