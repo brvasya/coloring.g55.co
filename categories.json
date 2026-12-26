@@ -1210,6 +1210,11 @@
 "description": "Bible coloring pages illustrate stories from Scripture. In the story of Noah’s ark, a pair of giraffes peek over the rail as the boat rides the waves. A rainbow stretches between two clouds above the cabin."
 },
 {
+"id": "bible-noah-s-ark",
+"name": "Noah’s Ark",
+"description": "Noah’s Ark coloring pages follow Noah from the first planks of the boat to the flood and the return of the dove. Look for Noah in the round porthole, then follow two elephants down the ramp onto dry land."
+},
+{
 "id": "birthday",
 "name": "Birthday",
 "description": "Birthday coloring pages feature party hats, balloons, presents and a two-tier cake topped with strawberries. A fox, a bunny and a mouse gather around three candles, while a unicorn carries a gift on its back. The bear in an envelope doubles as a birthday card with room for a personal message."
@@ -1558,6 +1563,11 @@
 "id": "circus",
 "name": "Circus",
 "description": "Circus coloring pages take you inside the striped big top. Color a clown’s spotted bow tie, a lion’s little crown or the beach ball a seal balances on its nose. A giraffe rides in a starry wagon behind a steam engine."
+},
+{
+"id": "circus-clown",
+"name": "Clown",
+"description": "Clown coloring pages feature a circus performer balancing a ball on his nose, a jack-in-the-box and a sad clown with a tear on his cheek. Try broad stripes on a floppy hat or color the little squares on the performer’s overalls."
 },
 {
 "id": "city",
@@ -3048,6 +3058,11 @@
 "id": "military",
 "name": "Military",
 "description": "Military coloring pages feature a soldier facing the mountains, a tent camp with a watchtower and vehicles on land and in the air. Try a camouflage pattern on a field jacket or a helicopter, then follow the laces on a pair of combat boots."
+},
+{
+"id": "military-navy",
+"name": "Navy",
+"description": "Navy coloring pages show a sailor saluting, two ships sailing in formation and a submarine coming up through the waves. Compare the tall turrets of a battleship with the wide flight deck of an aircraft carrier."
 },
 {
 "id": "military-tank",
