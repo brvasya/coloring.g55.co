@@ -1620,6 +1620,11 @@
 "description": "City coloring pages take you from a striped crosswalk to a skyline reflected in the water. Look for the bakery under a striped awning, a rowboat beneath a stone bridge and the tall spire of an Art Deco skyscraper. In London and Paris, follow the river walk or take a seat outside a cafe."
 },
 {
+"id": "city-shopping",
+"name": "Shopping",
+"description": "Shopping coloring pages take you past a grocery store with crates of fresh vegetables, a pet store with a bone sign and a toy store window full of toys. Follow a shopper carrying two bags or look up at the arched skylight above the mall escalators."
+},
+{
 "id": "clock",
 "name": "Clock",
 "description": "Clock coloring pages include a flower-shaped wall clock, a wristwatch with a striped band and two clocks with hanging pendulums. Find the bird behind the shutters of a cuckoo clock, follow the weights inside a grandfather clock or color an hourglass with curved posts."
