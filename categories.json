@@ -840,6 +840,11 @@
 "description": "Puppy coloring pages include a floppy-eared pup carrying a striped sock and a sleepy one on a crescent moon. Look for the upturned nose of a howling husky, the long ears of a beagle and the daisy in a golden retriever’s mouth."
 },
 {
+"id": "animals-quokka",
+"name": "Quokka",
+"description": "Quokka coloring pages show the small Australian marsupial with round ears, a short muzzle and a long, slender tail. In this shoreline scene, a quokka sits on its hind feet and holds a leaf up to its mouth."
+},
+{
 "id": "animals-raccoon",
 "name": "Raccoon",
 "description": "Raccoon coloring pages show a masked woodland animal at the edge of a stream. Wide bands curve around its bushy tail as its front paws make ripples in the water."
@@ -4450,6 +4455,16 @@
 "description": "Travel coloring pages feature landmarks and scenery from around the world. Follow the Great Wall of China over the hills, climb the steps of the pyramid at Chichen Itza or spot a sailboat in Sydney Harbour. Other designs include the Eiffel Tower, the Leaning Tower of Pisa, Mount Fuji, a Hawaiian hibiscus and an Egyptian pharaoh mask."
 },
 {
+"id": "travel-africa",
+"name": "Africa",
+"description": "Africa coloring pages feature a baobab beside a thatched hut, a giraffe in Kenya and a penguin on the South African coast. Look for repeating patterns in the tiles of a Moroccan courtyard and on an Ethiopian coffee pot."
+},
+{
+"id": "travel-australia",
+"name": "Australia",
+"description": "Australia coloring pages pair Sydney Harbour Bridge and Uluru with scenes of Australian wildlife. A koala climbs above a wombat, and a wrasse swims over a giant clam on the Great Barrier Reef. The Australian flag and a decorated boomerang offer bold geometric shapes."
+},
+{
 "id": "travel-france",
 "name": "France",
 "description": "France coloring pages take you from a windmill in the lavender fields of Provence to a sidewalk café in Paris. Look for the Eiffel Tower behind the awning, compare the Louvre pyramid with the arches of Notre Dame or color the three bands of the French flag."
@@ -4590,6 +4605,11 @@
 "description": "Black History Month coloring pages feature portraits of Black Americans in science, sports, literature and the civil rights movement. Rosa Parks sits beside a bus window, Jackie Robinson smiles at the ballpark and Mae Jemison wears a spacesuit beneath a climbing shuttle."
 },
 {
+"id": "usa-florida",
+"name": "Florida",
+"description": "Florida coloring pages take you from a lighthouse in the Keys to a lifeguard tower on Miami Beach. Follow an airboat through the Everglades, color a branch of orange blossoms or find the mockingbird, butterfly and palm among Florida’s state symbols."
+},
+{
 "id": "usa-hispanic-heritage-month",
 "name": "Hispanic Heritage Month",
 "description": "Hispanic Heritage Month coloring pages pair portraits of Frida Kahlo, Selena Quintanilla and Roberto Clemente with examples of Mexican folk art. Look for the striped tail of a winged alebrije, a songbird on a pitcher and two birds facing a heart on a papel picado banner."
@@ -4613,6 +4633,11 @@
 "id": "usa-presidents",
 "name": "US Presidents",
 "description": "US Presidents coloring pages feature George Washington in uniform, Abraham Lincoln in his tall hat and Theodore Roosevelt in round glasses. A Presidents Day design pairs Washington and Lincoln above striped bunting, while Mount Rushmore brings four presidents together in stone."
+},
+{
+"id": "usa-puerto-rico",
+"name": "Puerto Rico",
+"description": "Puerto Rico coloring pages include an island map, a stone sentry box in Old San Juan and a Taíno sun carving. A close view of a coquí frog shows its round toe pads gripping a leaf beside a hibiscus."
 },
 {
 "id": "usa-states",
