@@ -2080,9 +2080,19 @@
 "description": "Flower coloring pages include simple blooms with broad petals and botanical drawings of roses, sunflowers, tulips, and orchids. The printable collection includes mixed bouquets, flowers in pots and vases, and a garden path beneath a rose arch. A flower mandala, a stained-glass panel of irises, and a heart made of blossoms offer more detailed shapes to color. Other scenes show butterflies above daisies, a pollinating bee, and a hummingbird at a trumpet-shaped flower."
 },
 {
+"id": "flower-amaryllis",
+"name": "Amaryllis",
+"description": "Two trumpet-shaped amaryllis flowers open above a potted bulb. A small bud stands between the blossoms, while long leaves curve away from the stalk."
+},
+{
 "id": "flower-bluebonnet",
 "name": "Bluebonnet",
 "description": "A Texas bluebonnet grows in a tall spike with small buds at the tip and open flowers below. The printable drawing shows the folded petals and two fans of pointed leaflets near the base."
+},
+{
+"id": "flower-buttercup",
+"name": "Buttercup",
+"description": "A meadow buttercup has five open petals and a spray of slender stamens. A closed bud curves away from the main stem above two leaves with sharply cut edges."
 },
 {
 "id": "flower-california-poppy",
@@ -2100,9 +2110,24 @@
 "description": "Easy Flower coloring pages use bold outlines and large petals, leaves, and stems. The printable collection includes simple tulips, sunflowers, daisies, daffodils, and rosebuds, along with flowers growing in a watering can, a rain boot, and a teacup. Other designs show a ladybug on a daisy, a snail on a tulip stem, and a flower growing from seed in three stages. A simple mandala and heart-shaped petals add patterns with broad spaces to color."
 },
 {
+"id": "flower-forget-me-not",
+"name": "Forget-Me-Not",
+"description": "Five forget-me-nots grow along a leafy stem with three buds at the tip. Small rings mark the flower centers, leaving room to color each set of five rounded petals."
+},
+{
+"id": "flower-geranium",
+"name": "Geranium",
+"description": "A potted geranium has a rounded head of flowers above broad, scalloped leaves. The small flower centers and fine leaf veins contrast with the large open spaces on the pot."
+},
+{
 "id": "flower-hibiscus",
 "name": "Hibiscus",
 "description": "Hibiscus coloring pages show the rippled edges of tropical blossoms. See how the broad petals overlap when you look at the same kind of flower from the front and the side."
+},
+{
+"id": "flower-jasmine",
+"name": "Jasmine Flower",
+"description": "A leafy jasmine sprig arches over three star-shaped blossoms and a slender bud. Each open flower has five pointed petals with fine lines around the center."
 },
 {
 "id": "flower-lilac",
@@ -2113,6 +2138,11 @@
 "id": "flower-lily",
 "name": "Lily",
 "description": "Two lily coloring pages show how differently the flowers open. The tiger lily hangs from a curved stem with its petals swept back. The Stargazer lily faces forward, with six pointed petals spread in a star. Both drawings leave the spots open for coloring."
+},
+{
+"id": "flower-petunia",
+"name": "Petunia",
+"description": "Two views of a petunia show the star at the center of an open bloom and the trumpet shape of a flower seen from the side. Two pairs of leaves fill the lower half of the drawing."
 },
 {
 "id": "flower-pot",
@@ -2138,6 +2168,11 @@
 "id": "flower-tulip",
 "name": "Tulip",
 "description": "Tulip coloring pages show how a flower grows from a bulb. Follow the stem up between the long leaves to the cupped petals, or color the fine roots below the bulb."
+},
+{
+"id": "flower-violet",
+"name": "Violet Flower",
+"description": "A violet in full bloom grows beside a nodding bud. Five rounded petals meet at a small center above a pair of heart-shaped leaves."
 },
 {
 "id": "flower-zinnia",
