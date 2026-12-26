@@ -4060,6 +4060,11 @@
 "description": "Space coloring pages take a closer look at the Moon, Saturn’s rings and the storms on Jupiter. Follow the eight planets in order from the Sun, color the arms of a spiral galaxy or join an astronaut on a spacewalk. A rocket, a winged spaceship and a three-eyed alien appear in separate scenes."
 },
 {
+"id": "space-alien",
+"name": "Alien",
+"description": "Alien coloring pages feature a space explorer crouching over a crystal, a caped Martian and a little alien hugging a star. Look for the one-eyed pilot in a spiral spaceship or try the close-up portrait with three eyes and fin-shaped ears."
+},
+{
 "id": "space-astronaut",
 "name": "Astronaut",
 "description": "Astronaut coloring pages pair a portrait of Neil Armstrong with a Moon walk and a close view of Earth reflected in a helmet. Younger artists can color a smiling astronaut on a crescent moon or a child watching a rocket lift off."
@@ -4923,6 +4928,11 @@
 "id": "zelda-princess",
 "name": "Princess Zelda",
 "description": "Princess Zelda coloring pages combine printable royal portraits, game adventures, disguises, and casual character outfits. A gown, tiara, and Triforce of Wisdom introduce the princess, while other designs show Echoes of Wisdom journeys, Sheik's harp, a floating crystal, and Yuga's painting. Battle armor and a rapier appear alongside modern clothing, a hoodie, a hooded cloak, and hand-heart poses. The gallery also includes the Picori Festival, Triforce earrings, Hyrule Castle, and mountain locations."
+},
+{
+"id": "zodiac",
+"name": "Zodiac",
+"description": "These printable zodiac coloring pages cover all twelve signs, from the curled horns of the Aries ram to the flowing fins of the Pisces fish. The Gemini twins face each other under two stars, Virgo wears wheat in her hair, and a crescent moon hangs above the Libra scales."
 },
 {
 "id": "zootopia",
