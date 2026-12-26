@@ -325,6 +325,11 @@
 "description": "Bug coloring pages show a dragonfly above rippling water, a grasshopper on a blade of grass and an ant approaching a wedge of cheese. Follow the spots on a caterpillar’s back or compare the pincers, stripes and spots of three beetles."
 },
 {
+"id": "animals-bull-terrier",
+"name": "Bull Terrier",
+"description": "Bull Terrier coloring pages show the breed’s egg-shaped head, upright ears and sturdy build. In the standing portrait, a patch outlines one eye and a striped ball rests against a front paw."
+},
+{
 "id": "animals-bulldog",
 "name": "Bulldog",
 "description": "Bulldog coloring pages feature a soccer ball under one paw, a flower held by the stem and a puppy peeking out of an open suitcase. Compare a stocky seated English bulldog with a long-legged American bulldog carrying a flying disc, or color the folds on a sleepy face."
@@ -398,6 +403,11 @@
 "id": "animals-cocker-spaniel",
 "name": "Cocker Spaniel",
 "description": "Cocker Spaniel coloring pages pair a dog carrying a basket of daisies with a puppy asleep on a round bed. Trace the waves in their long ears or pick separate colors for the petals and basket weave."
+},
+{
+"id": "animals-collie",
+"name": "Collie",
+"description": "Collie coloring pages feature the long muzzle and full ruff of the Rough Collie. Two daisies frame the seated dog, whose sweeping tail curls around its hind paws."
 },
 {
 "id": "animals-corgi",
@@ -700,6 +710,11 @@
 "description": "Mammoth coloring pages show the shaggy coat and sweeping tusks of a woolly mammoth. In the front view, the trunk curls up between the tusks just below a thick fringe of hair."
 },
 {
+"id": "animals-mastiff",
+"name": "Mastiff",
+"description": "Mastiff coloring pages capture the broad face and heavy paws of this large dog. The sleeping Mastiff fills an oval bed, with small wrinkles around the eyes and wide curves along the cushion."
+},
+{
 "id": "animals-monkey",
 "name": "Monkey",
 "description": "Monkey coloring pages include a grinning monkey peeking through banana leaves and a laughing monkey in a party hat popping out of a gift box. The easy face drawing has big round ears and a wide smile."
@@ -993,6 +1008,11 @@
 "id": "animals-walrus",
 "name": "Walrus",
 "description": "This walrus coloring page shows a smiling walrus sitting beside a seashell. Two long tusks curve down from its whiskered cheeks, and the flippers spread out on either side of its belly."
+},
+{
+"id": "animals-westie",
+"name": "Westie",
+"description": "Westie coloring pages feature the West Highland White Terrier with its pointed ears and shaggy cheeks. A little dog carries a daisy, with one front paw off the ground and its tail held high."
 },
 {
 "id": "animals-whale",
@@ -3473,6 +3493,16 @@
 "id": "paw-patrol-skye",
 "name": "Paw Patrol Skye",
 "description": "Paw Patrol Skye coloring pages feature printable aerial rescues, flight equipment, and adventures with the team. Her helicopter, pup pack wings, goggles, rescue harness, and jet appear in scenes above Adventure Bay and nearby landmarks. Designs show Skye helping a stranded kitten, finding a mountain hiker, catching a hot air balloon basket, and planning a mission with Ryder. Pirate clothing, Mission Paw gadgets, and Rescue Knights equipment introduce different outfits and settings, including a royal crown recovery and a wagon of baby dragons."
+},
+{
+"id": "peanuts",
+"name": "Peanuts",
+"description": "Peanuts coloring pages show Woodstock spreading his wings on the edge of a nest, Linus cuddling his blanket and Charlie Brown’s little Christmas tree bending under a single ornament. The nest has interwoven twigs, while the blanket offers larger areas to color."
+},
+{
+"id": "peanuts-snoopy",
+"name": "Snoopy",
+"description": "Snoopy coloring pages pair a Halloween costume with a Valentine’s Day hug. A bat flies above Snoopy’s witch hat as he carries a pumpkin pail. In the simpler drawing, he wraps both paws around a big heart."
 },
 {
 "id": "peppa-pig",
