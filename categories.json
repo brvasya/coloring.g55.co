@@ -4450,9 +4450,19 @@
 "description": "Travel coloring pages feature landmarks and scenery from around the world. Follow the Great Wall of China over the hills, climb the steps of the pyramid at Chichen Itza or spot a sailboat in Sydney Harbour. Other designs include the Eiffel Tower, the Leaning Tower of Pisa, Mount Fuji, a Hawaiian hibiscus and an Egyptian pharaoh mask."
 },
 {
+"id": "travel-france",
+"name": "France",
+"description": "France coloring pages take you from a windmill in the lavender fields of Provence to a sidewalk café in Paris. Look for the Eiffel Tower behind the awning, compare the Louvre pyramid with the arches of Notre Dame or color the three bands of the French flag."
+},
+{
 "id": "travel-hawaii",
 "name": "Hawaii",
 "description": "Hawaii coloring pages explore the shores and islands of the Hawaiian archipelago. On Lanikai Beach, a sea turtle rests under palm fronds with the two Mokulua Islands just offshore."
+},
+{
+"id": "travel-japan",
+"name": "Japan",
+"description": "Japan coloring pages feature the floating torii gate at Miyajima, Tokyo Tower and a garden with a stone lantern. A folded paper crane has sharp triangular wings, while a dragon curls out of the waves. Other pages show the Japanese flag and a kimono with plum blossoms."
 },
 {
 "id": "tree",
@@ -4595,6 +4605,11 @@
 "description": "Native American coloring pages include a Pueblo potter at work, a Plains tipi and a Northwest Coast totem pole. Follow the curves of a dream catcher or color a portrait of Sacagawea carrying her baby beside a river."
 },
 {
+"id": "usa-new-york-city",
+"name": "New York City",
+"description": "New York City coloring pages show a ferry passing the Manhattan skyline, a model of the Brooklyn Bridge and a Broadway theater with comedy and tragedy masks. A rowboat floats near Bow Bridge in Central Park. A historical view shows the Twin Towers above the waterfront."
+},
+{
 "id": "usa-presidents",
 "name": "US Presidents",
 "description": "US Presidents coloring pages feature George Washington in uniform, Abraham Lincoln in his tall hat and Theodore Roosevelt in round glasses. A Presidents Day design pairs Washington and Lincoln above striped bunting, while Mount Rushmore brings four presidents together in stone."
@@ -4603,6 +4618,11 @@
 "id": "usa-states",
 "name": "US States",
 "description": "US States coloring pages take you from Niagara Falls in New York to a lake beneath the northern lights in Alaska. Color a Texas longhorn behind bluebonnets, a Florida manatee under orange blossoms and a California quail among poppies."
+},
+{
+"id": "usa-texas",
+"name": "Texas",
+"description": "Texas coloring pages include the Lone Star flag, a mockingbird above three bluebonnets and a pair of cowboy boots beside a flowering cactus. Two San Antonio scenes show the front of the Alamo and a tour boat on the River Walk."
 },
 {
 "id": "vehicles",
