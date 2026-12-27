@@ -1910,6 +1910,11 @@
 "description": "Doll coloring pages pair soft fabric shapes with little sewing details. Follow the stitches around a heart patch, then pick colors for the doll’s hair ribbons, patchwork dress and striped socks."
 },
 {
+"id": "doll-paper",
+"name": "Paper Doll",
+"description": "Paper doll coloring pages include a princess in a layered gown, a mermaid with a shell hair clip and a girl in strawberry overalls. Color a separate party dress and sun hat or choose a sailor dress and a winter coat with toggle fasteners. Small rectangular tabs mark where to fold the paper."
+},
+{
 "id": "doodle",
 "name": "Doodle",
 "description": "Doodle coloring pages bring everyday objects to life with smiling faces and playful patterns. Follow the loops beneath a cassette tape, then pick out the music notes, stars and hearts around its headphones."
@@ -4593,6 +4598,11 @@
 "id": "toys",
 "name": "Toys",
 "description": "Toys coloring pages range from a striped sock puppet and a starry yo-yo to a rocking horse and a remote control car. Follow the swirls inside five marbles, pick colors for the towers of a block castle or fill in the patches on a stuffed bunny beside a little elephant."
+},
+{
+"id": "toys-slime",
+"name": "Slime",
+"description": "Slime coloring pages follow a stream of beads and stars from a tipped tub into a puddle. A smiling blob peeks out of a strawberry jar, while a monster with three eyes and two fangs melts into a pool of its own."
 },
 {
 "id": "transformers",
