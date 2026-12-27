@@ -275,6 +275,11 @@
 "description": "Axolotl coloring pages feature swimming, resting, and exploring among freshwater plants and lake-bottom objects. Printable scenes include an axolotl on a smooth stone, a young one emerging from an egg, and two swimming around water lily stems. Submerged roots, a hollow log, and an arch of aquatic plants create distinct settings without changing the main subject. Feeding and investigation scenes add a small worm and a freshwater snail, placing the axolotl's curved tail and body poses in a variety of underwater situations."
 },
 {
+"id": "animals-baboon",
+"name": "Baboon",
+"description": "See a baboon’s long muzzle and heavy brow in a close-up portrait. Broad locks of hair curl around the ears and spread across the shoulders."
+},
+{
 "id": "animals-basset-hound",
 "name": "Basset Hound",
 "description": "Follow a Basset Hound’s nose down to a fallen maple leaf. This coloring page shows the hound’s short legs, long ears and broad saddle marking."
@@ -443,6 +448,11 @@
 "id": "animals-chow-chow",
 "name": "Chow Chow",
 "description": "This Chow Chow portrait pairs a fluffy mane with a striped bandana. The broad bands leave space to try different color combinations."
+},
+{
+"id": "animals-cockatiel",
+"name": "Cockatiel",
+"description": "A resting cockatiel balances on a twig with two leaves. The round cheek patch, hooked beak and pointed crest stand out in profile."
 },
 {
 "id": "animals-cocker-spaniel",
@@ -665,6 +675,11 @@
 "description": "Horse coloring pages show grazing, running, bathing, and stable life across a variety of outdoor settings. Printable scenes include a horse beside a pasture fence, one galloping along the beach, and another drinking beneath a willow by a stream. A sandy paddock, an open corral, and a hay-filled stable introduce different places to focus on the animal's pose. Weather changes appear in a horse sheltering under an oak during rain and another wearing a winter blanket in a snowy field."
 },
 {
+"id": "animals-horseshoe-crab",
+"name": "Horseshoe Crab",
+"description": "Look down on a horseshoe crab to see how its curved shell fits over the spiny section behind it. Five smooth pebbles sit beside the long, pointed tail."
+},
+{
 "id": "animals-hummingbird",
 "name": "Hummingbird",
 "description": "Hummingbird coloring pages show the bird’s long, slender bill and the spread of its wings in flight. The nest below gives a sense of how small the eggs are beside the bird."
@@ -800,6 +815,11 @@
 "description": "Mouse coloring pages show a field mouse holding an acorn under an oak leaf. Look for the tiny paws, long whiskers and curved tail in this woodland scene."
 },
 {
+"id": "animals-mule",
+"name": "Mule",
+"description": "A smiling mule carries a pair of buckled bags along a rocky trail. Pick a pattern for the diamonds on the bags and the triangles along the saddle blanket."
+},
+{
 "id": "animals-narwhal",
 "name": "Narwhal",
 "description": "A spotted narwhal meets a unicorn at the water’s edge in this narwhal coloring page. Look for the spiral patterns on the narwhal’s tusk and the unicorn’s horn beneath a little heart."
@@ -843,6 +863,11 @@
 "id": "animals-owl",
 "name": "Owl",
 "description": "Owl coloring pages include young owls, nesting families, and different species in woodland, farm, and tundra scenes. Printable pictures show a baby on a mossy stump, an owl hatching inside a hollow tree, and two owlets looking from a nest box. Family interactions include sheltering chicks from rain and watching a young owl hop between branches. A sleeping owl in a willow, a barn owl emerging from a hayloft, and a snowy owl on a tundra rock broaden the settings."
+},
+{
+"id": "animals-oyster",
+"name": "Oyster",
+"description": "A round pearl sits between the rippled edges of an open oyster shell. The broad fan of ridges behind the pearl gives each section a different shape."
 },
 {
 "id": "animals-panda",
@@ -4718,6 +4743,11 @@
 "id": "technology",
 "name": "Technology",
 "description": "Technology coloring pages show what appears on a screen and what comes out on paper. A butterfly hovers above a tulip on a laptop, a retro television shows a rocket in flight, and a dinosaur picture slides out of a printer. The collection also includes a desktop computer, an iPad and an instant camera."
+},
+{
+"id": "technology-drone",
+"name": "Drone",
+"description": "A camera drone flies between the clouds and two snowy mountain peaks. Follow each arm out to a propeller or start with the rings around the camera lens."
 },
 {
 "id": "technology-phone",
