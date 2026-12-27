@@ -100,9 +100,19 @@
 "description": "Coquette coloring pages feature ribbons, scalloped lace and tiny hearts. A rose decorates a heart-shaped box with a strand of pearls at its base. On the ribbon bow, rows of little hearts follow the lace around both loops and down the tails."
 },
 {
+"id": "aesthetic-emo",
+"name": "Emo",
+"description": "Emo coloring pages feature side-swept bangs, headphones, a checked bow and a winged heart. Stripes run across a hoodie with a stitched patch, while stars repeat on a shirt and a dangling earring. The broken heart design has three wide stitches across a zigzag split and two teardrops below."
+},
+{
 "id": "aesthetic-girly",
 "name": "Girly",
 "description": "Girly coloring pages feature bows, heart patterns and flowers on everything from a quilted purse to a dinosaur with a daisy crown. Start with the big petals on a hand mirror or try the smaller details in a bunny’s ballet slippers and ruffled tutu."
+},
+{
+"id": "aesthetic-gothic",
+"name": "Gothic",
+"description": "Gothic coloring pages pair pointed arches and candlelit roses with a hooded angel, a fairy in a crescent crown and a girl with a cameo brooch. Fine lines trace wing feathers, braids and the folds of a ruffled collar. A pastel goth bunny mixes bat wings and a skull bow with stitched hearts and floppy ears."
 },
 {
 "id": "aesthetic-preppy",
@@ -1175,6 +1185,11 @@
 "description": "Three crayons fan out under a rainbow on one coloring page. On the other, a smiling crayon wears a heart-covered wrapper surrounded by little stars. Both designs leave plenty of space to decorate the paper sleeves."
 },
 {
+"id": "art-graffiti",
+"name": "Graffiti",
+"description": "Graffiti coloring pages feature a shark breaking through bricks, a crowned smiley face, a raccoon in headphones and two shaggy monsters. A tilted spray can sends a curling cloud of paint into the air. Broad arrows and lightning bolts give the murals sharp angles, while bubbles and paint drips round out the designs."
+},
+{
 "id": "art-japanese",
 "name": "Japanese Art",
 "description": "Japanese art coloring pages pair a crane beside bamboo with a round uchiwa fan decorated with goldfish. Compare the long feathers on the crane’s folded wing with the flowing fins of the fish. Ripples echo through both designs."
@@ -1188,6 +1203,11 @@
 "id": "art-supplies",
 "name": "Art Supplies",
 "description": "Open a paint box, pick a color for each marker and fill the palette with your own mix of paints. These art supplies coloring pages also show the tools for a paper collage, from colored pencils to glue."
+},
+{
+"id": "art-trippy",
+"name": "Trippy",
+"description": "Trippy coloring pages turn a checkerboard into a winding path and stretch flower petals into drips. Follow a striped ribbon from a crescent moon around a ringed planet, or trace the rippled outline of a three-eyed alien beneath a melting saucer. The smiling flower has wide spaces for easy coloring, while the eye design has narrow rings and rows of curved checks."
 },
 {
 "id": "aztec",
@@ -3283,6 +3303,11 @@
 "id": "military-tank",
 "name": "Tank",
 "description": "Tank coloring pages include a smiling cartoon tank, a simple three-wheel design and historical tanks from World War II. Compare the paired wheels of the Sherman with the overlapping wheels of the Tiger."
+},
+{
+"id": "mindfulness",
+"name": "Mindfulness",
+"description": "Mindfulness coloring pages use repeating lines and shapes from nature. In the balancing stones design, a wave curls across one stone and small leaves follow the curves on the others. Rings of water spread out beneath a lotus, and a slim bamboo stem arches over the stack."
 },
 {
 "id": "minecraft",
