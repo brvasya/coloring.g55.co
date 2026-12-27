@@ -1515,6 +1515,11 @@
 "description": "Camping coloring pages start with a packed backpack and a lakeside hammock. Choose a camper trailer under a string of pennants or a motorhome parked in the mountains. Two stacked s’mores show the layers of a campfire treat, and a sleepy bunny snuggles into a sleeping bag."
 },
 {
+"id": "camping-summer-camp",
+"name": "Summer Camp",
+"description": "A canoe rests at the water’s edge below a summer camp cabin. Start with the little flag on the roof or give the two backpacks on the porch different colors."
+},
+{
 "id": "candle",
 "name": "Candle",
 "description": "Candle coloring pages start with a single flame above a tall pillar of melting wax. A daisy rests beside the candleholder, with two leaves spreading along its rim."
@@ -3460,9 +3465,19 @@
 "description": "Military coloring pages feature a soldier facing the mountains, a tent camp with a watchtower and vehicles on land and in the air. Try a camouflage pattern on a field jacket or a helicopter, then follow the laces on a pair of combat boots."
 },
 {
+"id": "military-air-force",
+"name": "Air Force",
+"description": "Look into an Air Force cockpit at a pilot in a flight helmet and oxygen mask. Two jets fly above the canopy, one on each side of a cloud."
+},
+{
 "id": "military-army",
 "name": "Army",
 "description": "Army coloring pages follow a Humvee through a creek, an Apache helicopter over desert mesas and a twin-engine plane above the clouds. A toy soldier kneels with a field radio, while a soldier in a camouflage cap looks through binoculars."
+},
+{
+"id": "military-marines",
+"name": "Marines",
+"description": "A Marine in dress uniform stands in front of a ship at sea. Small emblems on the cap and collar contrast with the broad panels of the coat."
 },
 {
 "id": "military-navy",
@@ -5125,6 +5140,11 @@
 "description": "A four-wheeler carries a bundle of logs through a clearing. The ATV’s chunky tires, cargo racks and exposed springs give each part a different pattern to color."
 },
 {
+"id": "vehicles-bentley",
+"name": "Bentley",
+"description": "A Bentley Continental GT sits beside a streetlamp and a stone arch. Try a repeating pattern on the diamond grille or use a single color across the long hood and roof."
+},
+{
 "id": "vehicles-bicycle",
 "name": "Bicycles",
 "description": "Compare the high handlebars of a BMX bike with the thick tires of a mountain bike. These bicycle coloring pages also show a cyclist signaling a turn, a helmet with a lightning bolt and a BMX rider in midair."
@@ -5255,9 +5275,24 @@
 "description": "Jet coloring pages range from an aerobatic loop to a fighter jet landing with a parachute. Compare the upper decks of a Boeing 747 and an Airbus A380, or trace the wing shape of an F-16 from above."
 },
 {
+"id": "vehicles-john-deere",
+"name": "John Deere",
+"description": "A John Deere tractor stands between two stalks of corn. The smooth windows of the cab leave plenty of space for color, while the tire treads form rows of chevrons."
+},
+{
+"id": "vehicles-koenigsegg",
+"name": "Koenigsegg",
+"description": "A Koenigsegg rounds a bend on a racetrack. The curved windshield and wide rear wing stand out above the smaller vents, wheel spokes and front fins."
+},
+{
 "id": "vehicles-lamborghini",
 "name": "Lamborghini",
 "description": "Lamborghini coloring pages feature the Urus on a cliff road, the Huracán by the sea and the Veneno on a racetrack. Compare the open cockpit of the Gallardo Spyder with the raised headlights of the Diablo. Each printable drawing leaves room to color the body panels, wheels and scenery."
+},
+{
+"id": "vehicles-lexus",
+"name": "Lexus",
+"description": "A Lexus SUV climbs a rocky trail beneath two snowy peaks. Follow the bars across the grille, then try different shades on the rocks under the tires."
 },
 {
 "id": "vehicles-lowrider",
@@ -5295,6 +5330,11 @@
 "description": "Nissan coloring pages show the GT-R R35 on a coastal road, the Silvia drifting around traffic cones and the Patrol crossing sand dunes. Compare the curved roof of the 350Z coupe with the open top of the 370Z roadster."
 },
 {
+"id": "vehicles-pagani",
+"name": "Pagani",
+"description": "A rear view of a Pagani Zonda shows the high wing and the four exhaust tips grouped in a circle. The road curves along a cliff above a sailboat."
+},
+{
 "id": "vehicles-police",
 "name": "Police Vehicles",
 "description": "Police vehicle coloring pages include a patrol car at a railroad crossing, a Lamborghini on a stone bridge and a van with barred windows. An armored SWAT truck climbs over rocks. For a simpler design, try the front view of a police car with a large star on the hood."
@@ -5308,6 +5348,11 @@
 "id": "vehicles-racing",
 "name": "Car Racing",
 "description": "Car racing coloring pages follow drivers around the track. Two open-wheel cars round a bend between striped curbs, with wide wings, exposed tires and helmeted drivers visible from the front."
+},
+{
+"id": "vehicles-rolls-royce",
+"name": "Rolls-Royce",
+"description": "A Rolls-Royce Phantom passes under an arch of climbing roses. The long hood and doors leave broad areas to color between the narrow grille bars and the curling vines."
 },
 {
 "id": "vehicles-semi-truck",
