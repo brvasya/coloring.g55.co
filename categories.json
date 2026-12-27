@@ -430,6 +430,11 @@
 "description": "Chihuahua coloring pages range from a dog carrying a forked stick to a tiny face above the rim of a teacup. Compare the long fur around a flower and a pair of pointed ears with the short coat of the Chihuahua wearing a bell. A puppy naps beside a striped ball."
 },
 {
+"id": "animals-chimpanzee",
+"name": "Chimpanzee",
+"description": "A smiling chimpanzee peeks over two broad leaves. Curved lines around the eyes and muzzle contrast with the pointed tufts of hair above the ears."
+},
+{
 "id": "animals-chipmunk",
 "name": "Chipmunk",
 "description": "Chipmunk coloring pages highlight the stripes along the face and back of this small woodland animal. A chipmunk perched on a rock grips a peanut in both paws, with its bushy tail curled up behind it."
@@ -468,6 +473,11 @@
 "id": "animals-crab",
 "name": "Crab",
 "description": "Crab coloring pages show a smiling crab in a beach bucket. Two open claws reach above the rim, with a shell and starfish nestled in the sand below."
+},
+{
+"id": "animals-crawfish",
+"name": "Crawfish",
+"description": "See a crawfish from above with its claws wide open. Count the walking legs on each side and follow the sections of the abdomen down to the fan-shaped tail."
 },
 {
 "id": "animals-crocodile",
@@ -815,6 +825,11 @@
 "description": "Opossum coloring pages feature a round-eared opossum resting on a tree branch. Its pointed snout, fine whiskers and long curling tail stand out against the broad leaves."
 },
 {
+"id": "animals-orangutan",
+"name": "Orangutan",
+"description": "Broad cheek pads frame an adult orangutan’s face. Trace the long locks of hair from the shoulders to the tips of the beard in this front view."
+},
+{
 "id": "animals-ostrich",
 "name": "Ostrich",
 "description": "Ostrich coloring pages show the bird’s long neck and two-toed feet. In the standing pose, the small folded wing and curved tail feathers stand out against the fluffy body."
@@ -893,6 +908,11 @@
 "id": "animals-poodle",
 "name": "Poodle",
 "description": "Poodle coloring pages show a groomed show dog wearing a rosette, a standard poodle carrying a tennis ball and a toy poodle riding in a handbag. Follow the long curls in a close-up portrait or color the bubbles around a puppy in the bath."
+},
+{
+"id": "animals-porcupine",
+"name": "Porcupine",
+"description": "A maple leaf floats just above a young porcupine’s nose. The long, pointed quills fan out behind its round ear, with a small tuft at the tip of the tail."
 },
 {
 "id": "animals-pug",
@@ -1003,6 +1023,11 @@
 "id": "animals-shih-tzu",
 "name": "Shih Tzu",
 "description": "A Shih Tzu peers over a basket with a ribbon tied around its topknot. The long curves of the coat and the short strips of the basket weave give this coloring page two different patterns to fill in."
+},
+{
+"id": "animals-skunk",
+"name": "Skunk",
+"description": "A little skunk sits in the grass with its back paws facing you. Follow the stripe down its forehead and the much longer curve along its bushy tail."
 },
 {
 "id": "animals-sloth",
