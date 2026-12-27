@@ -980,6 +980,11 @@
 "description": "Rhino coloring pages show a rhinoceros cooling off in the mud. Two horns, a broad muzzle and rounded shoulders form large spaces to color among the smaller bubbles and ripples."
 },
 {
+"id": "animals-roadrunner",
+"name": "Roadrunner",
+"description": "A greater roadrunner stands on a desert rock beside a prickly pear cactus. Follow the pointed feathers from its swept-back crest down to its folded wing, then color the long tail that rises above its back."
+},
+{
 "id": "animals-rooster",
 "name": "Rooster",
 "description": "Rooster coloring pages show a scalloped comb above the beak and a wattle below it. The crowing rooster stretches its neck high, showing off the pointed feathers around its chest."
@@ -3863,6 +3868,11 @@
 "id": "one-piece-zoro",
 "name": "Zoro",
 "description": "Zoro coloring pages focus on printable sword practice, battles, travel outfits, and shipboard moments with Roronoa Zoro. Three Sword Style, his bandana, Wado Ichimonji, and Enma appear in designs centered on his equipment and fighting poses. Quieter scenes show him meditating, sleeping beneath a tree, eating onigiri, or keeping watch from the crow's nest. The gallery also includes gym training, getting lost at a crossroads, helping Chopper and Toko, and encounters in Wano, with snowy bridges and island settings adding variety."
+},
+{
+"id": "party",
+"name": "Party",
+"description": "Set out the punch bowl for a garden party or join two penguins on the dance floor. These party coloring pages feature balloons, a tiled disco ball and a striped popper that sends three streamers curling through the confetti."
 },
 {
 "id": "pattern",
