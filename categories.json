@@ -2710,9 +2710,19 @@
 "description": "Halloween Pumpkin coloring pages feature printable jack-o'-lanterns, pumpkin costumes, animal scenes, and character-inspired designs. Mice sit inside a pumpkin, a cat emerges from another, and birds, bears, bats, and ghost cats appear with seasonal pumpkin props. Anime and fashion pages include a girl seated on a pumpkin and pumpkin-themed outfits or masks. Bulbasaur and No Face variations add recognizable character interpretations alongside the collection's animals, candles, stacked jack-o'-lanterns, and pumpkin-head figures."
 },
 {
+"id": "halloween-werewolf",
+"name": "Werewolf",
+"description": "A werewolf howls from a rocky ledge under a full moon, while a smaller cub watches a moth settle between its ears. These werewolf coloring pages range from a simple smiling face with a bone tag to a close-up of fangs breaking through wooden boards. Look for the Wolf Man in a torn bow tie."
+},
+{
 "id": "halloween-witch",
 "name": "Halloween Witch",
 "description": "Halloween Witch coloring pages feature printable broom rides, potion-making scenes, spellbooks, cottages, and seasonal activities. Witches fly past a full moon, stir cauldrons, cuddle cats, read by candlelight, and carve jack-o'-lanterns. Village streets, castle courtyards, towers, forest paths, and pumpkin patches provide different settings for the characters. Crystal balls, glass potion bottles, wands, candy buckets, and mushrooms add specific objects to scenes that move between magical work, autumn outings, and Halloween visits."
+},
+{
+"id": "halloween-zombie",
+"name": "Zombie",
+"description": "Zombie coloring pages feature a schoolboy reading a book, a grinning face above a bubbling cauldron and a lone figure walking through a ruined city. Follow the stitches around a shark’s tail or pick out the curved ribs of a spiky dinosaur. The hooded zombie has deep creases around its eyes and two rows of bared teeth."
 },
 {
 "id": "halo",
