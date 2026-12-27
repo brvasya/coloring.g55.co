@@ -1205,6 +1205,11 @@
 "description": "Open a paint box, pick a color for each marker and fill the palette with your own mix of paints. These art supplies coloring pages also show the tools for a paper collage, from colored pencils to glue."
 },
 {
+"id": "art-tattoo",
+"name": "Tattoo",
+"description": "Tattoo coloring pages feature a swallow above a nautical star, a rope wrapped around an anchor and a winged heart lock with a tiny key. A rose has broad curling petals, while a koi and a sea turtle offer rows of scales and repeating spiral patterns."
+},
+{
 "id": "art-trippy",
 "name": "Trippy",
 "description": "Trippy coloring pages turn a checkerboard into a winding path and stretch flower petals into drips. Follow a striped ribbon from a crescent moon around a ringed planet, or trace the rippled outline of a three-eyed alien beneath a melting saucer. The smiling flower has wide spaces for easy coloring, while the eye design has narrow rings and rows of curved checks."
@@ -2120,6 +2125,11 @@
 "description": "Newborn coloring pages feature a sleeping baby wrapped in a crescent moon blanket and twins in contrasting swaddles. Other drawings show a stroller with spoked wheels, a starry diaper and a pacifier with a ring handle."
 },
 {
+"id": "fantasy",
+"name": "Fantasy",
+"description": "Fantasy coloring pages take you above the clouds on a flying whale and up the steps of a castle built into a seashell. A waterfall tumbles from a floating island beneath a windmill. The portraits pair a woodland elf in a leafy braid with a knight in an antlered helmet."
+},
+{
 "id": "farm",
 "name": "Farm",
 "description": "Farm coloring pages follow a winding lane to a barn and silo, then take a closer look at a farmer among cornstalks and a combine beside tall wheat. A piglet peeks over a stable door. At the market, crates of fresh produce sit above a basket of eggs."
@@ -2708,6 +2718,16 @@
 "id": "halloween-pumpkin",
 "name": "Halloween Pumpkin",
 "description": "Halloween Pumpkin coloring pages feature printable jack-o'-lanterns, pumpkin costumes, animal scenes, and character-inspired designs. Mice sit inside a pumpkin, a cat emerges from another, and birds, bears, bats, and ghost cats appear with seasonal pumpkin props. Anime and fashion pages include a girl seated on a pumpkin and pumpkin-themed outfits or masks. Bulbasaur and No Face variations add recognizable character interpretations alongside the collection's animals, candles, stacked jack-o'-lanterns, and pumpkin-head figures."
+},
+{
+"id": "halloween-skeleton",
+"name": "Skeleton",
+"description": "Skeleton coloring pages show a standing figure from head to toe, a grinning skeleton peeking out of a jack-o’-lantern and a horned dragon rising above the rocks. Follow the curves of the ribs or pick out the small bones in the hands and feet."
+},
+{
+"id": "halloween-skull",
+"name": "Skull",
+"description": "Skull coloring pages include a grinning skull with a cracked temple, a pirate with crossed bones and a skull crowned with flames. Choose a polka dot bow and heart-shaped eyes for broad, simple shapes or work through the curled petals of two roses. A horned cow skull sits between flowering cacti."
 },
 {
 "id": "halloween-werewolf",
