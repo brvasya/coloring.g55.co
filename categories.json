@@ -1350,6 +1350,11 @@
 "description": "Birthday coloring pages feature party hats, balloons, presents and a two-tier cake topped with strawberries. A fox, a bunny and a mouse gather around three candles, while a unicorn carries a gift on its back. The bear in an envelope doubles as a birthday card with room for a personal message."
 },
 {
+"id": "birthday-cake",
+"name": "Birthday Cake",
+"description": "Birthday cake coloring pages mark the first five birthdays with a different design for each age. Count the candles on a barn roof, a woodland stump, a starfish cake and a race car cake. A laughing baby tries a smash cake, and a unicorn wears a mane of frosting roses."
+},
+{
 "id": "bluey",
 "name": "Bluey",
 "description": "Bluey coloring pages feature the Heeler family, friends, toys, and imaginative play. These printable designs include Bluey waving, a hug with Bingo, and the family outside their house. Floppy the rabbit toy appears in a bedtime picture, while Muffin's ballerina outfit and baby Socks introduce other familiar characters and poses. Rusty and Jack play army beside their bush cubby, while Calypso tells Bluey and the school friends a story."
@@ -2535,6 +2540,11 @@
 "description": "Pickle coloring pages include a whole dill pickle with two crinkle-cut slices and a smiling pickle peeking out of a jar. Look for the small groups of seeds in the slices and the bubbles in the brine."
 },
 {
+"id": "food-pie",
+"name": "Pie",
+"description": "Pie coloring pages feature a steaming apple pie on a windowsill, a cherry hand pie split in two and a lemon pie topped with peaks of meringue. A pumpkin pie grins like a jack-o’-lantern, and pecans form a flower on a Thanksgiving pie."
+},
+{
 "id": "food-pizza",
 "name": "Pizza",
 "description": "Pizza coloring pages show a whole tomato and basil pizza, a slice with mushrooms and a pepperoni pizza with stretchy cheese. Two cat chefs show different stages of pizza making, from choosing toppings to opening the box."
@@ -3368,6 +3378,11 @@
 "id": "military",
 "name": "Military",
 "description": "Military coloring pages feature a soldier facing the mountains, a tent camp with a watchtower and vehicles on land and in the air. Try a camouflage pattern on a field jacket or a helicopter, then follow the laces on a pair of combat boots."
+},
+{
+"id": "military-army",
+"name": "Army",
+"description": "Army coloring pages follow a Humvee through a creek, an Apache helicopter over desert mesas and a twin-engine plane above the clouds. A toy soldier kneels with a field radio, while a soldier in a camouflage cap looks through binoculars."
 },
 {
 "id": "military-navy",
@@ -5188,6 +5203,11 @@
 "id": "vehicles-nissan",
 "name": "Nissan",
 "description": "Nissan coloring pages show the GT-R R35 on a coastal road, the Silvia drifting around traffic cones and the Patrol crossing sand dunes. Compare the curved roof of the 350Z coupe with the open top of the 370Z roadster."
+},
+{
+"id": "vehicles-police",
+"name": "Police Vehicles",
+"description": "Police vehicle coloring pages include a patrol car at a railroad crossing, a Lamborghini on a stone bridge and a van with barred windows. An armored SWAT truck climbs over rocks. For a simpler design, try the front view of a police car with a large star on the hood."
 },
 {
 "id": "vehicles-porsche",
