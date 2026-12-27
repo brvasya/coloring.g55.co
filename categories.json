@@ -2295,6 +2295,11 @@
 "description": "California poppies grow on long curved stems above finely divided leaves. The printable design shows a capped bud, a cup-shaped bloom and an open flower with four broad petals."
 },
 {
+"id": "flower-cherry-blossom",
+"name": "Cherry Blossom",
+"description": "Cherry blossom coloring pages show the notch in each petal up close and a flowering branch above Mount Fuji. Trace the fine stamens around a star-shaped center or follow falling petals to the ripples on a lake."
+},
+{
 "id": "flower-daisy",
 "name": "Daisy",
 "description": "Daisy coloring pages feature a bouquet of three flowers in a glass vase. Round centers, long petals and a ribbon bow give the arrangement simple shapes to color."
@@ -2523,6 +2528,11 @@
 "id": "food-ice-cream",
 "name": "Ice Cream",
 "description": "Printable Ice Cream coloring pages bring together cones, sundaes, sandwiches, floats, rolled ice cream, and frozen desserts with character faces. Designs include unicorn ice cream beneath a rainbow, a smiling truck near a park, and carts on seaside boardwalks. Cafe counters, diner tables, festival booths, picnic blankets, and birthday settings provide different surroundings for the treats. An anime girl holding a giant ice cream adds a character scene alongside the collection's dessert-focused pictures."
+},
+{
+"id": "food-japanese",
+"name": "Japanese Food",
+"description": "Japanese food coloring pages show two ways to serve rice. Look inside a bento box with triangular rice balls, rolled omelet and broccoli, or color the fish and vegetable sticks peeking out of two cone-shaped sushi hand rolls."
 },
 {
 "id": "food-lollipop",
