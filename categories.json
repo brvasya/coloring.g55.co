@@ -235,6 +235,11 @@
 "description": "Alligator coloring pages focus on the broad snout, rows of teeth and bumpy ridges of this wetland reptile. Tall reeds frame the smiling alligator in a close-up portrait."
 },
 {
+"id": "animals-alpaca",
+"name": "Alpaca",
+"description": "An alpaca chews a leafy sprig in front of two mountain peaks. Curly fleece covers its forehead and long neck. The fine lines inside the ears leave room for a lighter shade."
+},
+{
 "id": "animals-amphibians",
 "name": "Amphibians",
 "description": "Amphibian coloring pages show a frog, a salamander and a toad peeking around a leaf. Compare the bumpy skin of a toad beside a wildflower with the round spots along a newt’s back and tail."
@@ -793,6 +798,11 @@
 "id": "animals-mastiff",
 "name": "Mastiff",
 "description": "Mastiff coloring pages capture the broad face and heavy paws of this large dog. The sleeping Mastiff fills an oval bed, with small wrinkles around the eyes and wide curves along the cushion."
+},
+{
+"id": "animals-meerkat",
+"name": "Meerkat",
+"description": "A meerkat stands lookout on a sandy mound. Its long tail curves along the ground, and three stripes wrap around its side. Look closely at the little claws on its front paws."
 },
 {
 "id": "animals-monkey",
@@ -3853,6 +3863,11 @@
 "id": "northern-lights",
 "name": "Northern Lights",
 "description": "Northern lights coloring pages show the aurora winding across the sky like a curtain. Try blending two colors along the curves and leaving the small stars white."
+},
+{
+"id": "numberblocks",
+"name": "Numberblocks",
+"description": "One and Two from Numberblocks wave as they walk hand in hand. Count the blocks that make up each friend, then look for the circles inside Two’s round glasses."
 },
 {
 "id": "olympics",
