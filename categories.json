@@ -240,6 +240,11 @@
 "description": "Armadillo coloring pages feature the broad bands and small armor plates that cover this animal’s back. Look for the curved tail above the shell and the tiny flower just below the snout."
 },
 {
+"id": "animals-australia",
+"name": "Australian Animals",
+"description": "Australian animal coloring pages feature a dingo howling on a rock, a bilby beside its burrow and a Tasmanian devil showing two small teeth. Look for the fallen leaf just below the echidna’s long snout."
+},
+{
 "id": "animals-australian-shepherd",
 "name": "Australian Shepherd",
 "description": "A seated Australian Shepherd faces forward with a flying disc on the grass. The coloring page leaves room to choose separate colors for the folded ears, patchy coat and broad blaze down the muzzle."
@@ -1048,6 +1053,11 @@
 "id": "animals-wild-cats",
 "name": "Wild Cats",
 "description": "Wild cat coloring pages pair a lion and a tiger in one portrait and show an ocelot perched on a rock in another. Compare the tiger’s pointed stripes with the long spots on the ocelot’s coat."
+},
+{
+"id": "animals-wildlife",
+"name": "Wild Animals",
+"description": "Wild animal coloring pages range from a moose and beaver meeting by a stream to a tapir wading beside a water lily. Follow the curved stripes on an okapi’s legs or the rows of scales down a pangolin’s tail."
 },
 {
 "id": "animals-winter",
