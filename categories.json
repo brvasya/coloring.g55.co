@@ -1875,6 +1875,11 @@
 "description": "Brachiosaurus coloring pages feature printable scenes of the long-necked dinosaur feeding, traveling, resting, and gathering near water. Designs show leaves eaten from a tall conifer, a lowered head at a lakeshore, and feet moving through a shallow river. Footprints, fallen trunks, ferns, waterfalls, and rainy overhangs distinguish the surrounding environments. Nest scenes and an encounter with Camptosaurus add other subjects, while the changing head positions and stretches of the neck give each composition a different focus."
 },
 {
+"id": "dinosaur-cute",
+"name": "Cute Dinosaur",
+"description": "Cute dinosaur coloring pages feature a T-Rex splashing in rain boots and a triceratops wearing a daisy on one horn. Look for a stegosaurus floating past a ringed planet, a dinosaur princess in pearls and a long neck bending toward a basket of Easter eggs."
+},
+{
 "id": "dinosaur-stegosaurus",
 "name": "Stegosaurus",
 "description": "Stegosaurus coloring pages include printable hatching scenes, family encounters, feeding poses, and river journeys. Baby dinosaurs emerge from eggs, sleep in leaf nests, chase one another, and touch noses with an adult. Other designs show a herd at a watering hole, grazing on fern fronds, and lowering the head to drink. A size-comparison illustration offers a separate view of the dinosaur, while imagined settings such as a crystal cave extend the gallery beyond the nesting and everyday animal scenes."
@@ -2058,6 +2063,16 @@
 "id": "education-women-in-history",
 "name": "Women in History",
 "description": "Women in history coloring pages pair portraits with details from each woman’s life. Look for Amelia Earhart’s twin-engine plane, Anne Frank’s checkered diary and Marie Curie’s laboratory glassware. Jane Goodall shares a quiet moment with a chimpanzee, and a space shuttle flies above Sally Ride."
+},
+{
+"id": "emoji",
+"name": "Emoji",
+"description": "Emoji coloring pages include a winking face blowing a kiss, a cat with tiny fangs and a smiling swirl with sparkles. Color the hearts around a wide grin, the lightning bolts above a pair of sunglasses or the streams of tears that splash into a puddle."
+},
+{
+"id": "emotions",
+"name": "Emotions",
+"description": "Emotions coloring pages show how eyebrows, mouths and posture change with a feeling. Compare two boys standing back to back, then look for a girl jumping for joy, a boy hugging a teddy bear and a worried face peeking over a blanket. A drifting leaf accompanies a quiet moment with closed eyes."
 },
 {
 "id": "fairy",
