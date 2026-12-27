@@ -2120,6 +2120,11 @@
 "description": "Stationery coloring pages include a fountain pen, a feather quill and a pair of highlighters. Color the pockets of a school folder or add a note to the scalloped paper inside a heart seal envelope."
 },
 {
+"id": "education-traffic-signs",
+"name": "Traffic Signs",
+"description": "Traffic signs coloring pages show a right turn arrow, a triangular yield sign and a round Do Not Enter sign. A separate street scene shows a car waiting at a crosswalk beside a three-light signal."
+},
+{
 "id": "education-women-in-history",
 "name": "Women in History",
 "description": "Women in history coloring pages pair portraits with details from each woman’s life. Look for Amelia Earhart’s twin-engine plane, Anne Frank’s checkered diary and Marie Curie’s laboratory glassware. Jane Goodall shares a quiet moment with a chimpanzee, and a space shuttle flies above Sally Ride."
@@ -2243,6 +2248,11 @@
 "id": "fashion-ugly-sweater",
 "name": "Ugly Sweater",
 "description": "Ugly sweater coloring pages mix holiday pictures with mismatched sleeve patterns. Start with a goose tangled in Christmas lights, then pick different colors for the polka dots, zigzags and rows of snowflakes."
+},
+{
+"id": "fashion-winter-clothes",
+"name": "Winter Clothes",
+"description": "Winter clothes coloring pages include a quilted snowsuit, a hooded jacket and snow boots with buckles. Match the hearts on a pair of mittens or make your own pattern with the stripes on a scarf. A pom-pom hat and a pair of ski gloves complete the collection."
 },
 {
 "id": "fire",
@@ -2653,6 +2663,11 @@
 "id": "funny",
 "name": "Funny",
 "description": "Funny coloring pages turn everyday objects into unlikely costumes. A marching duck wears a kitchen colander for a helmet, pairs it with oversized rain boots and ties on a cape."
+},
+{
+"id": "gabbys-dollhouse",
+"name": "Gabby’s Dollhouse",
+"description": "Gabby’s Dollhouse coloring pages bring together Gabby and her cat-shaped dollhouse. Look for matching ears on Gabby’s headband and the roof, then try different colors on the striped shirt, little windows and arched door."
 },
 {
 "id": "genshin-impact",
