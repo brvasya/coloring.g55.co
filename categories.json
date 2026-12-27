@@ -4605,6 +4605,11 @@
 "description": "Lacrosse coloring pages give a close look at the shape of a stick and its woven pocket. Small diamonds fill the wide head, while diagonal bands wrap around the long handle."
 },
 {
+"id": "sports-parachute",
+"name": "Parachute",
+"description": "A teddy bear floats between two clouds under a wide parachute. Try alternating colors on the curved panels, then pick a matching shade for the goggles and harness."
+},
+{
 "id": "sports-roller-skating",
 "name": "Roller Skating",
 "description": "Look closely at the wheels in these roller skating coloring pages. A high-top skate and a girl gliding in protective pads show the side-by-side style, while an inline skater passes a small cone."
@@ -5138,6 +5143,11 @@
 "id": "vehicles-atv",
 "name": "ATV",
 "description": "A four-wheeler carries a bundle of logs through a clearing. The ATV’s chunky tires, cargo racks and exposed springs give each part a different pattern to color."
+},
+{
+"id": "vehicles-auto-parts",
+"name": "Car Parts",
+"description": "Compare the five spokes on a car wheel with the three on a steering wheel. The tire treads make a bold zigzag pattern, while a spark plug on the workbench has tiny threads to color."
 },
 {
 "id": "vehicles-bentley",
