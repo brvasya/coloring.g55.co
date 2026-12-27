@@ -2110,6 +2110,11 @@
 "description": "Fairy coloring pages follow tiny winged characters through a moonlit garden. One fairy leans in to greet a frog perched on a leaf. Another looks across a wooden footbridge toward a mushroom house with a lantern by the door. The close-up scene has large wing panels and toadstool spots to color, while the cottage scene includes smaller details in the window box, bridge railings and flower crown."
 },
 {
+"id": "fairy-house",
+"name": "Fairy House",
+"description": "Follow stepping stones to a bellflower home or look for the hearts on a strawberry cottage. These fairy house coloring pages include a close look at a tiny door, a village of acorn homes and a castle perched on a lily pad."
+},
+{
 "id": "fallout",
 "name": "Fallout",
 "description": "Fallout coloring pages focus on the equipment found in the wasteland. The power armor portrait pairs broad shoulder plates with smaller mechanical details around the helmet and collar."
@@ -2128,6 +2133,16 @@
 "id": "fantasy",
 "name": "Fantasy",
 "description": "Fantasy coloring pages take you above the clouds on a flying whale and up the steps of a castle built into a seashell. A waterfall tumbles from a floating island beneath a windmill. The portraits pair a woodland elf in a leafy braid with a knight in an antlered helmet."
+},
+{
+"id": "fantasy-pegasus",
+"name": "Pegasus",
+"description": "Pegasus stands beside a broken Greek column, bends down to greet Hercules and curls up on a crescent moon as a foal. These Pegasus coloring pages include a simple winged pony beside a tulip and a detailed portrait with a braided bridle."
+},
+{
+"id": "fantasy-phoenix",
+"name": "Phoenix",
+"description": "A phoenix dives after a feather, rises through flames and perches on a leafy branch. The phoenix coloring pages range from a small bird with three broad tail feathers to a detailed study of layered wings and curved talons. Look for the chick hatching from a flame-patterned egg."
 },
 {
 "id": "farm",
@@ -3423,6 +3438,11 @@
 "id": "monster",
 "name": "Monster",
 "description": "Monster coloring pages feature make-believe creatures with unusual eyes, teeth and antennae. A spotted monster balances on one foot with both arms outstretched and two square teeth showing in its grin."
+},
+{
+"id": "monster-cryptid",
+"name": "Cryptid",
+"description": "Bigfoot shows off a giant foot, and Mothman flies above a suspension bridge. These cryptid coloring pages also feature a spiny chupacabra under a crescent moon and two yetis. One peers out from an ice cave, while the other holds a snowball in mittens."
 },
 {
 "id": "monster-sea",
