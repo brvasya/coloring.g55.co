@@ -365,6 +365,16 @@
 "description": "Bulldog coloring pages feature a soccer ball under one paw, a flower held by the stem and a puppy peeking out of an open suitcase. Compare a stocky seated English bulldog with a long-legged American bulldog carrying a flying disc, or color the folds on a sleepy face."
 },
 {
+"id": "animals-bulls",
+"name": "Bull",
+"description": "Bull coloring pages range from a smiling face with a nose ring to a muscular bull standing on a grassy hill. A rodeo gate frames one bull beneath three pennants, while another kicks up dust with all four hooves off the ground."
+},
+{
+"id": "animals-bumblebee",
+"name": "Bumblebee",
+"description": "Bumblebee coloring pages show a sleepy bee curled up on a daisy, a pilot flying through clouds and a winged messenger carrying a valentine. Follow the bands around each fuzzy body or try a simple view from above with all four wings spread."
+},
+{
 "id": "animals-bunny",
 "name": "Bunny",
 "description": "Bunny coloring pages mix rabbit portraits with flowers, food, decorative objects, and imaginative character designs. These printable pictures include a bunny carrying a vase, holding bouquets of lavender or lily of the valley, and pulling an oversized carrot. A bunny-shaped teapot with cherry blossoms and cake adds a different kind of subject to the gallery. Baby-rabbit and bunny-face designs focus on ears, whiskers, noses, and fluffy tails, while an anime bunny character introduces clothing details alongside the animal scenes."
@@ -630,6 +640,11 @@
 "description": "A hedgehog meets a snail on a rock, and a smaller one peeks over the rim of a teacup. Both hedgehog coloring pages have broad rows of pointed quills and rounded paws."
 },
 {
+"id": "animals-highland-cow",
+"name": "Highland Cow",
+"description": "Highland cow coloring pages feature shaggy bangs, curved horns and a broad, smiling muzzle. Start with an easy face or color the little bird asleep in a cow’s hair. Fall leaves, a Halloween pumpkin and a striped Christmas scarf give the herd a seasonal touch."
+},
+{
 "id": "animals-hippo",
 "name": "Hippo",
 "description": "Hippo coloring pages show a calf taking a step, a smiling face behind a water lily and a full-grown hippopotamus opening its jaws in a yawn. The simple outlines of the walking calf leave broad spaces for color."
@@ -870,6 +885,11 @@
 "description": "Pomeranian coloring pages show a fluffy dog wearing a spotted bandana and a puppy playing with bubbles. Both drawings leave broad sections of fur to color between the pointed ears and plumed tail."
 },
 {
+"id": "animals-pony",
+"name": "Pony",
+"description": "Pony coloring pages pair a realistic pony beside a pasture fence with a little pony stretching up to touch noses with a horse. A jeweled crown, a rainbow and a crescent moon appear in the fantasy scenes. Look for flowing manes, a ribboned braid and a spiral horn."
+},
+{
 "id": "animals-poodle",
 "name": "Poodle",
 "description": "Poodle coloring pages show a groomed show dog wearing a rosette, a standard poodle carrying a tennis ball and a toy poodle riding in a handbag. Follow the long curls in a close-up portrait or color the bubbles around a puppy in the bath."
@@ -1093,6 +1113,11 @@
 "id": "animals-wombat",
 "name": "Wombat",
 "description": "Wombat coloring pages feature a stocky Australian marsupial with small ears and a broad nose. The seated wombat faces forward with its claws just above a sprig of eucalyptus."
+},
+{
+"id": "animals-worm",
+"name": "Worm",
+"description": "Worm coloring pages include a realistic earthworm curled into an S and a smiling worm peeking out of a flowerpot. An inchworm, a type of caterpillar, makes a tall arch on a leaf. Compare its little feet with the smooth rings of the legless earthworm."
 },
 {
 "id": "animals-yorkshire-terrier",
