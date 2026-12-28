@@ -1660,6 +1660,11 @@
 "description": "Baptism coloring pages show John baptizing Jesus, a girl standing in a baptismal font and a mother holding a baby. Look for a dove above a smiling child and three drops of water beside a candle, a shell and a lily."
 },
 {
+"id": "christian-catholic",
+"name": "Catholic",
+"description": "A girl folds her hands at First Communion, a priest raises the host at Mass and a nun pauses over her prayer book. The Catholic coloring pages also include the Sacred Heart with its crown of thorns and a Divine Mercy image of Jesus."
+},
+{
 "id": "christian-christmas",
 "name": "Christian Christmas",
 "description": "Christian Christmas coloring pages feature traditions such as the Christingle. A candle stands in a ribbon-wrapped orange with four sticks of sweets and a sprig of holly."
@@ -1733,6 +1738,11 @@
 "id": "christian-rosary",
 "name": "Rosary",
 "description": "Count the ten beads of a single decade as you color this pocket rosary. The large circles leave room for crayons, while the rose inside the oval medallion has smaller petals and leaves for colored pencils."
+},
+{
+"id": "christian-saints",
+"name": "Saints",
+"description": "Find Saint Michael’s sword, Saint Joseph’s lilies and the three gold balls on Saint Nicholas’s book. These saints coloring pages pair each figure with a familiar symbol, from the keys of Saint Peter to the roses in the arms of Saint Thérèse."
 },
 {
 "id": "christian-thanksgiving",
