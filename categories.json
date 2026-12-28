@@ -1220,9 +1220,19 @@
 "description": "A Scout’s cape billows out to reveal the Wings of Freedom. In these Attack on Titan coloring pages, you can follow the laces on Eren Yeager’s shirt or work across the rows of stones beneath the Colossal Titan. Compare the Armored Titan’s jaw plates with the Beast Titan’s shaggy mane."
 },
 {
+"id": "anime-bakugan",
+"name": "Bakugan",
+"description": "Dan Kuso meets a tiny Drago, Wynton Styles poses with a Bakugan ball and Trox plants its claws wide apart. These Bakugan coloring pages range from the curved panels of a closed ball to the wings of Pegatrix, the fins of Sharktar and the spiked armor of Hydranoid."
+},
+{
 "id": "anime-beyblade",
 "name": "Beyblade",
 "description": "Two Beyblade tops collide in a flash, and a Beyblade Burst top comes apart into three pieces. Color the wings of Storm Pegasus or the helmet on Victory Valtryek. The portraits include Valt Aoi, Shu Kurenai, Gingka Hagane and the masked Blader X."
+},
+{
+"id": "anime-black-clover",
+"name": "Black Clover",
+"description": "Compare Asta’s grin with Yuno’s serious expression, then follow Asta into his demon form. These Black Clover coloring pages show the rivals’ different squad emblems, the broad blade of Asta’s sword and the single wing that appears behind his shoulder."
 },
 {
 "id": "anime-bleach",
@@ -1270,6 +1280,11 @@
 "description": "Color the wide V-fin on the RX-78-2, the single horn on Unicorn Gundam, or the layered feathers of Wing Gundam Zero. The portraits show how the armor fits together around the face and shoulders. A smiling SD Gundam stands with both hands on its hips."
 },
 {
+"id": "anime-haikyuu",
+"name": "Haikyuu",
+"description": "Shoyo Hinata watches a spinning volleyball while Karasuno captain Daichi Sawamura stands by the net. These Haikyuu coloring pages also feature Nekoma setter Kenma Kozume wearing headphones around his neck. Look for the crow in both Karasuno portraits."
+},
+{
 "id": "anime-hunter-x-hunter",
 "name": "Hunter x Hunter",
 "description": "Gon brings his fishing rod and Killua arrives with a pair of lightning bolts. The two friends share a laugh in one of these Hunter x Hunter coloring pages. Other portraits feature Leorio adjusting his glasses, Kurapika wearing a chain and Hisoka beside a floating card."
@@ -1285,6 +1300,11 @@
 "description": "Jujutsu Kaisen coloring pages feature Yuji Itadori, Satoru Gojo, Megumi Fushiguro, Nobara Kugisaki, Sukuna, and other sorcerers and cursed spirits. Printable character designs highlight school uniforms, Nanami's suit, Maki's polearm, and the shapes of Rika and Mahoraga. Technique scenes include Unlimited Void, Malevolent Shrine, Black Flash, and Nue. Team portraits and face-offs bring classmates, allies, and opponents together. A baseball scene adds a different setting, while white interiors and clear outlines leave room to color clothing, hair, tools, and effects."
 },
 {
+"id": "anime-madoka-magica",
+"name": "Madoka Magica",
+"description": "Madoka Kaname smiles among drifting petals while Homura Akemi glances at Kyubey on her shoulder. These Puella Magi Madoka Magica coloring pages pair wide ribbons and flowing hair with smaller details like ruffles, diamonds and the rings around Kyubey’s ears."
+},
+{
 "id": "anime-my-hero-academia",
 "name": "My Hero Academia",
 "description": "My Hero Academia coloring pages feature Deku, Bakugo, Shoto Todoroki, Ochaco Uraraka, and All Might in hero costumes and U.A. school uniforms. Solo designs highlight grenade gauntlets, feathered wings, rabbit ears, capture scarves, and character-specific masks. The printable scenes also include Eri riding on Deku's back, classmates posing together, and the Big Three standing as a team. Villain pages show Shigaraki, Dabi, Toga, Twice, Kurogiri, All For One, and Overhaul, while alternate forms cover Dark Deku, Armored All Might, and Kirishima Unbreakable."
@@ -1293,6 +1313,11 @@
 "id": "anime-one-punch-man",
 "name": "One Punch Man",
 "description": "Saitama and Genos stand back to back in these One Punch Man coloring pages. Compare the round clasps of Saitama’s cape with the joints in Genos’s armor, then follow the jagged layers of Garou’s hair in his solo portrait."
+},
+{
+"id": "anime-pretty-cure",
+"name": "Pretty Cure",
+"description": "Cure Black and Cure White stand back to back in the first of these Pretty Cure coloring pages. Other Precure portraits feature Cure Flora above a rose, Cure Sky with a flying cape and Cure Summer wearing a hibiscus. Look for Komugi and Kome Kome beside their partners."
 },
 {
 "id": "anime-sailor-moon",
@@ -1313,6 +1338,11 @@
 "id": "anime-studio-ghibli",
 "name": "Studio Ghibli",
 "description": "Cross the bridge to the bathhouse from Spirited Away or follow Howl’s Moving Castle as it lifts one clawed foot. These Studio Ghibli coloring pages range from windows, chimneys and curved rooftops to a simple picture of Calcifer perched on two logs."
+},
+{
+"id": "anime-tokyo-ghoul",
+"name": "Tokyo Ghoul",
+"description": "Touka Kirishima’s rabbit mask sits beside a cup of coffee, while Ken Kaneki wears his familiar mask with a zipper across the teeth. These Tokyo Ghoul coloring pages give each character a separate portrait with fine details in the hair, clothing and masks."
 },
 {
 "id": "anime-yu-gi-oh",
