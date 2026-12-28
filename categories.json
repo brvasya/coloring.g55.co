@@ -1705,9 +1705,19 @@
 "description": "Jacob offers a steaming bowl of stew to his brother Esau. The smooth folds of Jacob’s tunic contrast with the pointed tufts on Esau’s vest."
 },
 {
+"id": "bible-jonah",
+"name": "Jonah",
+"description": "Jonah looks toward the city of Nineveh from a hilltop. Color the sweeping folds of his cloak, then follow the road to the towers on either side of the gate."
+},
+{
 "id": "bible-joseph",
 "name": "Joseph",
 "description": "Follow Joseph from his dream about bundles of wheat to his reunion with a brother in Egypt. Color the stripes and diamonds on his coat of many colors, the barred window in prison and the sacks of grain he stored as governor."
+},
+{
+"id": "bible-king-saul",
+"name": "King Saul",
+"description": "King Saul holds a spear in one drawing and listens to David play the lyre in another. Look for the round clasps on his cloak and compare the shapes on his crowns."
 },
 {
 "id": "bible-moses",
