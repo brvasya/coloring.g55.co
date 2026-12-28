@@ -1220,6 +1220,16 @@
 "description": "Anime animal coloring pages range from a wolf with windblown fur to a kitten tucked inside a school satchel. A sparrow perches on a stag’s antler, a bunny leaps over daisies and a fox fans out three flame-tipped tails. Look for a pearl between the dragon’s whiskers."
 },
 {
+"id": "anime-anpanman",
+"name": "Anpanman",
+"description": "Anpanman coloring pages pair a flying hero in a billowing cape with Dokinchan skipping between hearts. Look for Anpanman’s round cheeks, the smile on his chest and the arrow at the end of Dokinchan’s tail."
+},
+{
+"id": "anime-apothecary-diaries",
+"name": "The Apothecary Diaries",
+"description": "The Apothecary Diaries coloring pages follow Maomao’s gaze from a tiny flowered teacup to a butterfly resting on a peony. Jinshi leans over her shoulder in one portrait and covers his mouth behind a bamboo fan in another."
+},
+{
 "id": "anime-attack-on-titan",
 "name": "Attack on Titan",
 "description": "A Scout’s cape billows out to reveal the Wings of Freedom. In these Attack on Titan coloring pages, you can follow the laces on Eren Yeager’s shirt or work across the rows of stones beneath the Colossal Titan. Compare the Armored Titan’s jaw plates with the Beast Titan’s shaggy mane."
@@ -1228,6 +1238,11 @@
 "id": "anime-bakugan",
 "name": "Bakugan",
 "description": "Dan Kuso meets a tiny Drago, Wynton Styles poses with a Bakugan ball and Trox plants its claws wide apart. These Bakugan coloring pages range from the curved panels of a closed ball to the wings of Pegatrix, the fins of Sharktar and the spiked armor of Hydranoid."
+},
+{
+"id": "anime-berserk",
+"name": "Berserk",
+"description": "Berserk coloring pages show Guts with his sword and buckled cloak in one portrait and the wolf-like helmet of the Berserker Armor in another. Compare the sweeping fabric folds with the rows of overlapping metal plates."
 },
 {
 "id": "anime-beyblade",
@@ -1243,6 +1258,11 @@
 "id": "anime-bleach",
 "name": "Bleach",
 "description": "Bleach coloring pages feature characters from the anime. In the portrait of Ichigo Kurosaki, the wrapped grip of his sword angles up behind the sharp spikes of his hair."
+},
+{
+"id": "anime-blue-exorcist",
+"name": "Blue Exorcist",
+"description": "Blue Exorcist coloring pages feature Rin Okumura with a sword over his shoulder. Twin flames curl above his pointed ears, and his loose tie adds a band of stripes between the lapels of his school jacket."
 },
 {
 "id": "anime-blue-lock",
@@ -1275,9 +1295,19 @@
 "description": "Cute anime coloring pages feature chibi characters with rounded faces and playful poses. A boy in pajamas cuddles a star on a crescent moon, with fine lines in his tousled hair and broad spaces in the moon and pillow."
 },
 {
+"id": "anime-dandadan",
+"name": "Dandadan",
+"description": "Dandadan coloring pages show Momo Ayase eyeing Turbo Granny in her lucky cat form and Okarun wearing a toothy mask. Round glasses, hoop earrings and a tiny bell give each portrait its own details."
+},
+{
 "id": "anime-death-note",
 "name": "Death Note",
 "description": "L leans over a slice of strawberry cake, while Ryuk fixes his eyes on an apple. These Death Note coloring pages pair each character with a favorite treat. Look for the wavy layers of filling in the cake and the small heart dangling from Ryuk’s ear."
+},
+{
+"id": "anime-delicious-in-dungeon",
+"name": "Delicious in Dungeon",
+"description": "Delicious in Dungeon coloring pages take a look inside Senshi’s cooking pot. Mushroom caps rise above the stew, and curls of steam lead up to the dwarf’s beard and striped helmet horns."
 },
 {
 "id": "anime-digimon",
@@ -1285,9 +1315,29 @@
 "description": "Koromon peeks over Tai’s goggles, Agumon waves a clawed paw, and Patamon glides overhead. These Digimon coloring pages also show the ring on Gatomon’s tail and the three horns on Greymon’s helmet. Look for the V on Veemon’s forehead."
 },
 {
+"id": "anime-dr-stone",
+"name": "Dr. Stone",
+"description": "Dr. Stone coloring pages feature Senku Ishigami behind two bubbling flasks. His tall spikes of hair and zigzag facial cracks give way to simple round bubbles and the broad folds of his tunic."
+},
+{
+"id": "anime-evangelion",
+"name": "Evangelion",
+"description": "Evangelion coloring pages feature Unit 01 with a single long horn and high shoulder pylons. The angular jaw and interlocking chest plates break the portrait into sections of different sizes."
+},
+{
+"id": "anime-fairy-tail",
+"name": "Fairy Tail",
+"description": "Fairy Tail coloring pages pair Natsu Dragneel’s flame-framed grin with Happy flying off with a fish. Try a repeating pattern on Natsu’s scarf or alternate colors across the rows of feathers on Happy’s wings."
+},
+{
 "id": "anime-frieren",
 "name": "Frieren",
 "description": "Frieren coloring pages feature the elf mage, Fern, Stark, Himmel, Heiter, and Eisen from Frieren: Beyond Journey's End. Printable designs include flower magic, Zoltraak spells, a winter coat, a flower crown, and a chibi portrait on a travel trunk. Other scenes show Fern and Stark dancing, Himmel trying to pull the sword from the stone, and Stark confronting the solar dragon. Supporting characters include Flamme, Serie, Ubel, Denken, Kanne, Lawine, Aura, and Sense, with staffs, robes, spell effects, flowing hair, and open clothing sections to color."
+},
+{
+"id": "anime-fullmetal-alchemist",
+"name": "Fullmetal Alchemist",
+"description": "Fullmetal Alchemist coloring pages bring the Elric brothers together. Edward’s braid falls over his coat, while a long plume curves above the broad metal shoulders of Alphonse’s armor."
 },
 {
 "id": "anime-girl",
@@ -1310,6 +1360,11 @@
 "description": "Gon brings his fishing rod and Killua arrives with a pair of lightning bolts. The two friends share a laugh in one of these Hunter x Hunter coloring pages. Other portraits feature Leorio adjusting his glasses, Kurapika wearing a chain and Hisoka beside a floating card."
 },
 {
+"id": "anime-inazuma-eleven",
+"name": "Inazuma Eleven",
+"description": "Inazuma Eleven coloring pages feature goalkeeper Mark Evans with a soccer ball between his gloves. His wide headband, striped sleeves and the panels of the ball give you plenty of space for team colors."
+},
+{
 "id": "anime-inuyasha",
 "name": "Inuyasha",
 "description": "Flower petals fall around Inuyasha and Kagome, and four stars shine above Inuyasha in human form. These Inuyasha coloring pages also feature Sesshomaru in armor, Shippo with a spinning top and Kikyo watching a floating soul."
@@ -1320,9 +1375,24 @@
 "description": "Jujutsu Kaisen coloring pages feature Yuji Itadori, Satoru Gojo, Megumi Fushiguro, Nobara Kugisaki, Sukuna, and other sorcerers and cursed spirits. Printable character designs highlight school uniforms, Nanami's suit, Maki's polearm, and the shapes of Rika and Mahoraga. Technique scenes include Unlimited Void, Malevolent Shrine, Black Flash, and Nue. Team portraits and face-offs bring classmates, allies, and opponents together. A baseball scene adds a different setting, while white interiors and clear outlines leave room to color clothing, hair, tools, and effects."
 },
 {
+"id": "anime-kaiju-no-8",
+"name": "Kaiju No. 8",
+"description": "Kaiju No. 8 coloring pages show both sides of Kafka Hibino. Compare his uniform collar with the rows of curved armor on his chest, then follow the full transformation from the tips of his horns to his claws."
+},
+{
+"id": "anime-little-witch-academia",
+"name": "Little Witch Academia",
+"description": "Little Witch Academia coloring pages feature Akko beneath a towering witch hat. The crooked tip holds a dangling star, and a matching shape sits on the band just above the brim."
+},
+{
 "id": "anime-madoka-magica",
 "name": "Madoka Magica",
 "description": "Madoka Kaname smiles among drifting petals while Homura Akemi glances at Kyubey on her shoulder. These Puella Magi Madoka Magica coloring pages pair wide ribbons and flowing hair with smaller details like ruffles, diamonds and the rings around Kyubey’s ears."
+},
+{
+"id": "anime-mob-psycho-100",
+"name": "Mob Psycho 100",
+"description": "Mob Psycho 100 coloring pages show Shigeo Kageyama surrounded by floating stones. A pencil hangs point down beside his face, and the broad school uniform leaves space for a bold color."
 },
 {
 "id": "anime-my-hero-academia",
@@ -1330,9 +1400,19 @@
 "description": "My Hero Academia coloring pages feature Deku, Bakugo, Shoto Todoroki, Ochaco Uraraka, and All Might in hero costumes and U.A. school uniforms. Solo designs highlight grenade gauntlets, feathered wings, rabbit ears, capture scarves, and character-specific masks. The printable scenes also include Eri riding on Deku's back, classmates posing together, and the Big Three standing as a team. Villain pages show Shigaraki, Dabi, Toga, Twice, Kurogiri, All For One, and Overhaul, while alternate forms cover Dark Deku, Armored All Might, and Kirishima Unbreakable."
 },
 {
+"id": "anime-nana",
+"name": "Nana",
+"description": "Nana coloring pages pair Nana Osaki’s cropped hair and metal jewelry with Nana Komatsu’s soft waves and flower clip. Pick out the tiny details along the jacket zipper and the bow at the neckline of the blouse."
+},
+{
 "id": "anime-one-punch-man",
 "name": "One Punch Man",
 "description": "Saitama and Genos stand back to back in these One Punch Man coloring pages. Compare the round clasps of Saitama’s cape with the joints in Genos’s armor, then follow the jagged layers of Garou’s hair in his solo portrait."
+},
+{
+"id": "anime-oshi-no-ko",
+"name": "Oshi no Ko",
+"description": "Oshi no Ko coloring pages put the stars in the Hoshino family’s eyes. Ai sings at a microphone with a bunny clip in her hair, while Aqua and Ruby share a portrait in matching school jackets."
 },
 {
 "id": "anime-pretty-cure",
@@ -1340,9 +1420,24 @@
 "description": "Cure Black and Cure White stand back to back in the first of these Pretty Cure coloring pages. Other Precure portraits feature Cure Flora above a rose, Cure Sky with a flying cape and Cure Summer wearing a hibiscus. Look for Komugi and Kome Kome beside their partners."
 },
 {
+"id": "anime-promised-neverland",
+"name": "The Promised Neverland",
+"description": "The Promised Neverland coloring pages feature Emma smiling above a toy bunny. Her high curl and spiky locks frame the portrait, with smaller shapes in the bunny’s bow and Emma’s shirt collar."
+},
+{
+"id": "anime-saiki-k",
+"name": "Saiki K.",
+"description": "Saiki K. coloring pages feature Kusuo Saiki in his school uniform, hands tucked in his pockets. Pairs of wavy lines frame the round devices in his hair, just above his narrow glasses."
+},
+{
 "id": "anime-sailor-moon",
 "name": "Sailor Moon",
 "description": "Sailor Moon coloring pages follow Usagi Tsukino and the Sailor Guardians through transformations, magical attacks, and everyday scenes. Printable designs show Sailor Moon with the Moon Stick, Princess Serenity holding the Silver Crystal, and Tuxedo Mask offering a rose. Other pages feature the Inner and Outer Guardians, Chibiusa meeting Pegasus, and Luna sitting beside Artemis. Scenes at the Crown Arcade, the Crystal Palace, and Usagi and Mamoru's wedding add settings that range from arcade cabinets to a flower-covered arch."
+},
+{
+"id": "anime-sakamoto-days",
+"name": "Sakamoto Days",
+"description": "Sakamoto Days coloring pages show Taro Sakamoto at his shop counter. The round glasses and little mustache sit above a broad apron, with a row of jars and paper bags in front."
 },
 {
 "id": "anime-solo-leveling",
@@ -1365,9 +1460,24 @@
 "description": "Cross the bridge to the bathhouse from Spirited Away or follow Howl’s Moving Castle as it lifts one clawed foot. These Studio Ghibli coloring pages range from windows, chimneys and curved rooftops to a simple picture of Calcifer perched on two logs."
 },
 {
+"id": "anime-sword-art-online",
+"name": "Sword Art Online",
+"description": "Sword Art Online coloring pages bring Silica face to face with Pina and seat Kirito and Asuna on a floating island. In the solo portraits, look for the mismatched sword guards behind Kirito and the ribbon at the end of Asuna’s braid."
+},
+{
 "id": "anime-tokyo-ghoul",
 "name": "Tokyo Ghoul",
 "description": "Touka Kirishima’s rabbit mask sits beside a cup of coffee, while Ken Kaneki wears his familiar mask with a zipper across the teeth. These Tokyo Ghoul coloring pages give each character a separate portrait with fine details in the hair, clothing and masks."
+},
+{
+"id": "anime-violet-evergarden",
+"name": "Violet Evergarden",
+"description": "Violet Evergarden coloring pages frame Violet’s portrait with a sealed letter and sprays of bell-shaped flowers. The braided bun, folded cravat and oval brooch offer smaller sections alongside the wide jacket lapels."
+},
+{
+"id": "anime-yokai-watch",
+"name": "Yo-kai Watch",
+"description": "Yo-kai Watch coloring pages give Jibanyan a pair of curling flame tails and a spot on a round medal. The open watch has a swirling dial and a starry strap with room for a repeating color pattern."
 },
 {
 "id": "anime-yu-gi-oh",
@@ -5713,6 +5823,11 @@
 "id": "viking",
 "name": "Viking",
 "description": "Viking coloring pages follow a longship through a mountain fjord and across curling waves. A woman in a cloak watches from the rocks, while a bearded warrior stands guard with a spear. Compare his wooden shield with the five round shields along the ship’s side."
+},
+{
+"id": "vocaloid",
+"name": "Vocaloid",
+"description": "Vocaloid coloring pages feature KAITO and MEIKO at one microphone, Kagamine Rin and Len in matching headsets and Megurine Luka singing solo. Look for Hatsune Miku with friends, a star-shaped stage and a guest appearance by Akita Neru."
 },
 {
 "id": "warrior",
