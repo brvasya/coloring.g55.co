@@ -1285,6 +1285,11 @@
 "description": "Three crayons fan out under a rainbow on one coloring page. On the other, a smiling crayon wears a heart-covered wrapper surrounded by little stars. Both designs leave plenty of space to decorate the paper sleeves."
 },
 {
+"id": "art-famous-paintings",
+"name": "Famous Paintings",
+"description": "Follow the spirals in The Starry Night or the curve of the bridge in Monet’s garden. These famous paintings coloring pages also feature the Girl with a Pearl Earring, the Lady with an Ermine and a vase of seven sunflowers."
+},
+{
 "id": "art-graffiti",
 "name": "Graffiti",
 "description": "Graffiti coloring pages feature a shark breaking through bricks, a crowned smiley face, a raccoon in headphones and two shaggy monsters. A tilted spray can sends a curling cloud of paint into the air. Broad arrows and lightning bolts give the murals sharp angles, while bubbles and paint drips round out the designs."
@@ -1293,6 +1298,16 @@
 "id": "art-japanese",
 "name": "Japanese Art",
 "description": "Japanese art coloring pages pair a crane beside bamboo with a round uchiwa fan decorated with goldfish. Compare the long feathers on the crane’s folded wing with the flowing fins of the fish. Ripples echo through both designs."
+},
+{
+"id": "art-painter",
+"name": "Painters",
+"description": "A painter pauses with her brush against the canvas. The portraits in this collection of painter coloring pages range from Vincent van Gogh in a straw hat to Georgia O’Keeffe beside a flower. Look for the pine trees behind Bob Ross and the crown above Jean-Michel Basquiat."
+},
+{
+"id": "art-pop-art",
+"name": "Pop Art",
+"description": "Smiling cherries sit inside a jagged burst of stars and lightning bolts. These pop art coloring pages pair that comic design with portraits of Keith Haring, Andy Warhol and Romero Britto. Try contrasting colors on the stripes and dots of Britto’s shirt."
 },
 {
 "id": "art-sewing",
