@@ -145,6 +145,11 @@
 "description": "Alice in Wonderland White Rabbit coloring pages follow the hurried character through woodland paths, underground passages, and the Hall of Doors. These printable scenes emphasize his pocket watch, umbrella, folding fan, and gloves. Alice appears as he shows her the watch, disappears into the rabbit hole, or drops his belongings when she calls to him. The search for missing gloves continues through grass and doorways, connecting the familiar accessories with specific moments from his encounters with Alice."
 },
 {
+"id": "among-us",
+"name": "Among Us",
+"description": "Among Us coloring pages take the crew from a meeting around the emergency button to a game of Hide and Seek. Start with a simple suit and visor or try the web pattern on a Spider-Man costume. Look for a tiny crewmate in a sprout hat, a ghost above a vent and an Impostor with a long tongue."
+},
+{
 "id": "ancient-egypt",
 "name": "Ancient Egypt",
 "description": "Ancient Egypt coloring pages follow a sailboat along the Nile and a pharaoh past a lotus column. Look for the cobra above King Tut’s forehead, the ankh on Anubis and the winged scarab on a sarcophagus."
@@ -5193,6 +5198,11 @@
 "id": "teeth",
 "name": "Teeth",
 "description": "A wind-up set of teeth wears sneakers, a smiling tooth sports a bow and a sore tooth balances an ice bag on its head. These teeth coloring pages also show a child brushing, a tube of mint toothpaste, a loop of dental floss and a smile with braces."
+},
+{
+"id": "toca-boca",
+"name": "Toca Boca",
+"description": "Toca Boca coloring pages feature Rita with her skateboard at a park bench and a girl sharing a sofa with a kitten in Toca Boca World. Look for matching lightning bolts on Rita’s shirt and board, then color the smiling flower and trailing leaves in the living room."
 },
 {
 "id": "tools",
