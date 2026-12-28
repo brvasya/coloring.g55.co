@@ -1415,6 +1415,11 @@
 "description": "Bible coloring pages illustrate stories from Scripture. In the story of Noah’s ark, a pair of giraffes peek over the rail as the boat rides the waves. A rainbow stretches between two clouds above the cabin."
 },
 {
+"id": "bible-adam-and-eve",
+"name": "Adam and Eve",
+"description": "Meet Adam and Eve under a tree where a serpent peeks down from a branch. In a second view of the Garden of Eden, a stream winds between flowers below a waterfall."
+},
+{
 "id": "bible-creation",
 "name": "Creation",
 "description": "The creation story in Genesis begins with the sky and sea and continues with birds, fish and land animals. Find a tiny beetle beneath the giraffe, then join a sleeping lion and lamb for the seventh day of rest."
@@ -1425,9 +1430,19 @@
 "description": "Follow David from the pasture to the king’s table. He tends a lamb, faces Goliath with a sling and receives a cloak from Jonathan. Years later, King David shares a meal with Jonathan’s son Mephibosheth."
 },
 {
+"id": "bible-moses",
+"name": "Moses",
+"description": "Moses stands with his eyes closed and one hand over his heart. His tall staff curves at the top, and the wind carries his cloak out behind him."
+},
+{
 "id": "bible-noah-s-ark",
 "name": "Noah’s Ark",
 "description": "Noah’s Ark coloring pages follow Noah from the first planks of the boat to the flood and the return of the dove. Look for Noah in the round porthole, then follow two elephants down the ramp onto dry land."
+},
+{
+"id": "bible-ten-commandments",
+"name": "Ten Commandments",
+"description": "Two stone tablets stand on Mount Sinai under a storm cloud. Each tablet has five blank spaces, one for each commandment. Count the spaces across both tablets as you color."
 },
 {
 "id": "birthday",
@@ -1618,6 +1633,11 @@
 "id": "christian-angel",
 "name": "Angel",
 "description": "Angel coloring pages feature a winged figure in a flowing robe. Large feathers, a halo and small stars surround the angel’s folded arms."
+},
+{
+"id": "christian-armor-of-god",
+"name": "Armor of God",
+"description": "Explore the armor of God in Ephesians 6. Look for the helmet of salvation, the shield of faith and the sword of the Spirit on a soldier dressed for battle."
 },
 {
 "id": "christian-christmas",
