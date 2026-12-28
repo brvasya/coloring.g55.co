@@ -1530,6 +1530,11 @@
 "description": "Three crayons fan out under a rainbow on one coloring page. On the other, a smiling crayon wears a heart-covered wrapper surrounded by little stars. Both designs leave plenty of space to decorate the paper sleeves."
 },
 {
+"id": "art-cubism",
+"name": "Cubism",
+"description": "Cubism coloring pages divide faces and everyday objects into shapes you can color separately. Follow the zigzag nose of a smiling face with spiral curls, or pick out the triangles in a teapot beside a cup and lemon."
+},
+{
 "id": "art-famous-paintings",
 "name": "Famous Paintings",
 "description": "Follow the spirals in The Starry Night or the curve of the bridge in Monet’s garden. These famous paintings coloring pages also feature the Girl with a Pearl Earring, the Lady with an Ermine and a vase of seven sunflowers."
@@ -1555,14 +1560,34 @@
 "description": "Smiling cherries sit inside a jagged burst of stars and lightning bolts. These pop art coloring pages pair that comic design with portraits of Keith Haring, Andy Warhol and Romero Britto. Try contrasting colors on the stripes and dots of Britto’s shirt."
 },
 {
+"id": "art-portrait",
+"name": "Portraits",
+"description": "Portrait coloring pages show how details like a flower in curly hair or a pair of round glasses help you recognize a face. Compare a young artist with his self-portrait on an easel, or follow the curves of a woman’s earrings and scalloped neckline."
+},
+{
+"id": "art-sculpture",
+"name": "Sculpture",
+"description": "Sculpture coloring pages show how a figure takes shape on a carved base. A swan bends its neck above curling waves, with a chisel and mallet lying below the scrollwork on the pedestal."
+},
+{
 "id": "art-sewing",
 "name": "Sewing",
 "description": "Explore a sewing box filled with thread, pins and fabric. These sewing coloring pages include a vintage machine, a jar of buttons and two embroidery hoops with different kinds of stitches."
 },
 {
+"id": "art-still-life",
+"name": "Still Life",
+"description": "Still life coloring pages bring fruit, flowers and pottery together on a tabletop. Tulips rise above the rim of a pitcher, while a pear and an apple frame the cut face of an orange on a checked cloth."
+},
+{
 "id": "art-supplies",
 "name": "Art Supplies",
 "description": "Open a paint box, pick a color for each marker and fill the palette with your own mix of paints. These art supplies coloring pages also show the tools for a paper collage, from colored pencils to glue."
+},
+{
+"id": "art-surrealism",
+"name": "Surrealism",
+"description": "Surrealism coloring pages turn familiar objects into unlikely places. A pear floats above the clouds with an arched door in its side. Follow the staircase from the open doorway down to a cloud beneath a tiny ringed planet."
 },
 {
 "id": "art-tattoo",
@@ -2653,6 +2678,11 @@
 "id": "education-geography",
 "name": "Geography",
 "description": "Trace a river from snowy mountains to the sea or color three national flags above a globe. These geography coloring pages pair a model of landforms with a view of the Atlantic Ocean between the continents."
+},
+{
+"id": "education-museum",
+"name": "Museums",
+"description": "Museum coloring pages take you from a columned entrance to a gallery of paintings and sculpture. Look for the spiral fossil above the double doors and the two small pictures on either side of a sculpted bust."
 },
 {
 "id": "education-stationery",
