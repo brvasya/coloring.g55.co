@@ -1670,9 +1670,19 @@
 "description": "Bible coloring pages illustrate stories from Scripture. In the story of Noah’s ark, a pair of giraffes peek over the rail as the boat rides the waves. A rainbow stretches between two clouds above the cabin."
 },
 {
+"id": "bible-abraham",
+"name": "Abraham",
+"description": "Abraham stands beside his tent and looks up at the stars. The open sky and long cloak leave plenty of space around the finer lines of his beard."
+},
+{
 "id": "bible-adam-and-eve",
 "name": "Adam and Eve",
 "description": "Meet Adam and Eve under a tree where a serpent peeks down from a branch. In a second view of the Garden of Eden, a stream winds between flowers below a waterfall."
+},
+{
+"id": "bible-cain-and-abel",
+"name": "Cain and Abel",
+"description": "Cain and Abel stand together with a bundle of wheat and a lamb. Look for the tied stalks in Cain’s hands and the curls of wool beside Abel’s sandals."
 },
 {
 "id": "bible-creation",
@@ -1683,6 +1693,16 @@
 "id": "bible-david",
 "name": "David",
 "description": "Follow David from the pasture to the king’s table. He tends a lamb, faces Goliath with a sling and receives a cloak from Jonathan. Years later, King David shares a meal with Jonathan’s son Mephibosheth."
+},
+{
+"id": "bible-esther",
+"name": "Esther",
+"description": "Queen Esther wears a crown, veil and flowing robe. Match the jewels in her crown to her jewelry, or give each flower on her hem a different color."
+},
+{
+"id": "bible-jacob-and-esau",
+"name": "Jacob and Esau",
+"description": "Jacob offers a steaming bowl of stew to his brother Esau. The smooth folds of Jacob’s tunic contrast with the pointed tufts on Esau’s vest."
 },
 {
 "id": "bible-joseph",
@@ -1703,6 +1723,16 @@
 "id": "bible-parables",
 "name": "Parables of Jesus",
 "description": "Color the Good Samaritan helping a traveler or the father welcoming the prodigal son home. Other parables of Jesus feature a lost sheep, a sower scattering seeds, a buried bag of money and two birds nesting in a mustard plant."
+},
+{
+"id": "bible-samson",
+"name": "Samson",
+"description": "Long curls frame Samson’s face as he braces himself between two pillars. Trace the cracks in the stone and the spirals above his hands."
+},
+{
+"id": "bible-samuel",
+"name": "Samuel",
+"description": "Samuel cups a hand to his ear beside an oil lamp and smiles at the tunic his mother brings him. A separate drawing shows Hannah kneeling in prayer."
 },
 {
 "id": "bible-ten-commandments",
