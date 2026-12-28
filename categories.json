@@ -1450,6 +1450,11 @@
 "description": "Two stone tablets stand on Mount Sinai under a storm cloud. Each tablet has five blank spaces, one for each commandment. Count the spaces across both tablets as you color."
 },
 {
+"id": "bible-zacchaeus",
+"name": "Zacchaeus",
+"description": "Meet Zacchaeus at his counting table, high in a sycamore tree and on his doorstep with Jesus. Look for the two stacks of coins, the figs hanging from the branches and the ring on the wooden door."
+},
+{
 "id": "birthday",
 "name": "Birthday",
 "description": "Birthday coloring pages feature party hats, balloons, presents and a two-tier cake topped with strawberries. A fox, a bunny and a mouse gather around three candles, while a unicorn carries a gift on its back. The bear in an envelope doubles as a birthday card with room for a personal message."
@@ -1705,14 +1710,29 @@
 "description": "Lent coloring pages include a child with an Ash Wednesday cross and a draped cross above an open book. Color the narrow leaves of the palm fronds or the broad folds of cloth above the bread and alms bowl."
 },
 {
+"id": "christian-prayer",
+"name": "Prayer",
+"description": "Color a girl saying grace over a bowl of soup, a pair of praying hands in front of a cross and Jesus kneeling in the Garden of Gethsemane. Look for olives in two of the drawings."
+},
+{
 "id": "christian-preschool",
 "name": "Christian Preschool",
 "description": "Christian coloring pages for preschoolers use bold outlines and large spaces for crayons. A smiling fish carries a simple cross on its side, with three round bubbles above its mouth."
 },
 {
+"id": "christian-rosary",
+"name": "Rosary",
+"description": "Count the ten beads of a single decade as you color this pocket rosary. The large circles leave room for crayons, while the rose inside the oval medallion has smaller petals and leaves for colored pencils."
+},
+{
 "id": "christian-thanksgiving",
 "name": "Christian Thanksgiving",
 "description": "Christian Thanksgiving coloring pages pair symbols of faith with the autumn harvest. A wooden cross stands above a horn of plenty filled with fruit, a pumpkin and wheat."
+},
+{
+"id": "christian-virgin-mary",
+"name": "Virgin Mary",
+"description": "Color the Virgin Mary with three lilies, then look for the stars on the mantle of Our Lady of Guadalupe, the doves at Fatima and the spring at Lourdes. Another drawing shows Mary greeting Elizabeth with a hug."
 },
 {
 "id": "christmas",
