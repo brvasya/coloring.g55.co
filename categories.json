@@ -1215,6 +1215,11 @@
 "description": "Anime coloring pages bring together original characters, chibi portraits, and familiar faces from anime series and films. The printable designs range from a girl eating ramen and friends in festival yukata to a masked ninja, a mecha robot, and a dragon rider. Sports scenes follow volleyball players from Haikyuu and soccer players from Blue Lock. Other pages feature Anya and Bond from Spy x Family, Sailor Moon with Luna, Chihiro on the train in Spirited Away, and Kiki flying with Jiji."
 },
 {
+"id": "anime-attack-on-titan",
+"name": "Attack on Titan",
+"description": "A Scout’s cape billows out to reveal the Wings of Freedom. In these Attack on Titan coloring pages, you can follow the laces on Eren Yeager’s shirt or work across the rows of stones beneath the Colossal Titan. Compare the Armored Titan’s jaw plates with the Beast Titan’s shaggy mane."
+},
+{
 "id": "anime-beyblade",
 "name": "Beyblade",
 "description": "Two Beyblade tops collide in a flash, and a Beyblade Burst top comes apart into three pieces. Color the wings of Storm Pegasus or the helmet on Victory Valtryek. The portraits include Valt Aoi, Shu Kurenai, Gingka Hagane and the masked Blader X."
@@ -1235,6 +1240,16 @@
 "description": "Cute anime coloring pages feature chibi characters with rounded faces and playful poses. A boy in pajamas cuddles a star on a crescent moon, with fine lines in his tousled hair and broad spaces in the moon and pillow."
 },
 {
+"id": "anime-death-note",
+"name": "Death Note",
+"description": "L leans over a slice of strawberry cake, while Ryuk fixes his eyes on an apple. These Death Note coloring pages pair each character with a favorite treat. Look for the wavy layers of filling in the cake and the small heart dangling from Ryuk’s ear."
+},
+{
+"id": "anime-digimon",
+"name": "Digimon",
+"description": "Koromon peeks over Tai’s goggles, Agumon waves a clawed paw, and Patamon glides overhead. These Digimon coloring pages also show the ring on Gatomon’s tail and the three horns on Greymon’s helmet. Look for the V on Veemon’s forehead."
+},
+{
 "id": "anime-frieren",
 "name": "Frieren",
 "description": "Frieren coloring pages feature the elf mage, Fern, Stark, Himmel, Heiter, and Eisen from Frieren: Beyond Journey's End. Printable designs include flower magic, Zoltraak spells, a winter coat, a flower crown, and a chibi portrait on a travel trunk. Other scenes show Fern and Stark dancing, Himmel trying to pull the sword from the stone, and Stark confronting the solar dragon. Supporting characters include Flamme, Serie, Ubel, Denken, Kanne, Lawine, Aura, and Sense, with staffs, robes, spell effects, flowing hair, and open clothing sections to color."
@@ -1243,6 +1258,11 @@
 "id": "anime-girl",
 "name": "Anime Girl",
 "description": "Anime girl coloring pages focus on expressive faces, hairstyles and outfits. In this portrait, a daisy on a beret echoes the rounded bows at the ends of two braids."
+},
+{
+"id": "anime-gundam",
+"name": "Gundam",
+"description": "Color the wide V-fin on the RX-78-2, the single horn on Unicorn Gundam, or the layered feathers of Wing Gundam Zero. The portraits show how the armor fits together around the face and shoulders. A smiling SD Gundam stands with both hands on its hips."
 },
 {
 "id": "anime-jujutsu-kaisen",
