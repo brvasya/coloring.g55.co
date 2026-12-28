@@ -1575,6 +1575,11 @@
 "description": "Baby Shark coloring pages include simple outlines of Baby Shark swimming and waving, plus portraits of Mommy Shark, Daddy Shark, Grandma Shark, and Grandpa Shark. Pinkfong dances beside Baby Shark, and William joins him for a game of tag. A group scene gathers friends from Baby Shark's Big Show in Carnivore Cove. The printable collection also includes a birthday cake, a Halloween pumpkin, a Christmas tree, and a Valentine's heart."
 },
 {
+"id": "baldis-basics",
+"name": "Baldi’s Basics",
+"description": "Baldi stands with his ruler raised in this Baldi’s Basics coloring page. The straight edges of the ruler and the thin legs contrast with his round head and shoes."
+},
+{
 "id": "ballerina",
 "name": "Ballerina",
 "description": "Ballerina coloring pages follow dancers from a class at the barre to a performance between stage curtains. Clara holds the Nutcracker, a fairy balances on a daisy, and a teddy bear bows with a rose. A tiered tutu and ribboned pointe shoes offer a closer look at ballet costumes."
@@ -2145,6 +2150,11 @@
 "description": "Shopping coloring pages take you past a grocery store with crates of fresh vegetables, a pet store with a bone sign and a toy store window full of toys. Follow a shopper carrying two bags or look up at the arched skylight above the mall escalators."
 },
 {
+"id": "clash-of-clans",
+"name": "Clash of Clans",
+"description": "A Barbarian from Clash of Clans stands with his sword raised. The wide blade and flared kilt leave room for bold colors around the smaller buckle and wrist spikes."
+},
+{
 "id": "clash-royale",
 "name": "Clash Royale",
 "description": "The King of Clash Royale leans over the battlements of his crown tower. Look for three crowns, from the one on his head to the emblem above the door."
@@ -2283,6 +2293,11 @@
 "id": "dance",
 "name": "Dance",
 "description": "Dance coloring pages show a folk dancer mid-twirl, an Irish step dancer pointing one toe and a tap dancer tipping his hat. Color the laces on a hip hop dancer’s sneakers, fill in the tiles of a disco ball or join a bear and bunny at their dance party."
+},
+{
+"id": "deltarune",
+"name": "Deltarune",
+"description": "Ralsei wears round glasses under a floppy hat in this Deltarune coloring page. Look for a pair of hearts, one on the tunic and one floating over an open paw."
 },
 {
 "id": "demon-slayer",
@@ -2583,6 +2598,11 @@
 "id": "fairy-house",
 "name": "Fairy House",
 "description": "Follow stepping stones to a bellflower home or look for the hearts on a strawberry cottage. These fairy house coloring pages include a close look at a tiny door, a village of acorn homes and a castle perched on a lily pad."
+},
+{
+"id": "fall-guys",
+"name": "Fall Guys",
+"description": "A Fall Guys bean dressed as a pigeon leaps for a crown. Look for two sets of eyes, one on the bird hood and another peeking through the face opening."
 },
 {
 "id": "fallout",
@@ -4690,6 +4710,16 @@
 "description": "Robot coloring pages feature machines on wheels, treads and jointed legs. A repair robot holds a wrench, a mechanical cat has a plug for a tail, and a giant robot towers over three buildings. Choose a simple one-wheel design or tackle the rivets, claws and armor plates on a robot shark, dragon or dinosaur."
 },
 {
+"id": "rocket-league",
+"name": "Rocket League",
+"description": "The Octane takes to the air beneath a soccer ball in this Rocket League coloring page. Start with the large panels on the ball or pick out the smaller details in the wheels and headlights."
+},
+{
+"id": "sackboy",
+"name": "Sackboy",
+"description": "Sackboy steps forward with a wide smile. Follow the seams around his head and the alternating teeth of the zipper down his front."
+},
+{
 "id": "samurai",
 "name": "Samurai",
 "description": "Samurai coloring pages show how the different pieces of Japanese armor fit together. A warrior wears a helmet with a tall crescent crest, and a separate close-up shows the lacing beneath a fierce samurai mask."
@@ -5165,6 +5195,11 @@
 "description": "Star Wars coloring pages feature the Millennium Falcon, the Death Star and a pair of crossed lightsabers. An Imperial shuttle flies below a Star Destroyer, and a LEGO AT-AT walker crosses the snow. The drawings range from broad ship panels to the small studs on the walker’s feet."
 },
 {
+"id": "stardew-valley",
+"name": "Stardew Valley",
+"description": "A straw hat, overalls and work boots dress the farmer in this Stardew Valley scene. A tiny Junimo nestles in the farmer’s hands while a chicken stands close by."
+},
+{
 "id": "stitch",
 "name": "Stitch",
 "description": "Stitch coloring pages combine printable costume designs, musical moments, home activities, and scenes with Lilo and Angel. Stitch wears a frog costume, bakes in a kitchen, handles laundry, reads a book, and plays the ukulele. Other designs show a hug with Lilo, a frog companion, and expressive poses with Angel. Hoodies, pajamas, Elvis-inspired clothing, and a model-city rampage inside Lilo's bedroom provide distinct subjects alongside quieter sitting, reading, and bedtime scenes."
@@ -5188,6 +5223,16 @@
 "id": "strawberry-shortcake",
 "name": "Strawberry Shortcake",
 "description": "Strawberry Shortcake coloring pages feature the classic character in her ruffled bonnet and striped stockings. Look for the berries on her apron pockets and the matching fruit growing beside her shoes."
+},
+{
+"id": "street-fighter",
+"name": "Street Fighter",
+"description": "Ryu raises his gloves in this Street Fighter coloring page. The broad folds of his karate uniform lead down to a knotted belt and the torn edges of his pant legs."
+},
+{
+"id": "subway-surfers",
+"name": "Subway Surfers",
+"description": "Jake rides low on his hoverboard with both sneakers planted firmly on the deck. His layered hoodie and vest offer smaller areas to color above the long panels of the board."
 },
 {
 "id": "sun",
@@ -5230,6 +5275,11 @@
 "description": "Taj Mahal coloring pages highlight the symmetry of the monument in Agra. Start at the central dome and work outward, matching the colors of the smaller domes, arches and minarets on either side."
 },
 {
+"id": "talking-tom",
+"name": "Talking Tom",
+"description": "Talking Tom greets you with a wave and a wide smile. The tabby stripes on his forehead, cheeks and tail break up the broad shapes of his face and belly."
+},
+{
 "id": "technology",
 "name": "Technology",
 "description": "Technology coloring pages show what appears on a screen and what comes out on paper. A butterfly hovers above a tulip on a laptop, a retro television shows a rocket in flight, and a dinosaur picture slides out of a printer. The collection also includes a desktop computer, an iPad and an instant camera."
@@ -5255,9 +5305,29 @@
 "description": "A wind-up set of teeth wears sneakers, a smiling tooth sports a bow and a sore tooth balances an ice bag on its head. These teeth coloring pages also show a child brushing, a tube of mint toothpaste, a loop of dental floss and a smile with braces."
 },
 {
+"id": "terraria",
+"name": "Terraria",
+"description": "The Guide and a little slime share a grassy block in this Terraria coloring page. The curve of the bow stands out against the sharp points of the Guide’s hair."
+},
+{
+"id": "tetris",
+"name": "Tetris",
+"description": "Three Tetris pieces line up with space between them. Color each group of four squares as a single shape or try a different pattern inside every piece."
+},
+{
+"id": "the-battle-cats",
+"name": "The Battle Cats",
+"description": "Compare the round Basic Cat with the towering Tank Cat from The Battle Cats. Their simple faces and large open bodies make an easy pair to color."
+},
+{
 "id": "toca-boca",
 "name": "Toca Boca",
 "description": "Toca Boca coloring pages feature Rita with her skateboard at a park bench and a girl sharing a sofa with a kitten in Toca Boca World. Look for matching lightning bolts on Rita’s shirt and board, then color the smiling flower and trailing leaves in the living room."
+},
+{
+"id": "tom-clancys-rainbow-six-siege",
+"name": "Tom Clancy’s Rainbow Six Siege",
+"description": "Sledge stands beside his breaching hammer in this Rainbow Six Siege coloring page. The operator’s mask, tactical vest and lace-up boots offer plenty of small details to color."
 },
 {
 "id": "tools",
