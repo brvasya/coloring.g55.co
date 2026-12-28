@@ -500,6 +500,11 @@
 "description": "Choose an easy crocodile face with three teeth, a hatchling in a spotted egg or a swimming crocodile with a long, curved tail. The close-up of a crocodile among water lilies has smaller scales to color."
 },
 {
+"id": "animals-cuttlefish",
+"name": "Cuttlefish",
+"description": "A cuttlefish swims beneath three bubbles with its arms curled forward. Wavy stripes cross its back, and a wide fin follows the curve of its body. The pupil inside its round eye bends into a tiny W."
+},
+{
 "id": "animals-dachshund",
 "name": "Dachshund",
 "description": "Dachshund coloring pages show the long body and short legs of a smooth-coated dog and the feathery ears of a long-haired one. Find a puppy asleep in a round bed, a little face peeking out of a rain boot and a dachshund in a snowflake sweater beside a Christmas tree."
@@ -3813,6 +3818,11 @@
 "id": "nature-rocks",
 "name": "Rocks",
 "description": "Rock coloring pages show how much variety fits into a handful of stones. Follow the bands around a geode, the spiral of an ammonite fossil or the layers in a block of rock. Other pages show smooth river pebbles, rough boulders and minerals in a collection box."
+},
+{
+"id": "nature-seaweed",
+"name": "Seaweed",
+"description": "Seaweed coloring pages show two ways seaweed grows on rocks. Compare the broad, ruffled fronds in one drawing with the long, narrow blades of bull kelp in the other. Look for a spiral shell at the foot of the kelp."
 },
 {
 "id": "nature-sunset",
