@@ -1030,6 +1030,11 @@
 "description": "Saltwater fish coloring pages range from a frowning blobfish on the sand to a leaping marlin. A barracuda shows its teeth, a sailfish spreads its spotted fin and two reef fish swim around a sea fan."
 },
 {
+"id": "animals-sawfish",
+"name": "Sawfish",
+"description": "A view from above shows how the sawfish gets its name. Follow the teeth along both edges of its flat snout and compare the wide front fins with the smaller pair near the tail."
+},
+{
 "id": "animals-schnauzer",
 "name": "Schnauzer",
 "description": "Schnauzer coloring pages feature a dog standing on a grassy hill and a Miniature Schnauzer peeking out of a flowerpot. Look for the long beard and bushy eyebrows in both drawings."
@@ -1043,6 +1048,11 @@
 "id": "animals-sea-anemone",
 "name": "Sea Anemone",
 "description": "A bubble-tip sea anemone clings to a rock beside a tiny spiral shell. Follow the tentacles around the center to see which ones curl upward and which hang over the edge. The rounded tips leave room for a second color."
+},
+{
+"id": "animals-sea-cucumber",
+"name": "Sea Cucumber",
+"description": "Sea cucumbers use tiny tube feet to move along the seafloor. Look for the feet beneath the curved body and the branching feeding tentacles at one end."
 },
 {
 "id": "animals-sea-lion",
@@ -2205,6 +2215,11 @@
 "description": "Clock coloring pages include a flower-shaped wall clock, a wristwatch with a striped band and two clocks with hanging pendulums. Find the bird behind the shutters of a cuckoo clock, follow the weights inside a grandfather clock or color an hourglass with curved posts."
 },
 {
+"id": "cocomelon",
+"name": "CoComelon",
+"description": "JJ cuddles a teddy bear in this CoComelon drawing. Color the dots on his footed pajamas, the shark on his chest and the small bow around the bear’s neck."
+},
+{
 "id": "community-helpers",
 "name": "Community Helpers",
 "description": "Community Helpers coloring pages show people at work and the tools they use. A teacher holds up a picture book, a police officer signals traffic to stop, and a doctor gives a teddy bear a checkup. Look for the wrench, dental mirror and rolled plans in the other portraits."
@@ -2333,6 +2348,11 @@
 "id": "dance",
 "name": "Dance",
 "description": "Dance coloring pages show a folk dancer mid-twirl, an Irish step dancer pointing one toe and a tap dancer tipping his hat. Color the laces on a hip hop dancer’s sneakers, fill in the tiles of a disco ball or join a bear and bunny at their dance party."
+},
+{
+"id": "danny-go",
+"name": "Danny Go!",
+"description": "Danny Go! strikes a freeze dance pose in his aviator cap and goggles. Pick colors for his shirt, shorts and sneakers, then try copying his bent knees and outstretched elbows."
 },
 {
 "id": "deltarune",
@@ -6028,6 +6048,11 @@
 "id": "windmill",
 "name": "Windmill",
 "description": "Windmill coloring pages pair the sweeping shape of the sails with the small squares of their latticework. Try repeating a pattern on all four sails or giving each one a different color."
+},
+{
+"id": "wings-of-fire",
+"name": "Wings of Fire",
+"description": "Meet Glory, a RainWing from Wings of Fire. Her wide cheek frills and curled tail stand out against a tropical leaf, with small spots to color along her neck and legs."
 },
 {
 "id": "winx-club",
