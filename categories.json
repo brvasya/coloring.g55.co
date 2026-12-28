@@ -745,6 +745,11 @@
 "description": "Koala coloring pages include a joey riding on an adult’s back, a little koala hugging a heart and a Christmas koala peeking over a present. Start with a smiling face in bold outlines or color the fine tufts of fur and long eucalyptus leaves in a realistic sleeping koala portrait."
 },
 {
+"id": "animals-krill",
+"name": "Krill",
+"description": "See a tiny Antarctic krill up close. Its long antennae curve past three bubbles, and the broad sections of its shell contrast with the fine branches on its legs."
+},
+{
 "id": "animals-labradoodle",
 "name": "Labradoodle",
 "description": "A Labradoodle leaps forward with a flying disc in this coloring page. Its ears spread wide, with curved lines following the waves in its coat."
@@ -1838,6 +1843,11 @@
 "id": "books-pete-the-cat",
 "name": "Pete the Cat",
 "description": "Pete the Cat sits beside a guitar with his familiar half-closed eyes and a little smile. His shirt has four big buttons, each with four tiny holes. Pick a different color for each button or match them to the guitar."
+},
+{
+"id": "books-the-very-hungry-caterpillar",
+"name": "The Very Hungry Caterpillar",
+"description": "Follow the Very Hungry Caterpillar up the side of a pear. Color each round section of his body, then look for the hole in the fruit and the branching lines on the leaf."
 },
 {
 "id": "books-three-little-pigs",
@@ -4118,6 +4128,11 @@
 "id": "mountain",
 "name": "Mountain",
 "description": "Mountain coloring pages feature steep ridges and snowy summits. In the lake scene, try matching each patch of snow on the mountain to its reflection in the water."
+},
+{
+"id": "ms-rachel",
+"name": "Ms Rachel",
+"description": "Ms Rachel greets you with a wave. Her knotted headband and rolled cuffs leave room for bright colors, with smaller shapes in the buckles and shoelaces."
 },
 {
 "id": "murder-drones",
