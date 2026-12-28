@@ -1230,6 +1230,11 @@
 "description": "Bleach coloring pages feature characters from the anime. In the portrait of Ichigo Kurosaki, the wrapped grip of his sword angles up behind the sharp spikes of his hair."
 },
 {
+"id": "anime-blue-lock",
+"name": "Blue Lock",
+"description": "Jinpachi Ego grins behind round glasses while Rin Itoshi looks back over his shoulder. These Blue Lock coloring pages pair Isagi and Bachira with a soccer ball and give Sae Itoshi, Michael Kaiser and Ryusei Shidou their own portraits. Look for the rose on Kaiser’s neck."
+},
+{
 "id": "anime-chainsaw-man",
 "name": "Chainsaw Man",
 "description": "Chainsaw Man coloring pages feature Denji, Pochita, Power, Makima, Aki Hayakawa, Reze, and the Public Safety Devil Hunters. Printable designs include hybrid forms, Denji hugging Pochita, Power holding Meowy, and Aki summoning the Fox Devil. Everyday scenes show Denji eating jam toast, Aki preparing coffee, and Kobeni sharing an ice cream break with the Violence Fiend. Reze Arc pages feature the telephone booth, festival fireworks, a choker pin, and the Bomb Devil form. Angel Devil, Beam, Katana Man, Princi, and other devils add wings, masks, blades, and distinct silhouettes to the collection."
@@ -1265,6 +1270,16 @@
 "description": "Color the wide V-fin on the RX-78-2, the single horn on Unicorn Gundam, or the layered feathers of Wing Gundam Zero. The portraits show how the armor fits together around the face and shoulders. A smiling SD Gundam stands with both hands on its hips."
 },
 {
+"id": "anime-hunter-x-hunter",
+"name": "Hunter x Hunter",
+"description": "Gon brings his fishing rod and Killua arrives with a pair of lightning bolts. The two friends share a laugh in one of these Hunter x Hunter coloring pages. Other portraits feature Leorio adjusting his glasses, Kurapika wearing a chain and Hisoka beside a floating card."
+},
+{
+"id": "anime-inuyasha",
+"name": "Inuyasha",
+"description": "Flower petals fall around Inuyasha and Kagome, and four stars shine above Inuyasha in human form. These Inuyasha coloring pages also feature Sesshomaru in armor, Shippo with a spinning top and Kikyo watching a floating soul."
+},
+{
 "id": "anime-jujutsu-kaisen",
 "name": "Jujutsu Kaisen",
 "description": "Jujutsu Kaisen coloring pages feature Yuji Itadori, Satoru Gojo, Megumi Fushiguro, Nobara Kugisaki, Sukuna, and other sorcerers and cursed spirits. Printable character designs highlight school uniforms, Nanami's suit, Maki's polearm, and the shapes of Rika and Mahoraga. Technique scenes include Unlimited Void, Malevolent Shrine, Black Flash, and Nue. Team portraits and face-offs bring classmates, allies, and opponents together. A baseball scene adds a different setting, while white interiors and clear outlines leave room to color clothing, hair, tools, and effects."
@@ -1275,9 +1290,19 @@
 "description": "My Hero Academia coloring pages feature Deku, Bakugo, Shoto Todoroki, Ochaco Uraraka, and All Might in hero costumes and U.A. school uniforms. Solo designs highlight grenade gauntlets, feathered wings, rabbit ears, capture scarves, and character-specific masks. The printable scenes also include Eri riding on Deku's back, classmates posing together, and the Big Three standing as a team. Villain pages show Shigaraki, Dabi, Toga, Twice, Kurogiri, All For One, and Overhaul, while alternate forms cover Dark Deku, Armored All Might, and Kirishima Unbreakable."
 },
 {
+"id": "anime-one-punch-man",
+"name": "One Punch Man",
+"description": "Saitama and Genos stand back to back in these One Punch Man coloring pages. Compare the round clasps of Saitama’s cape with the joints in Genos’s armor, then follow the jagged layers of Garou’s hair in his solo portrait."
+},
+{
 "id": "anime-sailor-moon",
 "name": "Sailor Moon",
 "description": "Sailor Moon coloring pages follow Usagi Tsukino and the Sailor Guardians through transformations, magical attacks, and everyday scenes. Printable designs show Sailor Moon with the Moon Stick, Princess Serenity holding the Silver Crystal, and Tuxedo Mask offering a rose. Other pages feature the Inner and Outer Guardians, Chibiusa meeting Pegasus, and Luna sitting beside Artemis. Scenes at the Crown Arcade, the Crystal Palace, and Usagi and Mamoru's wedding add settings that range from arcade cabinets to a flower-covered arch."
+},
+{
+"id": "anime-solo-leveling",
+"name": "Solo Leveling",
+"description": "Wisps of shadow curl around Sung Jinwoo’s coat, while a long plume rises from the helmet of Igris. These Solo Leveling coloring pages contrast the loose folds of a raised collar with the sharp edges of a knight’s armor."
 },
 {
 "id": "anime-spy-x-family",
@@ -5208,6 +5233,11 @@
 "id": "tree-willow",
 "name": "Willow Tree",
 "description": "Long branches sweep toward the water in this collection of willow tree coloring pages. The slender leaves hang in rows, with broad curves of foliage behind them."
+},
+{
+"id": "ultraman",
+"name": "Ultraman",
+"description": "From the single fin on the original hero’s helmet to the twin horns of Taro, these Ultraman coloring pages feature distinctive crests, armor and chest lights. Find Zero, Tiga, Orb, Geed, Belial and Ultraman Z, then color the kaiju Gomora, Pigmon and Eleking."
 },
 {
 "id": "undertale",
