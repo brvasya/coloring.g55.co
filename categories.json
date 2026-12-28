@@ -1655,6 +1655,11 @@
 "description": "Seashell coloring pages range from a simple trio of shells to a tall spiral filled with flowers and paisley patterns. Follow the flared lip of a conch, the wavy edges of an open clam or the five petals on a sand dollar."
 },
 {
+"id": "bendy",
+"name": "Bendy",
+"description": "Bendy strides past an overturned ink bottle with a grin. His curved horns, bow tie and big shoes frame the open spaces in this ink-themed coloring page."
+},
+{
 "id": "bible",
 "name": "Bible",
 "description": "Bible coloring pages illustrate stories from Scripture. In the story of Noah’s ark, a pair of giraffes peek over the rail as the boat rides the waves. A rainbow stretches between two clouds above the cabin."
@@ -2140,6 +2145,11 @@
 "description": "Shopping coloring pages take you past a grocery store with crates of fresh vegetables, a pet store with a bone sign and a toy store window full of toys. Follow a shopper carrying two bags or look up at the arched skylight above the mall escalators."
 },
 {
+"id": "clash-royale",
+"name": "Clash Royale",
+"description": "The King of Clash Royale leans over the battlements of his crown tower. Look for three crowns, from the one on his head to the emblem above the door."
+},
+{
 "id": "clock",
 "name": "Clock",
 "description": "Clock coloring pages include a flower-shaped wall clock, a wristwatch with a striped band and two clocks with hanging pendulums. Find the bird behind the shutters of a cuckoo clock, follow the weights inside a grandfather clock or color an hourglass with curved posts."
@@ -2163,6 +2173,11 @@
 "id": "construction",
 "name": "Construction",
 "description": "Construction coloring pages show a tower crane lifting a beam and a tracked excavator digging a trench. Look for the cables that hold the beam and the joints that let the excavator bend its arm."
+},
+{
+"id": "cookie-run-kingdom",
+"name": "Cookie Run Kingdom",
+"description": "GingerBrave runs with his candy cane while Shadow Milk Cookie holds out a hand. The Cookie Run Kingdom coloring pages also feature Eternal Sugar Cookie on a cloud and Sea Fairy Cookie riding a wave."
 },
 {
 "id": "cottage",
@@ -3055,6 +3070,11 @@
 "description": "These printable Peely coloring pages bring the Fortnite banana character into a range of costumes, poses, and themed activities. Agent Peely carries spy equipment, Polar Peely emerges from a giftbox, and Unpeely relaxes in a beach chair. Robot, Roman-armored, cartoon, cybernetic, ice-cream, and Wolverine-inspired variants give the collection distinct silhouettes and accessories. A LEGO Fortnite scene with Klombo and a Nana Village adds another setting alongside the individual outfit studies and character poses."
 },
 {
+"id": "friday-night-funkin",
+"name": "Friday Night Funkin’",
+"description": "Boyfriend strikes a pose with a microphone and a peace sign. This Friday Night Funkin’ coloring page pairs the fine grid on the microphone with broad shapes in his cap, shirt and sneakers."
+},
+{
 "id": "friendship",
 "name": "Friendship",
 "description": "Friendship coloring pages show school friends laughing together, two children riding a sled and animal friends sharing an umbrella. Look for the matching halves of a heart necklace or choose a bracelet design with chevrons, beads and a daisy charm."
@@ -3098,6 +3118,11 @@
 "id": "gabbys-dollhouse",
 "name": "Gabby’s Dollhouse",
 "description": "Gabby’s Dollhouse coloring pages bring together Gabby and her cat-shaped dollhouse. Look for matching ears on Gabby’s headband and the roof, then try different colors on the striped shirt, little windows and arched door."
+},
+{
+"id": "garten-of-banban",
+"name": "Garten of Banban",
+"description": "Opila Bird takes a long stride toward a striped ball in this Garten of Banban coloring page. Her rounded wing and three tall head feathers leave wide spaces for color."
 },
 {
 "id": "genshin-impact",
@@ -3550,6 +3575,11 @@
 "description": "Yom Kippur coloring pages feature a shofar, an open prayer book and a burning candle. The folded tallit beneath the book has broad stripes and knotted fringe to color."
 },
 {
+"id": "hollow-knight",
+"name": "Hollow Knight",
+"description": "The Knight pauses under a lantern, Hornet leaps through a loop of silk and False Knight raises his mace. These Hollow Knight coloring pages range from the simple curves of a mask to the overlapping plates of a boss’s armor."
+},
+{
 "id": "hot-wheels",
 "name": "Hot Wheels",
 "description": "Hot Wheels coloring pages feature a hot rod on a ramp, a tiger monster truck jumping above the stands and a sports car approaching a loop. Look for the skull grille on Bone Shaker and the two exposed engines on Twin Mill. A dinosaur car, a custom pickup and an open-wheel racer round out the printable collection."
@@ -4000,9 +4030,19 @@
 "description": "Snufkin coloring pages feature printable music, fishing and travel scenes around Moominvalley and beyond. His harmonica, feathered hat, tent and backpack appear in pictures of riverside camping, autumn departures and meetings with Moomintroll. Cooking soup, collecting firewood and washing a saucepan give other designs a focus on life outdoors. Raft journeys, mountain climbs, magical discoveries and encounters with Teety-woo or Little My extend the selection into adventures, pairing quiet solitary moments with shared journeys and character meetings."
 },
 {
+"id": "mortal-kombat",
+"name": "Mortal Kombat",
+"description": "Sub-Zero balances a snowflake in the air in this Mortal Kombat coloring page. Follow the bands across his waist and the pointed panels that run from his mask to his boots."
+},
+{
 "id": "mountain",
 "name": "Mountain",
 "description": "Mountain coloring pages feature steep ridges and snowy summits. In the lake scene, try matching each patch of snow on the mountain to its reflection in the water."
+},
+{
+"id": "murder-drones",
+"name": "Murder Drones",
+"description": "Uzi Doorman stands with her hands in her hoodie pockets. On this Murder Drones coloring page, the small skull emblem and battery pendant contrast with the broad panels of her beanie and boots."
 },
 {
 "id": "mushroom",
@@ -4058,6 +4098,11 @@
 "id": "my-little-pony-twilight-sparkle",
 "name": "Twilight Sparkle",
 "description": "Twilight Sparkle coloring pages feature printable magic scenes, royal portraits and book-filled moments from My Little Pony. Unicorn, princess, Crystal Pony and seapony versions appear alongside costumes, transformations and pictures of her younger life with Spike. Libraries, castle laboratories, schools and throne rooms provide settings for spells, friendship letters, telescopes and the Cutie Map. Other designs include meetings with Celestia or Starlight Glimmer and Equestria Girls interpretations, bringing character studies together with journeys, magical encounters and familiar companions."
+},
+{
+"id": "my-singing-monsters",
+"name": "My Singing Monsters",
+"description": "Sing along with Mammott from My Singing Monsters. Two notes float above the shaggy monster as he tips his head back and opens his mouth wide."
 },
 {
 "id": "naruto",
@@ -4393,6 +4438,11 @@
 "id": "picnic",
 "name": "Picnic",
 "description": "Picnic coloring pages include teddy bears sharing cookies, a woven basket with a bow and a hiker resting at a wooden table. Try a pattern on the fringed blanket or color the vegetables on two barbecue skewers."
+},
+{
+"id": "pikmin",
+"name": "Pikmin",
+"description": "A Glow Pikmin floats among four sparkles above a mushroom. The star at the end of its stem and the spots on the mushroom cap give you small shapes to color around the larger figure."
 },
 {
 "id": "pirate",
@@ -4918,6 +4968,11 @@
 "id": "spiderman-venom",
 "name": "Venom",
 "description": "Venom coloring pages feature the Marvel symbiote in printable character scenes and an outlined spider emblem. In the rescue scene, Venom carries a child beneath falling slabs, with a spider emblem across his chest and broken beams nearby. The symbiote horse from The Last Dance stands on four broad hooves, surrounded by curling tendrils. Its flowing mane and large chest emblem offer broad spaces to color, while the pointed teeth and scattered rubble in the rescue scene add smaller details. The centered logo has eight long pointed legs and narrow symbiote details around an open body."
+},
+{
+"id": "splatoon",
+"name": "Splatoon",
+"description": "An Inkling in headphones stands beside a Splat Roller in this Splatoon coloring page. Try matching the circles on her tentacles to the drops of ink on the roller."
 },
 {
 "id": "spongebob",
