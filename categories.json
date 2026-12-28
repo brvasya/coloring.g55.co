@@ -3325,9 +3325,19 @@
 "description": "Inca coloring pages feature the stone buildings and terraces of Machu Picchu. Look for the stepped pattern on the llama’s blanket and a narrow flight of stairs climbing the hillside behind it."
 },
 {
+"id": "islamic",
+"name": "Islamic",
+"description": "These Islamic coloring pages show the Kaaba, two pilgrims walking toward the tents of Mina and a Quran on a folding stand. Look for three tulips on the prayer rug and a daisy pin holding the folds of a hijab in place."
+},
+{
 "id": "italy",
 "name": "Italy",
 "description": "Italy coloring pages take you along the canals of Venice and across the Tiber in Rome. A gondola floats beside a striped post below a stone footbridge. In Rome, a row of angels leads across the bridge to the round walls of Castel Sant’Angelo."
+},
+{
+"id": "jewish",
+"name": "Jewish",
+"description": "Set the Shabbat table with two candles, a Kiddush cup and covered loaves of challah. These Jewish coloring pages also feature a Torah mantle with a crown, a braided loaf beside two ears of wheat and a Star of David that appears both on a pendant and in a synagogue window."
 },
 {
 "id": "jurassic-park",
