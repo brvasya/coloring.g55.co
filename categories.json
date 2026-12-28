@@ -1415,6 +1415,16 @@
 "description": "Bible coloring pages illustrate stories from Scripture. In the story of Noah’s ark, a pair of giraffes peek over the rail as the boat rides the waves. A rainbow stretches between two clouds above the cabin."
 },
 {
+"id": "bible-creation",
+"name": "Creation",
+"description": "The creation story in Genesis begins with the sky and sea and continues with birds, fish and land animals. Find a tiny beetle beneath the giraffe, then join a sleeping lion and lamb for the seventh day of rest."
+},
+{
+"id": "bible-david",
+"name": "David",
+"description": "Follow David from the pasture to the king’s table. He tends a lamb, faces Goliath with a sling and receives a cloak from Jonathan. Years later, King David shares a meal with Jonathan’s son Mephibosheth."
+},
+{
 "id": "bible-noah-s-ark",
 "name": "Noah’s Ark",
 "description": "Noah’s Ark coloring pages follow Noah from the first planks of the boat to the flood and the return of the dove. Look for Noah in the round porthole, then follow two elephants down the ramp onto dry land."
@@ -1638,6 +1648,11 @@
 "id": "christian-fall",
 "name": "Christian Fall",
 "description": "Christian fall coloring pages pair symbols of faith with signs of autumn. A cross rises above a country church as maple leaves drift past the windows and pumpkins sit beside the front steps."
+},
+{
+"id": "christian-fruit-of-the-spirit",
+"name": "Fruit of the Spirit",
+"description": "A dove hovers over an apple tree with a cross on its trunk. Each of the nine apples can represent one of the fruits of the Spirit in Galatians, from love and joy to gentleness and self-control."
 },
 {
 "id": "christian-halloween",
