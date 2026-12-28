@@ -1720,6 +1720,11 @@
 "description": "Jacob offers a steaming bowl of stew to his brother Esau. The smooth folds of Jacob’s tunic contrast with the pointed tufts on Esau’s vest."
 },
 {
+"id": "bible-john-the-baptist",
+"name": "John the Baptist",
+"description": "John the Baptist appears among tall reeds with a cross beside his halo. Follow the curls in his hair and beard, then look for the short tufts along the edge of his cloak."
+},
+{
 "id": "bible-jonah",
 "name": "Jonah",
 "description": "Jonah looks toward the city of Nineveh from a hilltop. Color the sweeping folds of his cloak, then follow the road to the towers on either side of the gate."
@@ -3525,6 +3530,11 @@
 "description": "Look for the peacock feather tucked into Krishna’s crown, tied beside a flute and rising from a little boy’s curls. These Krishna coloring pages include a portrait with Radha, Little Krishna reaching into a butter pot and a hanging pot decorated for Janmashtami."
 },
 {
+"id": "hindu-ramayana",
+"name": "Ramayana",
+"description": "Ramayana coloring pages show Hanuman by the sea, Sita beneath a flowering branch and Rama and Sita together above a lotus. Look for Rama’s bow, the blossoms in the garlands and the different patterns on the crowns."
+},
+{
 "id": "holiday",
 "name": "Holiday",
 "description": "Holiday coloring pages bring together celebrations from across the year, with Christmas trees, Halloween pumpkins, Easter eggs, and Thanksgiving turkeys. These printable designs also include Valentine hearts, leprechauns, Fourth of July fireworks, Mother's Day flowers, and a Father's Day gift exchange. Hanukkah menorahs, Kwanzaa candles, Diwali lamps, Eid lanterns, and Chinese New Year dragons add distinct festival symbols. Individual pictures range from large outlined objects to simple character scenes, with wreaths, gift boxes, masks, and patterned decorations providing varied shapes to color."
@@ -3628,6 +3638,11 @@
 "id": "holiday-passover",
 "name": "Passover",
 "description": "Passover coloring pages show a mother and son reading from a Haggadah, six foods arranged on a Seder plate and a Kiddush cup decorated with vines. Rows of tiny holes run across the stack of matzah on a striped napkin."
+},
+{
+"id": "holiday-pongal",
+"name": "Pongal",
+"description": "Celebrate the Tamil harvest festival with a Pongal pot full of bubbling rice. Color the patterns on the pot, the fire below and the long sugarcane leaves overhead."
 },
 {
 "id": "holiday-purim",
