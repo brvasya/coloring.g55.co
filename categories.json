@@ -1215,6 +1215,11 @@
 "description": "Anime coloring pages bring together original characters, chibi portraits, and familiar faces from anime series and films. The printable designs range from a girl eating ramen and friends in festival yukata to a masked ninja, a mecha robot, and a dragon rider. Sports scenes follow volleyball players from Haikyuu and soccer players from Blue Lock. Other pages feature Anya and Bond from Spy x Family, Sailor Moon with Luna, Chihiro on the train in Spirited Away, and Kiki flying with Jiji."
 },
 {
+"id": "anime-beyblade",
+"name": "Beyblade",
+"description": "Two Beyblade tops collide in a flash, and a Beyblade Burst top comes apart into three pieces. Color the wings of Storm Pegasus or the helmet on Victory Valtryek. The portraits include Valt Aoi, Shu Kurenai, Gingka Hagane and the masked Blader X."
+},
+{
 "id": "anime-bleach",
 "name": "Bleach",
 "description": "Bleach coloring pages feature characters from the anime. In the portrait of Ichigo Kurosaki, the wrapped grip of his sword angles up behind the sharp spikes of his hair."
@@ -1258,6 +1263,16 @@
 "id": "anime-spy-x-family",
 "name": "Spy x Family",
 "description": "Spy x Family coloring pages feature Anya, Loid, Yor, and Bond alongside friends from Eden Academy and the family's secret missions. Printable designs include Anya eating peanuts, hugging Chimera, wearing a Stella Star, and spending time with Bond. Loid's spy suit and doctor's coat appear beside Yor's Thorn Princess outfit, her everyday sweater, and an aquarium visit. School scenes with Becky and Damian, doubles tennis with Fiona, cruise adventures, and Anya's island pony ride add varied character pairings, clothing details, and recognizable settings to the collection."
+},
+{
+"id": "anime-studio-ghibli",
+"name": "Studio Ghibli",
+"description": "Cross the bridge to the bathhouse from Spirited Away or follow Howl’s Moving Castle as it lifts one clawed foot. These Studio Ghibli coloring pages range from windows, chimneys and curved rooftops to a simple picture of Calcifer perched on two logs."
+},
+{
+"id": "anime-yu-gi-oh",
+"name": "Yu-Gi-Oh!",
+"description": "Yugi Muto peeks over three cards, while Yami Yugi wears the Millennium Puzzle on a chain. These Yu-Gi-Oh! coloring pages also feature the Dark Magician, Exodia and two dragons. Compare the sweeping horns of Blue-Eyes White Dragon with the raised wings of Red-Eyes Black Dragon."
 },
 {
 "id": "art",
