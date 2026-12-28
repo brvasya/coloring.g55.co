@@ -1815,6 +1815,11 @@
 "description": "Book coloring pages give readers space to design their own covers and bookmarks. The stack of three hardcovers has a different picture on each spine, from a crescent moon to a sprig of leaves."
 },
 {
+"id": "books-berenstain-bears",
+"name": "Berenstain Bears",
+"description": "Join Sister Bear from the Berenstain Bears for story time. Color the big flower on her book, then pick a pattern for the polka dots on her dress."
+},
+{
 "id": "books-bookmarks",
 "name": "Bookmarks",
 "description": "Color a butterfly and sunflower on a tasseled bookmark or follow a trail of paw prints up to a kitten. Cut around the outside of the design to save your place in a book."
@@ -1853,6 +1858,11 @@
 "id": "books-three-little-pigs",
 "name": "Three Little Pigs",
 "description": "Three Little Pigs coloring pages feature the piglets from the classic fairy tale. Look for all three in the arched window of their brick house. One wears a straw hat, and the other two have matching collars."
+},
+{
+"id": "books-warrior-cats",
+"name": "Warrior Cats",
+"description": "Firestar faces forward in this Warrior Cats portrait. A star shines above the ThunderClan leader, and a pair of oak leaves frames the fur below his chin."
 },
 {
 "id": "brawl-stars",
@@ -5388,6 +5398,11 @@
 "id": "tetris",
 "name": "Tetris",
 "description": "Three Tetris pieces line up with space between them. Color each group of four squares as a single shape or try a different pattern inside every piece."
+},
+{
+"id": "the-bad-guys",
+"name": "The Bad Guys",
+"description": "Mr. Wolf shows off his toothy grin in this portrait from The Bad Guys. His pointed ears and raised eyebrows stand out above the wide lapels of his suit."
 },
 {
 "id": "the-battle-cats",
