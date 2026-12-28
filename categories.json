@@ -2075,6 +2075,11 @@
 "description": "Count the ten beads of a single decade as you color this pocket rosary. The large circles leave room for crayons, while the rose inside the oval medallion has smaller petals and leaves for colored pencils."
 },
 {
+"id": "christian-sacraments",
+"name": "Seven Sacraments",
+"description": "The seven Catholic sacraments appear as symbols around a cross. Other pages take a closer look at the Eucharist, a chalice, the dove and chrism of Confirmation, and a boy speaking at the confessional."
+},
+{
 "id": "christian-saints",
 "name": "Saints",
 "description": "Find Saint Michael’s sword, Saint Joseph’s lilies and the three gold balls on Saint Nicholas’s book. These saints coloring pages pair each figure with a familiar symbol, from the keys of Saint Peter to the roses in the arms of Saint Thérèse."
@@ -3570,6 +3575,11 @@
 "description": "Diwali coloring pages feature a hanging paper lantern, clay lamps and flower rangoli designs. Choose a simple pattern with six petals or follow a ring of paisleys around a lotus. Portraits of Ganesha and Lakshmi include flower garlands and jeweled crowns."
 },
 {
+"id": "holiday-dussehra",
+"name": "Dussehra",
+"description": "A festival mask of Ravana and a bow and arrow recall the story of Rama’s victory at Dussehra. Follow the curves of the mustache and choose colors for the jewels in the crown."
+},
+{
 "id": "holiday-earth-day",
 "name": "Earth Day",
 "description": "Earth Day coloring pages show a sprout growing from the globe, a recycling bin ready for collection and an oak sapling planted in fresh soil. A smiling planet rests on a cloud, while a heart-shaped Earth with two flowers offers wide spaces for younger children."
@@ -3588,6 +3598,11 @@
 "id": "holiday-fathers-day",
 "name": "Father's Day",
 "description": "Father’s Day coloring pages feature a dad in a crown, a father and daughter touching noses and a father and son in matching baseball caps. A pair of teddy bears wear bow ties. For a gift, color a shirt-shaped card or a necktie decorated with stars."
+},
+{
+"id": "holiday-ganesh-chaturthi",
+"name": "Ganesh Chaturthi",
+"description": "Ganesha and a plate of modak sweets mark the festival of Ganesh Chaturthi. The fine lines of the crown contrast with the wide spaces in the elephant ears and trunk."
 },
 {
 "id": "holiday-hanukkah",
@@ -3630,9 +3645,19 @@
 "description": "Mother’s Day coloring pages include a butterfly card, a breakfast tray and a heart pendant with room for a message. A son kisses his mother’s cheek, Grandma shares a gift with her granddaughter, and a kitten snuggles against its mother. The duck and duckling have especially simple outlines."
 },
 {
+"id": "holiday-navratri",
+"name": "Navratri",
+"description": "Celebrate Navratri with a decorated garba pot and a pair of dandiya sticks. Pick a color for the flame and repeat it in the patterns on the pot."
+},
+{
 "id": "holiday-new-year",
 "name": "New Year",
 "description": "New Year coloring pages cover the countdown to midnight with printable pictures of clocks, fireworks, and the Times Square ball drop. The collection includes Happy New Year lettering, a 2027 design, a January 1 calendar, and a child writing resolutions. Other scenes show family celebrations, children blowing party horns, and dancers under a disco ball. Simple designs feature balloons, bells, and party hats, while a mandala, fireworks over famous landmarks, and festive animals offer different shapes and details to color."
+},
+{
+"id": "holiday-onam",
+"name": "Onam",
+"description": "A traditional Kerala oil lamp stands at the center of a floral pookalam for Onam. Try a different color for each ring of petals, then pick out the five flames along the rim of the lamp."
 },
 {
 "id": "holiday-passover",
