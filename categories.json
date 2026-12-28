@@ -1215,6 +1215,11 @@
 "description": "Anime coloring pages bring together original characters, chibi portraits, and familiar faces from anime series and films. The printable designs range from a girl eating ramen and friends in festival yukata to a masked ninja, a mecha robot, and a dragon rider. Sports scenes follow volleyball players from Haikyuu and soccer players from Blue Lock. Other pages feature Anya and Bond from Spy x Family, Sailor Moon with Luna, Chihiro on the train in Spirited Away, and Kiki flying with Jiji."
 },
 {
+"id": "anime-animals",
+"name": "Anime Animals",
+"description": "Anime animal coloring pages range from a wolf with windblown fur to a kitten tucked inside a school satchel. A sparrow perches on a stag’s antler, a bunny leaps over daisies and a fox fans out three flame-tipped tails. Look for a pearl between the dragon’s whiskers."
+},
+{
 "id": "anime-attack-on-titan",
 "name": "Attack on Titan",
 "description": "A Scout’s cape billows out to reveal the Wings of Freedom. In these Attack on Titan coloring pages, you can follow the laces on Eren Yeager’s shirt or work across the rows of stones beneath the Colossal Titan. Compare the Armored Titan’s jaw plates with the Beast Titan’s shaggy mane."
@@ -1245,9 +1250,24 @@
 "description": "Jinpachi Ego grins behind round glasses while Rin Itoshi looks back over his shoulder. These Blue Lock coloring pages pair Isagi and Bachira with a soccer ball and give Sae Itoshi, Michael Kaiser and Ryusei Shidou their own portraits. Look for the rose on Kaiser’s neck."
 },
 {
+"id": "anime-captain-tsubasa",
+"name": "Captain Tsubasa",
+"description": "Captain Tsubasa coloring pages bring the soccer ball right up to the front of the picture. Tsubasa Ozora wears a striped V-neck jersey, with tousled hair above his wide eyes and a smile just above the ball."
+},
+{
+"id": "anime-bungo-stray-dogs",
+"name": "Bungo Stray Dogs",
+"description": "A roaring tiger appears behind Atsushi Nakajima, rocks float around Chuuya Nakahara and a page turns in front of Osamu Dazai. These Bungo Stray Dogs coloring pages pair each character with a different detail, from the buckles on Atsushi’s suspenders to Chuuya’s hatband."
+},
+{
 "id": "anime-chainsaw-man",
 "name": "Chainsaw Man",
 "description": "Chainsaw Man coloring pages feature Denji, Pochita, Power, Makima, Aki Hayakawa, Reze, and the Public Safety Devil Hunters. Printable designs include hybrid forms, Denji hugging Pochita, Power holding Meowy, and Aki summoning the Fox Devil. Everyday scenes show Denji eating jam toast, Aki preparing coffee, and Kobeni sharing an ice cream break with the Violence Fiend. Reze Arc pages feature the telephone booth, festival fireworks, a choker pin, and the Bomb Devil form. Angel Devil, Beam, Katana Man, Princi, and other devils add wings, masks, blades, and distinct silhouettes to the collection."
+},
+{
+"id": "anime-chibi",
+"name": "Chibi",
+"description": "Chibi coloring pages pair oversized heads with tiny bodies, from a wizard in round glasses to a fairy perched on a mushroom. A chipmunk balances on a bear cub, a baby dragon breaks through its shell and a little chef turns out to be a rice ball."
 },
 {
 "id": "anime-cute",
@@ -1328,6 +1348,11 @@
 "id": "anime-solo-leveling",
 "name": "Solo Leveling",
 "description": "Wisps of shadow curl around Sung Jinwoo’s coat, while a long plume rises from the helmet of Igris. These Solo Leveling coloring pages contrast the loose folds of a raised collar with the sharp edges of a knight’s armor."
+},
+{
+"id": "anime-soul-eater",
+"name": "Soul Eater",
+"description": "Soul Eater coloring pages feature Maka Albarn and Soul Evans beneath a grinning crescent moon. Look for the stripes on Maka’s tie, the round patch on Soul’s headband and two very different sets of teeth."
 },
 {
 "id": "anime-spy-x-family",
@@ -3603,6 +3628,11 @@
 "id": "mandala-easy",
 "name": "Easy Mandala",
 "description": "Easy mandala coloring pages feature bold outlines and large areas to color. The collection includes spirals, wide geometric bands, and flowers with broad petals. Animal designs use repeating motifs such as owl faces, goldfish, and ladybugs. Seasonal pictures include round-ended snowflakes, smiling snowmen, and friendly ghosts. Each design can be printed or downloaded as a PNG."
+},
+{
+"id": "manga",
+"name": "Manga",
+"description": "Manga coloring pages feature Naruto beneath Kurama’s eyes, Luffy above the Going Merry and young Goku on the Flying Nimbus. Follow the curls of water across Tanjiro’s checkered coat or take your time with the rose petals and lace in a shojo portrait."
 },
 {
 "id": "maps",
