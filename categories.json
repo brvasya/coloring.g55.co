@@ -1445,6 +1445,11 @@
 "description": "Noah’s Ark coloring pages follow Noah from the first planks of the boat to the flood and the return of the dove. Look for Noah in the round porthole, then follow two elephants down the ramp onto dry land."
 },
 {
+"id": "bible-parables",
+"name": "Parables of Jesus",
+"description": "Color the Good Samaritan helping a traveler or the father welcoming the prodigal son home. Other parables of Jesus feature a lost sheep, a sower scattering seeds, a buried bag of money and two birds nesting in a mustard plant."
+},
+{
 "id": "bible-ten-commandments",
 "name": "Ten Commandments",
 "description": "Two stone tablets stand on Mount Sinai under a storm cloud. Each tablet has five blank spaces, one for each commandment. Count the spaces across both tablets as you color."
@@ -1688,6 +1693,11 @@
 "id": "christian-fruit-of-the-spirit",
 "name": "Fruit of the Spirit",
 "description": "A dove hovers over an apple tree with a cross on its trunk. Each of the nine apples can represent one of the fruits of the Spirit in Galatians, from love and joy to gentleness and self-control."
+},
+{
+"id": "christian-holy-spirit",
+"name": "Holy Spirit",
+"description": "Holy Spirit coloring pages show a dove with a halo, three apostles looking up at Pentecost and seven flames above an open Bible. Count the flames as you color one for each gift of the Holy Spirit."
 },
 {
 "id": "christian-halloween",
