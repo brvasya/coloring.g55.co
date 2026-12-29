@@ -2690,6 +2690,11 @@
 "description": "Trace a river from snowy mountains to the sea or color three national flags above a globe. These geography coloring pages pair a model of landforms with a view of the Atlantic Ocean between the continents."
 },
 {
+"id": "education-hygiene",
+"name": "Hygiene",
+"description": "Hygiene coloring pages follow everyday routines from washing a face to brushing long hair. Look inside a wash bag, pick a pattern for the shower curtain or color the hearts on a roll of toilet paper."
+},
+{
 "id": "education-museum",
 "name": "Museums",
 "description": "Museum coloring pages take you from a columned entrance to a gallery of paintings and sculpture. Look for the spiral fossil above the double doors and the two small pictures on either side of a sculpted bust."
@@ -3680,6 +3685,11 @@
 "description": "Memorial Day coloring pages pair remembrance poppies with a helmet resting on a cross and a folded American flag beside a candle. The petals and stars have broad open shapes, while the helmet strap and flower centers add smaller details."
 },
 {
+"id": "holiday-mid-autumn-festival",
+"name": "Mid-Autumn Festival",
+"description": "A rabbit sits beside a lantern under the full moon in these Mid-Autumn Festival coloring pages. Look closely at the flowers pressed into the mooncakes, then try the larger lotus design on a cake cut open to show its filling."
+},
+{
 "id": "holiday-mothers-day",
 "name": "Mother's Day",
 "description": "Mother’s Day coloring pages include a butterfly card, a breakfast tray and a heart pendant with room for a message. A son kisses his mother’s cheek, Grandma shares a gift with her granddaughter, and a kitten snuggles against its mother. The duck and duckling have especially simple outlines."
@@ -3768,6 +3778,11 @@
 "id": "house",
 "name": "House",
 "description": "House coloring pages show homes of different sizes, from a tiny house on wheels to a mansion with a fountain. A ladder leads to a tree house, a vine curls around a fairy house, and an open dollhouse reveals four furnished rooms. Other designs feature a farmhouse porch, a glass balcony and a flower garden."
+},
+{
+"id": "house-cleaning",
+"name": "Cleaning",
+"description": "Cleaning coloring pages feature a rabbit polishing a window, a full laundry basket and a mop dripping into a puddle. Look for the leaves in the dustpan and the pair of gloves hanging over a bucket."
 },
 {
 "id": "house-furniture",
@@ -5503,6 +5518,11 @@
 "id": "tools",
 "name": "Tools",
 "description": "Tools coloring pages show the differences between a hammer’s curved claw, a saw’s pointed teeth and a drill’s spiral bit. A toolbox with two latches and a drawing of pliers, a wrench and a paintbrush add smaller details to color."
+},
+{
+"id": "tools-lawn-mower",
+"name": "Lawn Mower",
+"description": "Lawn mower coloring pages show two ways to cut the grass. Follow the tall handle down to the engine on a push mower, or find the steering wheel and the low cutting deck on a riding mower."
 },
 {
 "id": "totoro",
