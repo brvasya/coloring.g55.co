@@ -2725,6 +2725,11 @@
 "description": "Education coloring pages take you from a school desk to a museum fossil exhibit. Choose a classroom globe, an easel with a sunflower painting or a field day sack race. The book fair stand has four cover designs to color across the shelves."
 },
 {
+"id": "education-five-senses",
+"name": "Five Senses",
+"description": "The five senses coloring page pairs sight, hearing, smell, taste and touch with familiar parts of the body. An open eye sits above an ear and a nose, with a tongue and an outstretched hand below."
+},
+{
 "id": "education-geography",
 "name": "Geography",
 "description": "Trace a river from snowy mountains to the sea or color three national flags above a globe. These geography coloring pages pair a model of landforms with a view of the Atlantic Ocean between the continents."
@@ -2738,6 +2743,11 @@
 "id": "education-museum",
 "name": "Museums",
 "description": "Museum coloring pages take you from a columned entrance to a gallery of paintings and sculpture. Look for the spiral fossil above the double doors and the two small pictures on either side of a sculpted bust."
+},
+{
+"id": "education-safety",
+"name": "Safety",
+"description": "Safety coloring pages show a fire escape route, protective gear for a work site and a life jacket with a whistle. Follow the arrow from the open door or pick out the buckles on the vest and the stripes on the traffic cone."
 },
 {
 "id": "education-stationery",
@@ -4093,6 +4103,11 @@
 "id": "medieval-knight",
 "name": "Knight",
 "description": "Knight coloring pages feature a rider at a joust, a guard beneath a stone arch and a young knight meeting a baby dragon. Start with the simple heart on a little knight’s armor or try the tiny rings of chain mail on a kneeling knight."
+},
+{
+"id": "mental-health",
+"name": "Mental Health",
+"description": "Mental health coloring pages include a daisy growing from a brain, a jar of gratitude notes and a worried bunny tucked under a quilt. Choose a self-care portrait with cucumber slices or follow the repeating arches and teardrops on a feather."
 },
 {
 "id": "mermaid",
