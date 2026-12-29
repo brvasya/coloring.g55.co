@@ -1975,6 +1975,11 @@
 "description": "Carnival coloring pages follow a day on the midway, from a can toss with a teddy bear prize to a roller coaster at the top of a hill. Color the eight gondolas on the Ferris wheel or pick out the flowers on a carousel horse."
 },
 {
+"id": "carnival-fair",
+"name": "County Fair",
+"description": "County fair coloring pages take you from the show ring to the demolition derby. Meet a calf with a prize ribbon, count the flags on a bounce house and choose flavors for a striped snow cone. At the food stand, curly fries spill over the top of a carton."
+},
+{
 "id": "castle",
 "name": "Castle",
 "description": "Castle coloring pages feature medieval towers, arched gateways and stone walls. Follow the curved staircase up the hillside to the gate and look for the narrow windows high in the keep."
@@ -2263,6 +2268,11 @@
 "id": "city",
 "name": "City",
 "description": "City coloring pages take you from a striped crosswalk to a skyline reflected in the water. Look for the bakery under a striped awning, a rowboat beneath a stone bridge and the tall spire of an Art Deco skyscraper. In London and Paris, follow the river walk or take a seat outside a cafe."
+},
+{
+"id": "city-arcade",
+"name": "Arcade",
+"description": "Try to grab a teddy bear with a three-pronged claw in these arcade coloring pages. Pick a rocket or a race car on two neighboring game screens, then follow the rings around the target on a laser tag vest."
 },
 {
 "id": "city-movie-theater",
