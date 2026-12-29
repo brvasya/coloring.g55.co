@@ -3695,6 +3695,11 @@
 "description": "Arbor Day coloring pages celebrate planting trees. A young sapling, a shovel and a freshly dug hole show what goes into giving a new tree a place to grow."
 },
 {
+"id": "holiday-baisakhi",
+"name": "Baisakhi",
+"description": "Wheat and a dhol drum bring the Punjab harvest celebration to this Baisakhi coloring page. Try alternating colors on the rows of grain and the triangles between the drum ropes."
+},
+{
 "id": "holiday-chinese-new-year",
 "name": "Chinese New Year",
 "description": "Chinese New Year coloring pages include a mandarin tree with lucky envelopes, a lion dance costume and a round lantern hanging from a flowering branch. Look for zodiac animals with a lucky coin, a drum and a tasseled knot."
@@ -3775,6 +3780,16 @@
 "description": "Kwanzaa coloring pages show a harvest basket beside a unity cup and a girl with a wrapped gift. Look for ears of corn in both pictures. The woven mats, ribbons and patterned bands offer smaller spaces to color."
 },
 {
+"id": "holiday-lohri",
+"name": "Lohri",
+"description": "The Lohri bonfire has three broad layers of flame to color. Smaller patterns appear on the bowl of popcorn, the peanut shells and the round ends of the logs."
+},
+{
+"id": "holiday-makar-sankranti",
+"name": "Makar Sankranti",
+"description": "A kite flies above a plate of sesame sweets for Makar Sankranti. Color the broad sections of the kite, then follow its looping string down to the little seeds on the laddus."
+},
+{
 "id": "holiday-mardi-gras",
 "name": "Mardi Gras",
 "description": "Mardi Gras coloring pages follow a high-stepping marcher and a crowned swan float along the parade route. A jester wears a crown of bells, an alligator sports two strands of beads and a little crown tops a braided king cake."
@@ -3840,6 +3855,11 @@
 "description": "Rosh Hashanah coloring pages bring together a shofar, an apple and a jar of honey. The curved bands on the horn leave wide spaces to color, while the seeds in the apple slice and the bow around the jar are much smaller."
 },
 {
+"id": "holiday-songkran",
+"name": "Songkran",
+"description": "Celebrate the Thai New Year with a splash of water and jasmine blossoms. This Songkran coloring page pairs a wide, round bowl with small petals and scattered drops."
+},
+{
 "id": "holiday-st-patricks-day",
 "name": "St. Patrick's Day",
 "description": "St. Patrick's Day coloring pages feature leprechauns, shamrocks, and pots of gold in printable designs. A leprechaun dances an Irish jig in one scene, and another plays a fiddle. Simple designs feature a ribbon-tied horseshoe, a four-leaf clover, and a rainbow ending in a pot of coins. Celtic knotwork decorates a cross, an Irish harp, and a shamrock mandala. Other pages show Saint Patrick holding his staff, a puppy in a buckled hat, and a cat peeking out of a cauldron."
@@ -3853,6 +3873,11 @@
 "id": "holiday-thanksgiving",
 "name": "Thanksgiving",
 "description": "Thanksgiving coloring pages bring together turkeys, harvest foods, family gatherings, and seasonal traditions. These printable designs include cornucopias, pumpkin and apple pies, pilgrim children, the Mayflower, and a parade with a giant turkey balloon. Gratitude trees, prayer, football, baking, a hayride, and a food drive add distinct activities alongside pumpkins, corn, acorns, sunflowers, and wreaths. Animal pages feature cats, a dog, a squirrel, an owl, and a unicorn, while Charlie Brown, Snoopy, Hello Kitty, and Garfield appear in Thanksgiving scenes."
+},
+{
+"id": "holiday-ugadi",
+"name": "Ugadi",
+"description": "A bowl of pachadi takes center stage for Ugadi. The mango and chili have wide spaces to color, with finer details on the leaves and the handle of the spoon."
 },
 {
 "id": "holiday-valentines-day",
