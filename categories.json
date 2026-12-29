@@ -1560,6 +1560,11 @@
 "description": "A painter pauses with her brush against the canvas. The portraits in this collection of painter coloring pages range from Vincent van Gogh in a straw hat to Georgia O’Keeffe beside a flower. Look for the pine trees behind Bob Ross and the crown above Jean-Michel Basquiat."
 },
 {
+"id": "art-photography",
+"name": "Photography",
+"description": "Photography coloring pages follow a picture from the camera to the frame. Look for a bird perched on a vintage camera, color the striped strap on a modern one or give a puppy portrait a border of bright daisies."
+},
+{
 "id": "art-pointillism",
 "name": "Pointillism",
 "description": "Pointillism coloring pages use small circles to build up a picture one dot at a time. Start with the center of a flower, then follow the rows of dots across its five petals and down to the two leaves."
@@ -2258,6 +2263,11 @@
 "id": "city",
 "name": "City",
 "description": "City coloring pages take you from a striped crosswalk to a skyline reflected in the water. Look for the bakery under a striped awning, a rowboat beneath a stone bridge and the tall spire of an Art Deco skyscraper. In London and Paris, follow the river walk or take a seat outside a cafe."
+},
+{
+"id": "city-park",
+"name": "Park",
+"description": "Walk along a tulip-lined path in these park coloring pages. Stop at a fountain, spot a squirrel on a bench or follow the stepping stones to a glass conservatory. A pair of daisies grows on each side of the gazebo steps."
 },
 {
 "id": "city-shopping",
