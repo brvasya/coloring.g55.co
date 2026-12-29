@@ -1555,6 +1555,11 @@
 "description": "Japanese art coloring pages pair a crane beside bamboo with a round uchiwa fan decorated with goldfish. Compare the long feathers on the crane’s folded wing with the flowing fins of the fish. Ripples echo through both designs."
 },
 {
+"id": "art-optical-illusion",
+"name": "Optical Illusion",
+"description": "Optical illusion coloring pages let you switch between two pictures in the same outline. Look at the vase first, then shift your attention to the white space on either side to find two faces."
+},
+{
 "id": "art-painter",
 "name": "Painters",
 "description": "A painter pauses with her brush against the canvas. The portraits in this collection of painter coloring pages range from Vincent van Gogh in a straw hat to Georgia O’Keeffe beside a flower. Look for the pine trees behind Bob Ross and the crown above Jean-Michel Basquiat."
@@ -2725,6 +2730,11 @@
 "description": "Education coloring pages take you from a school desk to a museum fossil exhibit. Choose a classroom globe, an easel with a sunflower painting or a field day sack race. The book fair stand has four cover designs to color across the shelves."
 },
 {
+"id": "education-autism",
+"name": "Autism",
+"description": "Autism coloring pages feature the infinity symbol for autism acceptance. Follow the ribbon through both loops, then pick shades for the smiling sun and the flowers below."
+},
+{
 "id": "education-five-senses",
 "name": "Five Senses",
 "description": "The five senses coloring page pairs sight, hearing, smell, taste and touch with familiar parts of the body. An open eye sits above an ear and a nose, with a tongue and an outstretched hand below."
@@ -2773,6 +2783,11 @@
 "id": "emotions",
 "name": "Emotions",
 "description": "Emotions coloring pages show how eyebrows, mouths and posture change with a feeling. Compare two boys standing back to back, then look for a girl jumping for joy, a boy hugging a teddy bear and a worried face peeking over a blanket. A drifting leaf accompanies a quiet moment with closed eyes."
+},
+{
+"id": "eyes",
+"name": "Eyes",
+"description": "Eye coloring pages range from a flower pattern around a round pupil to a dragon’s narrow pupil beneath a curved horn. A smiling pair of eyes has tiny heart highlights that match the hearts overhead."
 },
 {
 "id": "fairy",
@@ -4095,6 +4110,16 @@
 "description": "Step through the hospital doors into a collection of medical coloring pages. Follow the curved tube of a stethoscope, count the fingers on a hand X-ray or color the supplies inside an open first aid kit. A teddy bear tucked into bed keeps a digital thermometer close by."
 },
 {
+"id": "medical-breast-cancer-awareness",
+"name": "Breast Cancer Awareness",
+"description": "Breast cancer awareness coloring pages pair the familiar looped ribbon with a rose and three hearts. Try soft pink across the wide ribbon and a deeper pink inside the folds."
+},
+{
+"id": "medical-pharmacy",
+"name": "Pharmacy",
+"description": "Pharmacy coloring pages take you from a shop with a striped awning to a pharmacist behind the counter. Find a mortar and pestle on the shop sign and again beside the pharmacist, then color a measuring cup and a capped bottle."
+},
+{
 "id": "medieval",
 "name": "Medieval",
 "description": "Medieval coloring pages take you from a baker’s market stall to a royal court. Pick out the checks on a dancing jester’s tunic, color the jewels on a king’s crown or follow the cracks in the stone around King Arthur’s sword. A hanging shield offers three large fleurs-de-lis to color."
@@ -4983,6 +5008,11 @@
 "id": "science-energy",
 "name": "Energy",
 "description": "Energy coloring pages explore how water, wind and sunlight can supply electricity. Color a hydroelectric dam, a three-bladed wind turbine or a solar panel, then look for two of those energy sources at a cottage. A transmission tower carries power lines across the page, while a smiling balloon lifts scraps of paper with static electricity."
+},
+{
+"id": "science-laboratory",
+"name": "Laboratory",
+"description": "Laboratory coloring pages bring together a microscope, a bubbling flask and a girl watching a model volcano erupt. Follow a beam of light through a prism or count the bubbles above a beaker."
 },
 {
 "id": "seasons",
