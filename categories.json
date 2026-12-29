@@ -95,6 +95,11 @@
 "description": "Aesthetic coloring pages explore decorative styles through everyday objects. A retro record sleeve pairs a sunburst and rolling hills with two daisies, while a crescent moon fills the label above."
 },
 {
+"id": "aesthetic-boho",
+"name": "Boho",
+"description": "Boho coloring pages feature knotted cords, hanging feathers and leafy sprigs. Trace the diamonds in a macrame wall hanging, fill the bands of a fringed rainbow or choose a dream catcher with a wolf or an owl."
+},
+{
 "id": "aesthetic-coquette",
 "name": "Coquette",
 "description": "Coquette coloring pages feature ribbons, scalloped lace and tiny hearts. A rose decorates a heart-shaped box with a strand of pearls at its base. On the ribbon bow, rows of little hearts follow the lace around both loops and down the tails."
@@ -115,9 +120,24 @@
 "description": "Gothic coloring pages pair pointed arches and candlelit roses with a hooded angel, a fairy in a crescent crown and a girl with a cameo brooch. Fine lines trace wing feathers, braids and the folds of a ruffled collar. A pastel goth bunny mixes bat wings and a skull bow with stitched hearts and floppy ears."
 },
 {
+"id": "aesthetic-hippie",
+"name": "Hippie",
+"description": "Hippie coloring pages bring flower patterns to a headband, a camper van and a pair of mushrooms. Follow a tie-dye spiral across a T-shirt or start with the broad bands of a peace sign above three daisies."
+},
+{
 "id": "aesthetic-preppy",
 "name": "Preppy",
 "description": "Preppy coloring pages mix sporty stripes with checkerboard patterns, daisies and lightning bolts. Pick a varsity jacket or a teddy bear in a tennis outfit, then try a beach tote with a hibiscus patch. The same flower shows up on a flamingo pool float."
+},
+{
+"id": "aesthetic-retro",
+"name": "Retro",
+"description": "Retro coloring pages take a trip from a smiling tabletop fan to a Y2K butterfly bag. Lightning bolts run down a pair of 80s leg warmers, headphones rest on a 90s cassette player and big bubbles float inside a daisy lava lamp."
+},
+{
+"id": "aesthetic-vintage",
+"name": "Vintage",
+"description": "Vintage coloring pages feature a rose tea set, a manual typewriter and a Christmas ornament with a starburst center. Look closely at Victorian details, from the tiny pearls around a cameo to the rows of ruffles on a bustle dress and the scalloped trim of a house."
 },
 {
 "id": "alice-in-wonderland",
