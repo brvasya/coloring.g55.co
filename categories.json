@@ -460,6 +460,11 @@
 "description": "This Chow Chow portrait pairs a fluffy mane with a striped bandana. The broad bands leave space to try different color combinations."
 },
 {
+"id": "animals-clam",
+"name": "Clam",
+"description": "Clam coloring pages give you a closer look at the curved bands on a clam shell. Start at the small bump near the hinge and follow the widening arcs down to the sand."
+},
+{
 "id": "animals-cockatiel",
 "name": "Cockatiel",
 "description": "A resting cockatiel balances on a twig with two leaves. The round cheek patch, hooked beak and pointed crest stand out in profile."
@@ -5528,6 +5533,16 @@
 "id": "toys",
 "name": "Toys",
 "description": "Toys coloring pages range from a striped sock puppet and a starry yo-yo to a rocking horse and a remote control car. Follow the swirls inside five marbles, pick colors for the towers of a block castle or fill in the patches on a stuffed bunny beside a little elephant."
+},
+{
+"id": "toys-fidgets",
+"name": "Fidget Toys",
+"description": "Fidget toys coloring pages feature a lightning bolt spinner, a heart-shaped Pop It and a cube with buttons and a switch. Try a different color for each link of the chain or match the two faces on a Simple Dimple keychain."
+},
+{
+"id": "toys-play-doh",
+"name": "Play-Doh",
+"description": "Play-Doh coloring pages bring the dough and its tools together. Pick a color for the swirl in the tub, then find the star cutter and the shape it leaves in a flat piece of dough."
 },
 {
 "id": "toys-slime",
