@@ -3895,9 +3895,19 @@
 "description": "Rosh Hashanah coloring pages bring together a shofar, an apple and a jar of honey. The curved bands on the horn leave wide spaces to color, while the seeds in the apple slice and the bow around the jar are much smaller."
 },
 {
+"id": "holiday-sinterklaas",
+"name": "Sinterklaas",
+"description": "Sinterklaas coloring pages show the Dutch gift giver riding his horse. The long curves of his cape and the horse’s mane contrast with the small circles on the bridle and the straight lines of the cross on his miter."
+},
+{
 "id": "holiday-songkran",
 "name": "Songkran",
 "description": "Celebrate the Thai New Year with a splash of water and jasmine blossoms. This Songkran coloring page pairs a wide, round bowl with small petals and scattered drops."
+},
+{
+"id": "holiday-st-lucia-day",
+"name": "St. Lucia Day",
+"description": "St. Lucia Day coloring pages show the Swedish tradition of serving saffron buns by candlelight. The girl carrying the tray wears a long gown with a sash and a wreath of leaves and candles."
 },
 {
 "id": "holiday-st-patricks-day",
@@ -3908,6 +3918,11 @@
 "id": "holiday-sukkot",
 "name": "Sukkot",
 "description": "Sukkot coloring pages take you inside a sukkah with a leafy roof and wooden walls. Bunches of grapes hang above a table set for two, with more fruit to color in the bowl below."
+},
+{
+"id": "holiday-tanabata",
+"name": "Tanabata",
+"description": "Tanabata coloring pages celebrate Japan’s Star Festival with bamboo and paper decorations. The long wish strips, called tanzaku, have room for a pattern or a wish of your own."
 },
 {
 "id": "holiday-thanksgiving",
