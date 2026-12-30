@@ -4610,6 +4610,11 @@
 "description": "Cactus coloring pages feature a tall cactus with two curved arms and three blossoms. Long vertical lines contrast with the zigzags on the flowerpot."
 },
 {
+"id": "nature-carnivorous-plants",
+"name": "Carnivorous Plants",
+"description": "Carnivorous plant coloring pages bring three kinds of traps together in a miniature bog garden. Compare the tall, hollow pitchers with the toothed lobes of a Venus flytrap and the tiny beads along the edges of a sundew."
+},
+{
 "id": "nature-cave",
 "name": "Cave",
 "description": "Cave coloring pages take a young explorer past stalagmites and a tall stone column. Look up to find a bat hanging by its feet, then look for a handprint above a bison on the cave wall. A caveman kneels beside a campfire on another page."
@@ -4638,6 +4643,11 @@
 "id": "nature-habitats",
 "name": "Habitats",
 "description": "Habitats coloring pages show where animals find shelter, from a hollow in an oak tree to a beaver lodge in a pond. Look for two prairie dogs peeking out of their burrows, a caribou beside a tundra stream and a spreading acacia on the savanna."
+},
+{
+"id": "nature-houseplants",
+"name": "Houseplants",
+"description": "Houseplant coloring pages feature a snake plant and a succulent on a windowsill beneath a hanging basket. A monstera unfurls a new leaf in a ribbed pot, and a bromeliad sends up a tall spike of pointed bracts."
 },
 {
 "id": "nature-island",
@@ -4698,6 +4708,11 @@
 "id": "nature-sunset",
 "name": "Sunset",
 "description": "Sunset coloring pages follow the last rays of the day from a country road to a city waterfront. A smiling sun behind a tulip has wide spaces for younger children, while the desert canyon scene has layers of sandstone and flowering prickly pear."
+},
+{
+"id": "nature-terrarium",
+"name": "Terrarium",
+"description": "Terrarium coloring pages show miniature gardens under glass. A curling fern arches over two spotted mushrooms, with moss and smooth stones tucked around their stems."
 },
 {
 "id": "nature-volcano",
