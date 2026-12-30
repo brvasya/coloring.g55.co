@@ -3150,6 +3150,11 @@
 "description": "Candy coloring pages feature smiling gummy bears, striped candy corn and jelly beans spilling from a polka dot bag. Visit a shop with two lollipops on the roof, fill a gumball machine with color or pick a pattern for each twisted wrapper. A tray of candy hearts and a box of nine chocolate truffles offer smaller shapes to color."
 },
 {
+"id": "food-cheese",
+"name": "Cheese",
+"description": "Cheese coloring pages feature a Swiss cheese wedge perched on a round wheel. The large holes leave plenty of room to try different colors, and a thin band follows the curve of the rind."
+},
+{
 "id": "food-chinese",
 "name": "Chinese Food",
 "description": "Chinese food coloring pages bring a bowl of wide noodles, crisp spring rolls and a pot of tea to the table. Match the flowers across the tea set and bowl, or give each blossom its own colors."
@@ -3695,6 +3700,11 @@
 "description": "Fourth of July coloring pages feature stars, stripes and fireworks for Independence Day. A parade hat has a wide brim and a band of three stars, with curling streamers on either side."
 },
 {
+"id": "holiday-anzac-day",
+"name": "ANZAC Day",
+"description": "ANZAC Day coloring pages bring together Australian symbols of remembrance. A slouch hat with a rising sun badge sits above a pair of poppies and a sprig of rosemary."
+},
+{
 "id": "holiday-arbor-day",
 "name": "Arbor Day",
 "description": "Arbor Day coloring pages celebrate planting trees. A young sapling, a shovel and a freshly dug hole show what goes into giving a new tree a place to grow."
@@ -3775,6 +3785,11 @@
 "description": "Ganesha and a plate of modak sweets mark the festival of Ganesh Chaturthi. The fine lines of the crown contrast with the wide spaces in the elephant ears and trunk."
 },
 {
+"id": "holiday-gudi-padwa",
+"name": "Gudi Padwa",
+"description": "Gudi Padwa coloring pages feature the festive gudi raised for the Marathi New Year. A garland hangs under an upturned pot, and a long cloth with a striped border flutters beside the bamboo pole."
+},
+{
 "id": "holiday-hanukkah",
 "name": "Hanukkah",
 "description": "Hanukkah coloring pages show a boy opening a bag of gelt and a girl serving potato latkes. A Star of David hangs from a bow around nine striped candles. A plate of jelly doughnuts includes one cut open to show the filling."
@@ -3813,6 +3828,11 @@
 "id": "holiday-lohri",
 "name": "Lohri",
 "description": "The Lohri bonfire has three broad layers of flame to color. Smaller patterns appear on the bowl of popcorn, the peanut shells and the round ends of the logs."
+},
+{
+"id": "holiday-loy-krathong",
+"name": "Loy Krathong",
+"description": "Loy Krathong coloring pages celebrate Thailand’s festival of floating baskets. A candle rises from a ring of flowers and pointed leaf folds, with ripples spreading out beneath the full moon."
 },
 {
 "id": "holiday-makar-sankranti",
@@ -3895,6 +3915,11 @@
 "description": "Rosh Hashanah coloring pages bring together a shofar, an apple and a jar of honey. The curved bands on the horn leave wide spaces to color, while the seeds in the apple slice and the bow around the jar are much smaller."
 },
 {
+"id": "holiday-seollal",
+"name": "Seollal",
+"description": "Seollal coloring pages explore Korean Lunar New Year traditions through a bowl of tteokguk and a lucky pouch. Oval rice cakes float in the soup, and a flower decorates the pouch."
+},
+{
 "id": "holiday-sinterklaas",
 "name": "Sinterklaas",
 "description": "Sinterklaas coloring pages show the Dutch gift giver riding his horse. The long curves of his cape and the horse’s mane contrast with the small circles on the bridle and the straight lines of the cross on his miter."
@@ -3943,6 +3968,11 @@
 "id": "holiday-veterans-day",
 "name": "Veterans Day",
 "description": "Veterans Day coloring pages feature a smiling veteran in dress uniform, a star medal between laurel branches and a service cap resting on a striped heart. The simple heart design has broad spaces, while the portrait includes smaller details on the jacket and cap."
+},
+{
+"id": "holiday-victoria-day",
+"name": "Victoria Day",
+"description": "Victoria Day coloring pages pair a royal crown with the maple leaf of Canada. Two fireworks burst above the crown, scattering stars on either side of the cross."
 },
 {
 "id": "holiday-yom-kippur",
