@@ -3055,6 +3055,11 @@
 "description": "An empty flower pot sits in a shallow saucer with a band of three daisies around its sides. The open rim leaves space to draw stems and flowers above the patterned pot."
 },
 {
+"id": "flower-primrose",
+"name": "Primrose",
+"description": "Primrose coloring pages show the notched petals and star-shaped centers of the flowers. A small bud rises from a rosette of scalloped leaves beneath three open blooms."
+},
+{
 "id": "flower-rhododendron",
 "name": "Rhododendron",
 "description": "Rhododendron blossoms grow in clusters. The open flowers on this branch have wavy edges and rows of small spots to color, while the long leaves offer larger spaces on both sides of each vein."
@@ -3068,6 +3073,11 @@
 "id": "flower-shop",
 "name": "Flower Shop",
 "description": "A flower shop with a daisy sign displays three vases under a scalloped awning. Potted tulips stand by the door, and a window box sits beneath the peak of the roof."
+},
+{
+"id": "flower-snapdragon",
+"name": "Snapdragon",
+"description": "Snapdragon coloring pages show how the two lips of each flower fit together. Follow the tall stem from the long, narrow leaves past five ruffled blooms to the closed buds at the tip."
 },
 {
 "id": "flower-sunflower",
@@ -3088,6 +3098,11 @@
 "id": "flower-violet",
 "name": "Violet Flower",
 "description": "A violet in full bloom grows beside a nodding bud. Five rounded petals meet at a small center above a pair of heart-shaped leaves."
+},
+{
+"id": "flower-wisteria",
+"name": "Wisteria",
+"description": "Wisteria coloring pages feature hanging clusters of flowers on a woody vine. Large petals overlap near the top of each cluster, with smaller buds trailing down between sprays of pointed leaves."
 },
 {
 "id": "flower-zinnia",
@@ -3968,6 +3983,11 @@
 "id": "holiday-tanabata",
 "name": "Tanabata",
 "description": "Tanabata coloring pages celebrate Japan’s Star Festival with bamboo and paper decorations. The long wish strips, called tanzaku, have room for a pattern or a wish of your own."
+},
+{
+"id": "holiday-tet",
+"name": "Tết",
+"description": "Tết coloring pages celebrate Vietnamese New Year with square bánh chưng wrapped in leaves. A pair of mandarins and a vase of peach blossoms share the round tray with the rice cakes."
 },
 {
 "id": "holiday-thanksgiving",
