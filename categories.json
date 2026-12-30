@@ -5525,6 +5525,11 @@
 "description": "Squishy dumpling coloring pages follow a round toy with a pleated top from its star clasp case to a crescent moon bed. Holiday pictures tuck the dumpling into a pumpkin pail and a snowflake stocking."
 },
 {
+"id": "squishies-needoh",
+"name": "NeeDoh",
+"description": "A NeeDoh stress ball bulges around a tight grip, and three Cool Cats balance in a stack. For Halloween, a gummy bear wears a witch hat. A Santa hat gives the Nice Cube a Christmas look."
+},
+{
 "id": "squishmallows",
 "name": "Squishmallows",
 "description": "Squishmallows coloring pages feature round plush characters with simple faces, bold outlines, and large areas to color. The collection includes Cam the Calico Cat, Archie the Axolotl, Connor the Cow, and Wendy the Frog alongside food characters such as Bernice the Boba Tea and Scarlet the Strawberry. Halloween designs feature a bat, a ghost, and a pumpkin, while Christmas and Easter pages add gifts and decorated eggs. The gallery includes single-character portraits and group scenes that can be printed or downloaded as PNGs."
@@ -5745,6 +5750,16 @@
 "description": "Fidget toys coloring pages feature a lightning bolt spinner, a heart-shaped Pop It and a cube with buttons and a switch. Try a different color for each link of the chain or match the two faces on a Simple Dimple keychain."
 },
 {
+"id": "toys-jellycat",
+"name": "Jellycat",
+"description": "Jellycat plush toys range from a floppy-eared bunny with flowered feet to a dragon curled around a heart pillow. A coffee cup and croissant sit side by side, while Ricky Rain Frog peeks out of a Christmas tree costume."
+},
+{
+"id": "toys-monchhichi",
+"name": "Monchhichi",
+"description": "A seated Monchhichi doll wears a bib with two cherries and a scalloped edge. Small details like the freckles and leaf veins contrast with the wide patches of fur around the face and feet."
+},
+{
 "id": "toys-play-doh",
 "name": "Play-Doh",
 "description": "Play-Doh coloring pages bring the dough and its tools together. Pick a color for the swirl in the tub, then find the star cutter and the shape it leaves in a flat piece of dough."
@@ -5758,6 +5773,11 @@
 "id": "toys-slime",
 "name": "Slime",
 "description": "Slime coloring pages follow a stream of beads and stars from a tipped tub into a puddle. A smiling blob peeks out of a strawberry jar, while a monster with three eyes and two fangs melts into a pool of its own."
+},
+{
+"id": "toys-sonny-angel",
+"name": "Sonny Angel",
+"description": "Sonny Angel peeks over a cloud in a rabbit hat. The long ears and broad cloud leave plenty of room for color, with smaller shapes in the feathers and the four-leaf clover."
 },
 {
 "id": "transformers",
