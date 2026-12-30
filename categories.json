@@ -5760,6 +5760,11 @@
 "description": "Fidget toys coloring pages feature a lightning bolt spinner, a heart-shaped Pop It and a cube with buttons and a switch. Try a different color for each link of the chain or match the two faces on a Simple Dimple keychain."
 },
 {
+"id": "toys-hirono",
+"name": "Hirono",
+"description": "Hirono coloring pages feature the freckled figure dressed as the Little Prince. His long scarf blows out to one side, leaving two broad ribbons to color beside his belted suit."
+},
+{
 "id": "toys-jellycat",
 "name": "Jellycat",
 "description": "Jellycat plush toys range from a floppy-eared bunny with flowered feet to a dragon curled around a heart pillow. A coffee cup and croissant sit side by side, while Ricky Rain Frog peeks out of a Christmas tree costume."
@@ -5783,6 +5788,11 @@
 "id": "toys-slime",
 "name": "Slime",
 "description": "Slime coloring pages follow a stream of beads and stars from a tipped tub into a puddle. A smiling blob peeks out of a strawberry jar, while a monster with three eyes and two fangs melts into a pool of its own."
+},
+{
+"id": "toys-smiski",
+"name": "Smiski",
+"description": "Smiski coloring pages start with a quiet bedtime story. Look for the crescent moon on the book cover and three stars above the little round head."
 },
 {
 "id": "toys-sonny-angel",
