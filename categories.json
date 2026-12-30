@@ -3755,6 +3755,11 @@
 "description": "Eid coloring pages feature flower-shaped patterns on Eid al-Fitr cookies and a sheep with curling horns for Eid al-Adha. Look for crescent moons on the mosque domes, above the hillside and on a small envelope."
 },
 {
+"id": "holiday-epiphany",
+"name": "Epiphany",
+"description": "Epiphany coloring pages show the gifts of the Magi beneath the Star of Bethlehem and a Mexican Rosca de Reyes. Look for the little stars on the incense vessel and the crown at the center of the Three Kings Day bread."
+},
+{
 "id": "holiday-fathers-day",
 "name": "Father's Day",
 "description": "Father’s Day coloring pages feature a dad in a crown, a father and daughter touching noses and a father and son in matching baseball caps. A pair of teddy bears wear bow ties. For a gift, color a shirt-shaped card or a necktie decorated with stars."
@@ -3833,6 +3838,11 @@
 "id": "holiday-new-year",
 "name": "New Year",
 "description": "New Year coloring pages cover the countdown to midnight with printable pictures of clocks, fireworks, and the Times Square ball drop. The collection includes Happy New Year lettering, a 2027 design, a January 1 calendar, and a child writing resolutions. Other scenes show family celebrations, children blowing party horns, and dancers under a disco ball. Simple designs feature balloons, bells, and party hats, while a mandala, fireworks over famous landmarks, and festive animals offer different shapes and details to color."
+},
+{
+"id": "holiday-nowruz",
+"name": "Nowruz",
+"description": "Nowruz coloring pages celebrate the Persian New Year with a Haft-Seen display. A bow gathers the fresh sprouts in front of an oval mirror. Flower patterns link the vase, the dish and one of the decorated eggs."
 },
 {
 "id": "holiday-onam",
