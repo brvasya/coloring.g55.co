@@ -5575,6 +5575,11 @@
 "description": "Hockey coloring pages feature a goalie guarding the net, a striped jersey with gloves and a taped stick beside a puck. Try a team color on the jersey stripes and repeat it on the goalie’s pads."
 },
 {
+"id": "sports-jiu-jitsu",
+"name": "Jiu Jitsu",
+"description": "Jiu jitsu coloring pages bring the details of a training uniform into view. Look for the triangular patches on the sleeves of a kneeling student and the narrow stripes near the tip of his belt."
+},
+{
 "id": "sports-karate",
 "name": "Karate",
 "description": "Karate coloring pages show a student performing a standing bow. The overlapping collar, knotted belt and folded cuffs divide the uniform into broad areas and narrow bands."
@@ -5603,6 +5608,11 @@
 "id": "sports-swimming",
 "name": "Swimming",
 "description": "Swimming coloring pages take you into a pool lane with a young swimmer. Rows of floats stretch into the distance on either side of the swim cap, and splashes rise above the ripples."
+},
+{
+"id": "sports-taekwondo",
+"name": "Taekwondo",
+"description": "A young taekwondo student demonstrates a side kick in a helmet and padded vest. The round targets on the vest and the long ends of the knotted belt give you places to add team colors."
 },
 {
 "id": "sports-tennis",
