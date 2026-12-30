@@ -2970,6 +2970,11 @@
 "description": "Two trumpet-shaped amaryllis flowers open above a potted bulb. A small bud stands between the blossoms, while long leaves curve away from the stalk."
 },
 {
+"id": "flower-anemone",
+"name": "Anemone",
+"description": "Anemone flowers have broad petals around a circle of slender stamens. The poppy anemone drawing pairs a fully open bloom with a nodding bud, both rising from a cluster of finely divided leaves."
+},
+{
 "id": "flower-bluebonnet",
 "name": "Bluebonnet",
 "description": "A Texas bluebonnet grows in a tall spike with small buds at the tip and open flowers below. The printable drawing shows the folded petals and two fans of pointed leaflets near the base."
@@ -3015,6 +3020,11 @@
 "description": "Hibiscus coloring pages show the rippled edges of tropical blossoms. See how the broad petals overlap when you look at the same kind of flower from the front and the side."
 },
 {
+"id": "flower-honeysuckle",
+"name": "Honeysuckle",
+"description": "Honeysuckle flowers have long tubes that flare open at the tips. On this sprig, two pairs of blooms curve away from the stem between broad leaves with fine branching veins."
+},
+{
 "id": "flower-jasmine",
 "name": "Jasmine Flower",
 "description": "A leafy jasmine sprig arches over three star-shaped blossoms and a slender bud. Each open flower has five pointed petals with fine lines around the center."
@@ -3045,6 +3055,11 @@
 "description": "An empty flower pot sits in a shallow saucer with a band of three daisies around its sides. The open rim leaves space to draw stems and flowers above the patterned pot."
 },
 {
+"id": "flower-rhododendron",
+"name": "Rhododendron",
+"description": "Rhododendron blossoms grow in clusters. The open flowers on this branch have wavy edges and rows of small spots to color, while the long leaves offer larger spaces on both sides of each vein."
+},
+{
 "id": "flower-rose",
 "name": "Rose",
 "description": "Rose coloring pages show how tightly curled petals open into wider layers around a bloom. In the overhead view of a floating rose, two loose petals drift on the water below the flower."
@@ -3058,6 +3073,11 @@
 "id": "flower-sunflower",
 "name": "Sunflower",
 "description": "Sunflower coloring pages pair the broad petals of a fully open flower with the tightly folded shapes of a bud. Small seed outlines leave room to add a pattern of your own."
+},
+{
+"id": "flower-sweet-pea",
+"name": "Sweet Pea",
+"description": "Sweet pea flowers have ruffled petals that open like wings. Look for the folded center of each blossom and follow the thin tendril as it curls away from the leaves."
 },
 {
 "id": "flower-tulip",
