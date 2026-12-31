@@ -6390,6 +6390,11 @@
 "description": "Bus coloring pages feature a vintage coach ready for a trip. Its divided windshield, long row of side windows and striped body leave plenty of room to design a paint scheme."
 },
 {
+"id": "vehicles-cadillac",
+"name": "Cadillac",
+"description": "Cadillac coloring pages pair a classic convertible by the sea with an Escalade on a curving city road. Compare the pointed lights on the convertible’s tail fins with the long strips of light beside the SUV’s grille."
+},
+{
 "id": "vehicles-car",
 "name": "Car",
 "description": "Car coloring pages feature printable everyday vehicles, classic models, performance cars, taxis, and off-road adventures. A hatchback on a city street, a police car by its station, and a limousine outside a hotel introduce familiar road scenes. Other designs focus on a lowrider's hydraulic suspension, a hot rod's exposed engine, drifting, rally racing, and an electric charging stop. Named cars such as the Lamborghini Aventador and Ferrari F40 sit alongside convertibles, stock cars, and a rocky Jeep trail."
@@ -6643,6 +6648,11 @@
 "id": "vehicles-truck",
 "name": "Truck",
 "description": "Truck coloring pages bring together printable pickups, working vehicles, heavy transport, and off-road scenes. A dump truck unloads dirt, a fire engine waits by its station, an ice cream truck opens its serving window, and a logging truck carries timber. Named pickup designs include Ford, Chevrolet, Ram, Toyota, and Tesla models. Camper towing, muddy trails, rocky climbs, a two-level car transporter, and a cabover semi entering a freight yard show different truck uses and configurations."
+},
+{
+"id": "vehicles-volkswagen",
+"name": "Volkswagen",
+"description": "Volkswagen coloring pages feature a split-window bus by a lighthouse, a cargo van beside three packages and a Passat under a willow. A wind turbine rises over a hill behind the electric ID.4."
 },
 {
 "id": "video-game",
