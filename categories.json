@@ -5225,6 +5225,11 @@
 "description": "Energy coloring pages explore how water, wind and sunlight can supply electricity. Color a hydroelectric dam, a three-bladed wind turbine or a solar panel, then look for two of those energy sources at a cottage. A transmission tower carries power lines across the page, while a smiling balloon lifts scraps of paper with static electricity."
 },
 {
+"id": "science-fossils",
+"name": "Fossils",
+"description": "Fossil coloring pages show traces of ancient life preserved in rock. Follow the curve of a fern stem from its base to the pointed leaflet at the tip. Fine branching veins stand out against the broad, flat face of the stone."
+},
+{
 "id": "science-laboratory",
 "name": "Laboratory",
 "description": "Laboratory coloring pages bring together a microscope, a bubbling flask and a girl watching a model volcano erupt. Follow a beam of light through a prism or count the bubbles above a beaker."
