@@ -4795,9 +4795,19 @@
 "description": "Wetlands coloring pages follow winding channels through the reeds and into a cypress swamp. A turtle rests above an alligator on one page. Another shows the arching roots of a mangrove tree meeting the water."
 },
 {
+"id": "nba",
+"name": "NBA",
+"description": "NBA coloring pages feature basketball players and a championship celebration. Stephen Curry wears a jersey with a bridge emblem, Ja Morant poses beside a basketball, and LaMelo Ball wears a star pendant. Two players face off beneath a hoop, while an NBA Finals champion looks up at the ball on top of his trophy."
+},
+{
 "id": "nfl",
 "name": "NFL",
 "description": "NFL coloring pages feature American football helmets and team emblems. The Dallas Cowboys helmet has a large five-pointed star above the ear hole and a face mask that curves around the front."
+},
+{
+"id": "nfl-chicago-bears",
+"name": "Chicago Bears",
+"description": "Chicago Bears coloring pages bring together Staley Da Bear, the team’s wishbone C logo, a football helmet and two players in striped jerseys. Chicago’s skyline rises behind the mascot as he holds a football. The helmet close-up leaves room to color the face guard, chin strap and laces on the ball."
 },
 {
 "id": "nfl-players",
