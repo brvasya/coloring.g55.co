@@ -2375,6 +2375,11 @@
 "description": "JJ cuddles a teddy bear in this CoComelon drawing. Color the dots on his footed pajamas, the shark on his chest and the small bow around the bear’s neck."
 },
 {
+"id": "color-by-number",
+"name": "Color by Number",
+"description": "Color by number coloring pages pair original pictures with an easy-to-read numbered color key. This butterfly has hearts, curled wing sections and six colors to match to its numbered spaces."
+},
+{
 "id": "community-helpers",
 "name": "Community Helpers",
 "description": "Community Helpers coloring pages show people at work and the tools they use. A teacher holds up a picture book, a police officer signals traffic to stop, and a doctor gives a teddy bear a checkup. Look for the wrench, dental mirror and rolled plans in the other portraits."
@@ -2388,6 +2393,11 @@
 "id": "community-helpers-teacher",
 "name": "Teacher",
 "description": "A teacher at a globe, a guitar lesson and a gym teacher with a soccer ball show different parts of a school day. Color a bouquet of pencils and daisies for teacher appreciation, or draw a lesson on the empty classroom board."
+},
+{
+"id": "connect-the-dots",
+"name": "Connect the Dots",
+"description": "Connect the dots coloring pages include numbered paths to complete before coloring the picture. Follow the dots in order, close the outline as directed and color the illustration."
 },
 {
 "id": "construction",
@@ -4318,6 +4328,11 @@
 "id": "mayan",
 "name": "Mayan",
 "description": "Mayan coloring pages begin with a temple at Tikal rising above the treetops. A toucan on a branch fills the foreground, its long curved bill crossing the straight lines of the temple stairs."
+},
+{
+"id": "mazes",
+"name": "Mazes",
+"description": "Printable maze coloring pages combine an illustrated scene with a pathfinding puzzle. Follow the maze from the marked entrance to the finish and color the pictures."
 },
 {
 "id": "mcdonalds",
@@ -6783,6 +6798,11 @@
 "id": "wolfoo",
 "name": "Wolfoo",
 "description": "Wolfoo coloring pages feature the little wolf with pointed ears, round cheeks and a bushy tail. In the beach ball scene, broad stripes and a plain T-shirt leave plenty of room for kids to choose their own colors."
+},
+{
+"id": "word-search",
+"name": "Word Search",
+"description": "Printable word search coloring pages combine themed letter puzzles with pictures to color. Find words in the grid using the directions and word bank, then color the illustration."
 },
 {
 "id": "wwe",
