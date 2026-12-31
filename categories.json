@@ -5235,6 +5235,11 @@
 "description": "Fossil coloring pages show traces of ancient life preserved in rock. Follow the curve of a fern stem from its base to the pointed leaflet at the tip. Fine branching veins stand out against the broad, flat face of the stone."
 },
 {
+"id": "science-geology",
+"name": "Geology",
+"description": "Geology coloring pages show how rock layers bend in a mountain and how waves carve an arch along the coast. Look inside a volcano, follow two plates as they move apart beneath the ocean, or color the layers of the Earth from the thin crust to the inner core."
+},
+{
 "id": "science-laboratory",
 "name": "Laboratory",
 "description": "Laboratory coloring pages bring together a microscope, a bubbling flask and a girl watching a model volcano erupt. Follow a beam of light through a prism or count the bubbles above a beaker."
