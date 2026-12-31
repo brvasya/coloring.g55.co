@@ -6465,6 +6465,11 @@
 "description": "In this garbage truck coloring page, a recycling truck pulls up beside a crate of bottles and paper. Three arrows on the truck form the recycling symbol."
 },
 {
+"id": "vehicles-gmc",
+"name": "GMC",
+"description": "GMC coloring pages include a vintage pickup loaded with pumpkins, a Sierra crew cab and a lifted truck with its front axle in view. Find six maple leaves around the Yukon and a tall cactus beside the motorhome."
+},
+{
 "id": "vehicles-helicopter",
 "name": "Helicopter",
 "description": "Helicopter coloring pages show a helicopter in flight above the mountains. The side view makes it easy to spot the cockpit windows, landing skids and two different rotors."
@@ -6598,6 +6603,11 @@
 "id": "vehicles-sports-car",
 "name": "Sports Car",
 "description": "Sports car coloring pages show two different views of performance cars. Follow the stripe down the nose of an open two-seater on a hill road, or color the rear wing and twin exhaust pipes of a supercar on display."
+},
+{
+"id": "vehicles-subaru",
+"name": "Subaru",
+"description": "Subaru coloring pages take a BRZ around a racetrack and an Outback to a waterfall with a canoe on its roof. Spot the Forester by a tent, the Impreza beside a streetlamp and the Solterra under solar panels."
 },
 {
 "id": "vehicles-tesla",
