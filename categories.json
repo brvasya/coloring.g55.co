@@ -6345,6 +6345,11 @@
 "description": "Look inside an ambulance through its open rear doors. The stretcher, wall monitor and overhead cabinets have small details to color alongside the broad side panels and roof lights."
 },
 {
+"id": "vehicles-aston-martin",
+"name": "Aston Martin",
+"description": "Aston Martin coloring pages feature a classic DB5 in front of a stone bridge. Follow the curve of the grille between the round headlights and pick out the individual spokes on the wheels."
+},
+{
 "id": "vehicles-atv",
 "name": "ATV",
 "description": "A four-wheeler carries a bundle of logs through a clearing. The ATV’s chunky tires, cargo racks and exposed springs give each part a different pattern to color."
@@ -6533,6 +6538,11 @@
 "id": "vehicles-lowrider",
 "name": "Lowrider",
 "description": "Lowrider coloring pages feature custom cars that sit close to the ground. On the Chicano lowrider, sweeping pinstripes follow the curves of the hood and fenders. Two roses sit below the front bumper."
+},
+{
+"id": "vehicles-mazda",
+"name": "Mazda",
+"description": "Mazda coloring pages take the CX-5 to a lakeside campsite and the RX-8 to a racetrack. The SUV faces you beside a tent, while the sports car shows its round taillights beneath a checkered flag."
 },
 {
 "id": "vehicles-mclaren",
