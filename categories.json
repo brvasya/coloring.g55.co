@@ -2390,9 +2390,19 @@
 "description": "Match the numbers to the color key under each Christmas picture. Try a stocking with a star, follow the stripes around a candy cane or find all six ornaments on the tree. Each sheet uses three to five colors."
 },
 {
+"id": "color-by-number-fantasy",
+"name": "Fantasy Color by Number",
+"description": "Follow a unicorn’s striped horn, a dragon’s spiky neck or the scalloped bands on a mermaid’s tail. Each fantasy picture has a four-color key below it. Use your own colors for the little details without numbers."
+},
+{
 "id": "color-by-number-math",
 "name": "Math Color by Number",
 "description": "Math color by number worksheets turn arithmetic practice into pictures. Solve addition, subtraction, multiplication or division problems, then look up each answer in the color key. On the flower sheet, match equivalent fractions to color the petals, leaves and pot."
+},
+{
+"id": "color-by-number-valentine",
+"name": "Valentine Color by Number",
+"description": "Which heart matches the seal on the valentine envelope? Try the folded letter first, then follow the bands around a heart tied with a bow. Each picture has its own key for red, pink, blue and purple."
 },
 {
 "id": "color-by-number-winter",
@@ -6987,7 +6997,7 @@
 {
 "id": "word-search-mental-health",
 "name": "Mental Health Word Search",
-"description": "Explore feelings, coping skills, friendship and kindness with four printable word searches. Look for nine words across or down in each grid. After you finish, color the smiling cloud, the two friends, the open sketchbook or the bunny sharing a flower."
+"description": "Find nine words across or down in each mental health word search. Match feelings to faces, try an “I am” affirmation or think of something to put in the gratitude jar. Each puzzle includes a picture to color."
 },
 {
 "id": "wwe",
