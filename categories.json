@@ -6865,6 +6865,11 @@
 "description": "Find the names of nine sports, then try a puzzle about a single game. Look across or down for the gear, positions and moves used on the field, court or ice. Each word search includes a picture to color and a list of words to check off."
 },
 {
+"id": "word-search-months",
+"name": "Months of the Year Word Search",
+"description": "Find all twelve month names in one calendar puzzle or choose a word search for a single month. Each monthly sheet has nine words to find from left to right or top to bottom, with a seasonal picture to color above the letters."
+},
+{
 "id": "wwe",
 "name": "WWE",
 "description": "WWE coloring pages put Hulk Hogan and Stone Cold Steve Austin face to face in the ring. The portraits give you a closer look at Rey Mysterio’s mask, Cody Rhodes’ starry jacket and The Undertaker’s wide-brimmed hat. Look for flowers on both Roman Reigns’ lei and The Rock’s shirt, and a skull on Randy Orton’s shoulder."
