@@ -6955,6 +6955,11 @@
 "description": "Find nine words in each holiday word search, reading to the right or down. Look for coins and clover on St. Patrick’s Day or spot the drum and stars in the Fourth of July puzzle. Each grid has a picture to color and a word list underneath."
 },
 {
+"id": "word-search-history",
+"name": "History Word Search",
+"description": "Explore ancient Greece and American history through nine-word puzzles. Search for cities, presidents and people from Black history, or find words historians use to describe the past. Read across to the right or down, then color the picture above each grid."
+},
+{
 "id": "wwe",
 "name": "WWE",
 "description": "WWE coloring pages put Hulk Hogan and Stone Cold Steve Austin face to face in the ring. The portraits give you a closer look at Rey Mysterio’s mask, Cody Rhodes’ starry jacket and The Undertaker’s wide-brimmed hat. Look for flowers on both Roman Reigns’ lei and The Rock’s shirt, and a skull on Randy Orton’s shoulder."
