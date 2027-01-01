@@ -6125,6 +6125,11 @@
 "description": "Read a short sentence, circle the matching sight words and trace each word in lowercase letters. A blank line leaves room to write without a model. Color a frog on a lily pad, a kitten in a boot and other pictures that show how the words fit into a sentence."
 },
 {
+"id": "tracing-lines",
+"name": "Line Tracing",
+"description": "Practice one pencil movement at a time with horizontal, vertical, diagonal, curved and zigzag lines. Follow the solid example from each starting circle and trace the dashes. A tugboat, a rainbow and other pictures above the paths are ready to color."
+},
+{
 "id": "transformers",
 "name": "Transformers",
 "description": "Transformers coloring pages show how vehicle parts fit into a robot’s body. Look for the truck windows on Optimus Prime’s chest and the exhaust stacks beside his shoulders."
@@ -6898,6 +6903,11 @@
 "id": "word-search-disney",
 "name": "Disney Word Search",
 "description": "Find nine names or words in each Disney word search. Look across and down for characters from Toy Story, Frozen and other films, then color the picture above the puzzle."
+},
+{
+"id": "word-search-music",
+"name": "Music Word Search",
+"description": "Find nine words in each music puzzle by reading across to the right or down. Search for instruments, composers and choir parts, or choose a style such as jazz, country, hip hop or rock. Each puzzle has a picture to color and a word list below the grid."
 },
 {
 "id": "wwe",
