@@ -4400,6 +4400,11 @@
 "description": "Trace a route through a heart or help a dove deliver a sealed letter. Each Valentine maze has a marked start and finish and a picture to color above the paths."
 },
 {
+"id": "mazes-transportation",
+"name": "Transportation Mazes",
+"description": "Drive a car to the checkered flag, fly a plane to the runway or steer a ferry with a bus on board. Each transportation maze has a picture to color above the paths. The car has wide lanes, while the steam train takes a longer route through narrower passages."
+},
+{
 "id": "mcdonalds",
 "name": "McDonald’s",
 "description": "McDonald’s coloring pages feature a retro restaurant with twin arches, a Happy Meal with a toy race car and a Halloween Boo Bucket. Grimace appears with his arms open wide and on a shake topped with whipped cream."
@@ -7013,6 +7018,11 @@
 "id": "word-search-education",
 "name": "Education Word Search",
 "description": "Look for classroom objects, practice spelling words with double E or find the words for graduation day. Each school puzzle hides nine words running to the right or down and includes a picture to color."
+},
+{
+"id": "word-search-grammar",
+"name": "Grammar Word Search",
+"description": "Look for the verbs that describe a leaping frog or find nine adjectives for a pear and a strawberry. The parts of speech puzzle uses the words of a whole sentence. Each grammar word search has a picture to color and nine words hidden across or down."
 },
 {
 "id": "wwe",
