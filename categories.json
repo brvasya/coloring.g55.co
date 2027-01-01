@@ -4350,6 +4350,11 @@
 "description": "Printable maze coloring pages combine an illustrated scene with a pathfinding puzzle. Follow the maze from the marked entrance to the finish and color the pictures."
 },
 {
+"id": "mazes-christmas",
+"name": "Christmas Mazes",
+"description": "Trace a path from the top of each Christmas maze to the opening at the bottom. Try a short route with wide turns or work through the narrow passages under the sleigh. Color the Christmas picture above each puzzle."
+},
+{
 "id": "mcdonalds",
 "name": "McDonald’s",
 "description": "McDonald’s coloring pages feature a retro restaurant with twin arches, a Happy Meal with a toy race car and a Halloween Boo Bucket. Grimace appears with his arms open wide and on a shake topped with whipped cream."
@@ -6913,6 +6918,11 @@
 "id": "word-search-video-games",
 "name": "Video Game Word Search",
 "description": "Find game characters, items and places in these video game word searches. Each grid hides nine words that run to the right or down. Color the picture above the puzzle, from a Minecraft pig beside a hay bale to a parachute carrying a Fortnite supply drop."
+},
+{
+"id": "word-search-geography",
+"name": "Geography Word Search",
+"description": "Look for country names, cities and landforms in these geography word searches. Each puzzle has nine words hidden from left to right or top to bottom. Color the picture above the grid and see which clues you can spot in the drawing."
 },
 {
 "id": "wwe",
