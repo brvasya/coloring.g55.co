@@ -1,6 +1,31 @@
 {
 "pages": [
 {
+"id": "axolotl-addition-color-by-number-coloring-page",
+"title": "Axolotl Addition Color by Number Coloring Page",
+"description": "Two hearts float above a smiling axolotl with three gills on each side of its head. Add the numbers in each space and match the sum to a pencil below. Do the two hearts turn out the same color?"
+},
+{
+"id": "baby-dinosaur-subtraction-color-by-number-coloring-page",
+"title": "Baby Dinosaur Subtraction Color by Number Coloring Page",
+"description": "A baby dinosaur peeks out of a cracked egg between two stars. Start with the three big spots on the shell. Subtract the smaller number from the larger one in each spot, then use the color key to see how the answers compare."
+},
+{
+"id": "rainbow-kitten-multiplication-color-by-number-coloring-page",
+"title": "Rainbow Kitten Multiplication Color by Number Coloring Page",
+"description": "A kitten rests both paws on a rainbow that stretches from one cloud to the other. Multiply the numbers on the three bands to choose their colors. The clouds show 3 × 4 and 4 × 3. What happens when the factors switch places?"
+},
+{
+"id": "sea-turtle-division-color-by-number-coloring-page",
+"title": "Sea Turtle Division Color by Number Coloring Page",
+"description": "A sea turtle swims toward two bubbles with its front flippers spread wide. Solve the division problem in the center of the shell, then work your way around the six outer sections. Which flippers match the tiny tail?"
+},
+{
+"id": "butterfly-color-by-number-with-equivalent-fractions-coloring-page",
+"title": "Butterfly Color by Number with Equivalent Fractions Coloring Page",
+"description": "A butterfly has a heart on each upper wing and a large oval on each lower wing. Match each fraction on the butterfly to an equivalent fraction on a pencil below. Will the hearts marked 2/4 and 3/6 share a color?"
+},
+{
 "id": "rocket-multiplication-color-by-number-coloring-page",
 "title": "Rocket Multiplication Color by Number Coloring Page",
 "description": "A rocket lifts off with two fins and a burst of flame below its round window. Multiply the numbers in each section and find the product in the five-color key. The window rim already has a number, so you can color that narrow ring first."
