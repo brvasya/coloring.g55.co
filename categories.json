@@ -2380,6 +2380,11 @@
 "description": "Color by number coloring pages pair original pictures with an easy-to-read numbered color key. This butterfly has hearts, curled wing sections and six colors to match to its numbered spaces."
 },
 {
+"id": "color-by-number-christmas",
+"name": "Christmas Color by Number",
+"description": "Match the numbers to the color key under each Christmas picture. Try a stocking with a star, follow the stripes around a candy cane or find all six ornaments on the tree. Each sheet uses three to five colors."
+},
+{
 "id": "color-by-number-math",
 "name": "Math Color by Number",
 "description": "Math color by number worksheets turn arithmetic practice into pictures. Solve addition, subtraction, multiplication or division problems, then look up each answer in the color key. On the flower sheet, match equivalent fractions to color the petals, leaves and pot."
@@ -6100,6 +6105,11 @@
 "description": "Each letter tracing worksheet pairs a picture to color with a word that starts with the practice letter. Trace uppercase and lowercase letters separately and together, then write them on the blank line. Look for a boat on the waves, a sleeping cat and a duck beside a cattail."
 },
 {
+"id": "tracing-names",
+"name": "Name Tracing and Writing",
+"description": "Practice a name in pencil on wide handwriting lines. A grown-up can add a name for a child to trace or write it once as a model to copy. The dashed middle line helps with the height of lowercase letters."
+},
+{
 "id": "tracing-numbers",
 "name": "Number Tracing",
 "description": "Count ducklings, toy vehicles and fruit, then trace the number that matches each picture. Larger numbers use circles in ten-frames to show groups of ten and ones. Each worksheet includes dotted numerals, a blank line for independent writing and a picture to color."
@@ -6873,6 +6883,11 @@
 "id": "word-search-food",
 "name": "Food Word Search",
 "description": "Find the ingredients for a pizza, pick out fruit names or hunt for vegetables in a grid of letters. Each printable food word search has a picture to color and nine words hidden across or down. See which foods in the drawing also appear in the word bank."
+},
+{
+"id": "word-search-math",
+"name": "Math Word Search",
+"description": "Find number names, match words to the shapes above a grid or look for algebra terms under a balance scale. Each math word search has nine words to find from left to right or top to bottom and a picture to color."
 },
 {
 "id": "wwe",
