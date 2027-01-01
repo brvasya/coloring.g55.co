@@ -4360,6 +4360,11 @@
 "description": "Trace a path from the top of each Christmas maze to the opening at the bottom. Try a short route with wide turns or work through the narrow passages under the sleigh. Color the Christmas picture above each puzzle."
 },
 {
+"id": "mazes-winter",
+"name": "Winter Mazes",
+"description": "Find a path through winter mazes featuring a sliding penguin, a polar bear cub, snowflakes and winter sports. Start with the wide turns under the penguin or try the tighter passages beneath the crossed skis. Color the snowy scenes after you finish."
+},
+{
 "id": "mcdonalds",
 "name": "McDonald’s",
 "description": "McDonald’s coloring pages feature a retro restaurant with twin arches, a Happy Meal with a toy race car and a Halloween Boo Bucket. Grimace appears with his arms open wide and on a shake topped with whipped cream."
@@ -5295,6 +5300,11 @@
 "description": "Rainbow Friends coloring pages bring Blue, Green, Orange, Purple, Red, and Cyan together in printable character portraits and game-inspired encounters. Featured details include Blue's tilted crown, Green's googly eyes, Orange's pointed teeth, and Purple emerging through a floor vent. Scenes also show Red operating a remote, a player hiding inside a cardboard box, and Orange waiting near a roller coaster track. Group arrangements sit alongside individual designs set in hallways, playrooms, tunnels, and outdoor areas."
 },
 {
+"id": "roblox-steal-a-brainrot",
+"name": "Steal a Brainrot",
+"description": "Color a scene from the Roblox game Steal a Brainrot. Noob dashes out of a base with Strawberry Elephant overhead. The blocky shapes leave plenty of room for color, from the avatar’s boots to the seeds and leaves on the elephant."
+},
+{
 "id": "robot",
 "name": "Robot",
 "description": "Robot coloring pages feature machines on wheels, treads and jointed legs. A repair robot holds a wrench, a mechanical cat has a plug for a tail, and a giant robot towers over three buildings. Choose a simple one-wheel design or tackle the rivets, claws and armor plates on a robot shark, dragon or dinosaur."
@@ -6135,6 +6145,11 @@
 "description": "Read a short sentence, circle the matching sight words and trace each word in lowercase letters. A blank line leaves room to write without a model. Color a frog on a lily pad, a kitten in a boot and other pictures that show how the words fit into a sentence."
 },
 {
+"id": "tracing-sentences",
+"name": "Sentence Tracing and Handwriting",
+"description": "Practice writing complete sentences about a sleeping fox and a sailboat. Follow the dashed letters or copy a solid example onto the lines below it. Each picture gives a clue about what the sentences say."
+},
+{
 "id": "tracing-lines",
 "name": "Line Tracing",
 "description": "Practice one pencil movement at a time with horizontal, vertical, diagonal, curved and zigzag lines. Follow the solid example from each starting circle and trace the dashes. A tugboat, a rainbow and other pictures above the paths are ready to color."
@@ -6927,7 +6942,7 @@
 {
 "id": "word-search-geography",
 "name": "Geography Word Search",
-"description": "Look for country names, cities and landforms in these geography word searches. Each puzzle has nine words hidden from left to right or top to bottom. Color the picture above the grid and see which clues you can spot in the drawing."
+"description": "Look for country names, cities and landforms in these geography word searches. Find nine words in the smaller grids or try all 50 US states in the large puzzle. Read from left to right or top to bottom. Color the picture above the grid and see which clues you can spot in the drawing."
 },
 {
 "id": "wwe",
