@@ -6910,6 +6910,11 @@
 "description": "Find nine words in each music puzzle by reading across to the right or down. Search for instruments, composers and choir parts, or choose a style such as jazz, country, hip hop or rock. Each puzzle has a picture to color and a word list below the grid."
 },
 {
+"id": "word-search-video-games",
+"name": "Video Game Word Search",
+"description": "Find game characters, items and places in these video game word searches. Each grid hides nine words that run to the right or down. Color the picture above the puzzle, from a Minecraft pig beside a hay bale to a parachute carrying a Fortnite supply drop."
+},
+{
 "id": "wwe",
 "name": "WWE",
 "description": "WWE coloring pages put Hulk Hogan and Stone Cold Steve Austin face to face in the ring. The portraits give you a closer look at Rey Mysterio’s mask, Cody Rhodes’ starry jacket and The Undertaker’s wide-brimmed hat. Look for flowers on both Roman Reigns’ lei and The Rock’s shirt, and a skull on Randy Orton’s shoulder."
