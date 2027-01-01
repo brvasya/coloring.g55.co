@@ -2430,6 +2430,11 @@
 "description": "Connect the dots coloring pages include numbered paths to complete before coloring the picture. Follow the dots in order, close the outline as directed and color the illustration."
 },
 {
+"id": "connect-the-dots-animals",
+"name": "Animal Connect the Dots",
+"description": "Join the numbered dots to draw a kitten’s pointed ears, a shark’s fins or a bunny’s round cheeks. The puzzles range from 18 to 28 dots. Use the picture above each outline to add details of your own."
+},
+{
 "id": "construction",
 "name": "Construction",
 "description": "Construction coloring pages show a tower crane lifting a beam and a tracked excavator digging a trench. Look for the cables that hold the beam and the joints that let the excavator bend its arm."
@@ -4388,6 +4393,11 @@
 "id": "mazes-winter",
 "name": "Winter Mazes",
 "description": "Find a path through winter mazes featuring a sliding penguin, a polar bear cub, snowflakes and winter sports. Start with the wide turns under the penguin or try the tighter passages beneath the crossed skis. Color the snowy scenes after you finish."
+},
+{
+"id": "mazes-valentine",
+"name": "Valentine Mazes",
+"description": "Trace a route through a heart or help a dove deliver a sealed letter. Each Valentine maze has a marked start and finish and a picture to color above the paths."
 },
 {
 "id": "mcdonalds",
@@ -6998,6 +7008,11 @@
 "id": "word-search-mental-health",
 "name": "Mental Health Word Search",
 "description": "Find nine words across or down in each mental health word search. Match feelings to faces, try an “I am” affirmation or think of something to put in the gratitude jar. Each puzzle includes a picture to color."
+},
+{
+"id": "word-search-education",
+"name": "Education Word Search",
+"description": "Look for classroom objects, practice spelling words with double E or find the words for graduation day. Each school puzzle hides nine words running to the right or down and includes a picture to color."
 },
 {
 "id": "wwe",
