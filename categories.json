@@ -6080,6 +6080,11 @@
 "description": "Practice lowercase cursive letters with an alpaca, an iguana, a snail, a hedgehog and a jellyfish. Each printable sheet starts with a solid letter and dotted strokes to trace. The last line leaves room to write independently."
 },
 {
+"id": "tracing-cvc-words",
+"name": "CVC Word Tracing",
+"description": "CVC word tracing worksheets pair a picture and a short sentence with three-letter words that follow a consonant, vowel, consonant pattern. Find words with the same ending or short vowel sound, trace the dotted letters and write each word on the lines."
+},
+{
 "id": "tracing-sight-words",
 "name": "Sight Word Tracing",
 "description": "Read a short sentence, circle the matching sight words and trace each word in lowercase letters. A blank line leaves room to write without a model. Color a frog on a lily pad, a kitten in a boot and other pictures that show how the words fit into a sentence."
