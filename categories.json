@@ -2435,6 +2435,11 @@
 "description": "Join the numbered dots to draw a kitten’s pointed ears, a shark’s fins or a bunny’s round cheeks. The puzzles range from 18 to 28 dots. Use the picture above each outline to add details of your own."
 },
 {
+"id": "connect-the-dots-christmas",
+"name": "Christmas Connect the Dots",
+"description": "Count from 1 to 20 to draw a Christmas bell, or follow 32 dots around a reindeer’s antlers and ears. Each puzzle has a small picture to color and a numbered outline to finish. Start with the 16-dot stocking for a shorter puzzle."
+},
+{
 "id": "construction",
 "name": "Construction",
 "description": "Construction coloring pages show a tower crane lifting a beam and a tracked excavator digging a trench. Look for the cables that hold the beam and the joints that let the excavator bend its arm."
