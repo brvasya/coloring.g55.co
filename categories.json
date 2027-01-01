@@ -6895,6 +6895,11 @@
 "description": "Spot a magnet, a sprout or a volcano above each puzzle, then look for nine science words in the grid. Choose a topic such as biology, chemistry or physics and read from left to right or top to bottom."
 },
 {
+"id": "word-search-disney",
+"name": "Disney Word Search",
+"description": "Find nine names or words in each Disney word search. Look across and down for characters from Toy Story, Frozen and other films, then color the picture above the puzzle."
+},
+{
 "id": "wwe",
 "name": "WWE",
 "description": "WWE coloring pages put Hulk Hogan and Stone Cold Steve Austin face to face in the ring. The portraits give you a closer look at Rey Mysterio’s mask, Cody Rhodes’ starry jacket and The Undertaker’s wide-brimmed hat. Look for flowers on both Roman Reigns’ lei and The Rock’s shirt, and a skull on Randy Orton’s shoulder."
