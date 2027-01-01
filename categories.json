@@ -4355,6 +4355,11 @@
 "description": "Printable maze coloring pages combine an illustrated scene with a pathfinding puzzle. Follow the maze from the marked entrance to the finish and color the pictures."
 },
 {
+"id": "mazes-animals",
+"name": "Animal Mazes",
+"description": "Follow the twists and turns of these printable animal mazes. A sea turtle swims between strands of seaweed, a butterfly visits a flower and a little dinosaur runs toward a cracked egg. Color the animals and trace a path between the two openings in each puzzle."
+},
+{
 "id": "mazes-christmas",
 "name": "Christmas Mazes",
 "description": "Trace a path from the top of each Christmas maze to the opening at the bottom. Try a short route with wide turns or work through the narrow passages under the sleigh. Color the Christmas picture above each puzzle."
