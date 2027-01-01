@@ -6095,6 +6095,11 @@
 "description": "Each letter tracing worksheet pairs a picture to color with a word that starts with the practice letter. Trace uppercase and lowercase letters separately and together, then write them on the blank line. Look for a boat on the waves, a sleeping cat and a duck beside a cattail."
 },
 {
+"id": "tracing-numbers",
+"name": "Number Tracing",
+"description": "Count ducklings, toy vehicles and fruit, then trace the number that matches each picture. Larger numbers use circles in ten-frames to show groups of ten and ones. Each worksheet includes dotted numerals, a blank line for independent writing and a picture to color."
+},
+{
 "id": "tracing-sight-words",
 "name": "Sight Word Tracing",
 "description": "Read a short sentence, circle the matching sight words and trace each word in lowercase letters. A blank line leaves room to write without a model. Color a frog on a lily pad, a kitten in a boot and other pictures that show how the words fit into a sentence."
