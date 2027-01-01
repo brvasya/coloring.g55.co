@@ -5,6 +5,11 @@
 },
 "categories": [
 {
+"id": "tracing-words",
+"name": "Word Tracing",
+"description": "Trace the names of kitchen objects, colors and numbers, or practice writing all seven days and twelve months. Each row starts with a solid example and gives you dashed letters to follow. Match the words to pictures you can color, from five stars to a shelf of dishes."
+},
+{
 "id": "abstract",
 "name": "Abstract",
 "description": "Abstract coloring pages range from a few sweeping curves to a twisting grid and a triangle that seems to turn inside out. Follow spirals through an owl’s wings, a flower and the roots of a tree, or pick out new shapes where circles and straight lines overlap. The hanging mobile has wide open spaces, while the branching seed pods offer finer details."
