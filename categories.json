@@ -5,6 +5,11 @@
 },
 "categories": [
 {
+"id": "word-search-hobbies",
+"name": "Hobbies Word Search",
+"description": "Find nine words in each puzzle, reading across to the right or down. Try a mix of hobbies or pick a favorite activity such as gardening, sewing, knitting, crochet, quilting or jewelry making. Each sheet includes a picture to color and a word bank."
+},
+{
 "id": "travel-vacation",
 "name": "Vacation",
 "description": "Pack a suitcase for spring break, float along a water park’s lazy river or spend a summer afternoon in a hammock. Other vacation scenes show a pool party, a family portrait in the mountains and a snowy chalet with skis and a sled."
