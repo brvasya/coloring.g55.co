@@ -5,6 +5,11 @@
 },
 "categories": [
 {
+"id": "word-search-money",
+"name": "Money Word Search",
+"description": "Explore coins, banking and everyday choices about money with illustrated word searches. Start with the names of coins, then try a puzzle about budgeting, world currencies or how a market works. Each grid hides nine words across and down."
+},
+{
 "id": "word-search-wedding",
 "name": "Wedding Word Search",
 "description": "Find words about a proposal, a bridal shower and a wedding ceremony in these printable puzzles. Each sheet has nine words to find across or down and a picture to color, from a diamond ring to a keepsake album."
