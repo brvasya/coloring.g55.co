@@ -5,6 +5,11 @@
 },
 "categories": [
 {
+"id": "color-by-number-sports",
+"name": "Sports Color by Number",
+"description": "Use the number keys to color a striped soccer jersey, a baseball and bat, a football, a basketball and a hockey stick with a puck. The basketball needs just two colors. Try four on the trophy and striped ball."
+},
+{
 "id": "word-search-weather",
 "name": "Weather Word Search",
 "description": "Look for the seven colors of a rainbow, follow the spiral of a hurricane and learn the names of clouds. Each weather puzzle has nine words to find across or down and a picture to color above the grid."
