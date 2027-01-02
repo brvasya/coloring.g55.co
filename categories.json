@@ -5,6 +5,11 @@
 },
 "categories": [
 {
+"id": "word-search-us-states",
+"name": "US States Word Search",
+"description": "Pick a state and look for nine words about its cities, landscapes and local wildlife. Each printable puzzle has a picture to color, from an orca off the Washington coast to a manatee in Florida. Words run to the right or down."
+},
+{
 "id": "western-cowboys-and-cowgirls",
 "name": "Cowboys and Cowgirls",
 "description": "A cowboy and cowgirl kick up their boots together, a little rider rocks on a wooden horse and a smiling calf peeks over a fence. Color the broad hat brims, patterned shirts and Western boots, or try a quieter portrait of a cowboy with his horse."
