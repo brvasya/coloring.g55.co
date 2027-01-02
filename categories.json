@@ -5,6 +5,11 @@
 },
 "categories": [
 {
+"id": "word-search-ecosystems",
+"name": "Ecosystems Word Search",
+"description": "Look for the plants and animals that share a pond, match habitats to their inhabitants and compare biomes from the savanna to the tundra. Each puzzle has nine words to find across or down and a picture to color."
+},
+{
 "id": "word-search-astronomy",
 "name": "Astronomy Word Search",
 "description": "Search for star names, constellations, lunar phases and space exploration terms. Each grid hides nine words running right or down, with a telescope, shuttle or other space picture to color."
