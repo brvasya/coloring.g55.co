@@ -5,6 +5,11 @@
 },
 "categories": [
 {
+"id": "word-search-wedding",
+"name": "Wedding Word Search",
+"description": "Find words about a proposal, a bridal shower and a wedding ceremony in these printable puzzles. Each sheet has nine words to find across or down and a picture to color, from a diamond ring to a keepsake album."
+},
+{
 "id": "word-search-french",
 "name": "French Word Search",
 "description": "Practice French vocabulary with printable word searches about animals, food, family and everyday greetings. Find the days of the week or the months of the year, then color the picture above each puzzle. The grids keep French accents to match the word banks."
