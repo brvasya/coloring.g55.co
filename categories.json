@@ -5,6 +5,16 @@
 },
 "categories": [
 {
+"id": "word-search-german",
+"name": "German Word Search",
+"description": "Practice nine German words for a house and its surroundings. Use the half-timbered cottage and fir tree as picture clues, find the words across or down and color the scene."
+},
+{
+"id": "word-search-italian",
+"name": "Italian Word Search",
+"description": "Practice Italian vocabulary at the gelato counter. Search across and down for nine words, including fruit flavors and ingredients, then choose colors for the two scoops and the strawberry on top."
+},
+{
 "id": "word-search-cities",
 "name": "Cities Word Search",
 "description": "Search for nine cities around the world, then explore Los Angeles, Seattle, Washington DC, New York City and Chicago in separate puzzles. Each worksheet pairs a picture to color with a word bank and a grid of words hidden to the right or down."

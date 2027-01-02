@@ -1,6 +1,36 @@
 {
 "pages": [
 {
+"id": "dna-word-search-with-a-double-helix-coloring-page",
+"title": "DNA Word Search with a Double Helix Coloring Page",
+"description": "Two strands twist around each other like the sides of a winding ladder. Find the four DNA bases in the grid and match them in pairs. ADENINE goes with THYMINE, while GUANINE goes with CYTOSINE."
+},
+{
+"id": "matter-word-search-with-a-melting-ice-cube-coloring-page",
+"title": "Matter Word Search with a Melting Ice Cube Coloring Page",
+"description": "An ice cube sits in a growing puddle. Find SOLID and LIQUID for the two states of matter in the picture. Which word tells what happens when the water gets cold enough to turn back into ice?"
+},
+{
+"id": "atoms-word-search-with-three-electrons-around-a-nucleus-coloring-page",
+"title": "Atoms Word Search with Three Electrons Around a Nucleus Coloring Page",
+"description": "Three small circles mark electrons in this atom symbol. Find ELECTRON in the grid, then look for PROTON and NEUTRON. Which two of those particles belong together in the nucleus at the center?"
+},
+{
+"id": "earthquake-word-search-with-a-crack-in-the-ground-coloring-page",
+"title": "Earthquake Word Search with a Crack in the Ground Coloring Page",
+"description": "A jagged crack leads up to the front steps of a house. Look for FAULT and TREMOR in the grid, then find FOCUS and EPICENTER. One names the spot where an earthquake starts and the other is directly above it on the surface."
+},
+{
+"id": "waves-word-search-with-a-smiling-ocean-wave-coloring-page",
+"title": "Waves Word Search with a Smiling Ocean Wave Coloring Page",
+"description": "Three drops of spray fly off the curling wave. Find CREST for the high point of a wave and TROUGH for the low point. Then look for FREQUENCY, the word that tells how often waves pass a given spot."
+},
+{
+"id": "forces-word-search-with-a-falling-apple-coloring-page",
+"title": "Forces Word Search with a Falling Apple Coloring Page",
+"description": "An apple drops from a leafy branch. Can you find the force that pulls it toward the ground? Look for GRAVITY, then try the shorter words PUSH and PULL before tackling the other six terms."
+},
+{
 "id": "natural-disasters-word-search-with-a-volcano-and-a-wave-coloring-page",
 "title": "Natural Disasters Word Search with a Volcano and a Wave Coloring Page",
 "description": "An ash cloud rises above an erupting volcano beside a curling wave. Find nine natural disasters in the grid, from a sudden QUAKE to a long DROUGHT. The longest names fill nearly a whole row or column."
