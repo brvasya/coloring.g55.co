@@ -5,6 +5,11 @@
 },
 "categories": [
 {
+"id": "word-search-anatomy",
+"name": "Anatomy Word Search",
+"description": "Find the names of body parts and explore the heart, brain, teeth, eyes and ears. Each anatomy puzzle pairs a picture to color with nine words hidden across and down in a ten-by-ten grid."
+},
+{
 "id": "tracing-space",
 "name": "Space Tracing",
 "description": "Trace stars beneath a rocket or circles under Saturn. Practice uppercase and lowercase letters, then follow the dashed strokes to write space words such as rocket and planet. Each worksheet includes a picture to color."
