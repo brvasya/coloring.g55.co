@@ -5,6 +5,11 @@
 },
 "categories": [
 {
+"id": "word-search-technology",
+"name": "Technology Word Search",
+"description": "Find computer terms, robot parts and engineering words in printable technology word searches. Each puzzle has a picture to color and nine words hidden across or down in a ten-by-ten grid."
+},
+{
 "id": "word-search-art",
 "name": "Art Word Search",
 "description": "Look for the names of famous artists, studio supplies and elements of art in these printable word searches. Each grid has a word bank and a drawing to color, from a paint palette to a patterned vase."
