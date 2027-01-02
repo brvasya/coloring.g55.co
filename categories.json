@@ -5,6 +5,16 @@
 },
 "categories": [
 {
+"id": "color-by-number-science",
+"name": "Science Color by Number",
+"description": "Match numbers to colors on a bubbling flask, a ringed planet, a storm cloud and a volcano. The Earth Day globe has just three colors, while the space puzzle uses five."
+},
+{
+"id": "word-search-body-systems",
+"name": "Body Systems Word Search",
+"description": "Find the names of organs, bones and glands in illustrated puzzles about how the human body works. Each ten-by-ten grid hides nine words running right or down. Color a neuron, a pair of lungs or the thyroid above the puzzle."
+},
+{
 "id": "word-search-ecosystems",
 "name": "Ecosystems Word Search",
 "description": "Look for the plants and animals that share a pond, match habitats to their inhabitants and compare biomes from the savanna to the tundra. Each puzzle has nine words to find across or down and a picture to color."
