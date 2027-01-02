@@ -5,6 +5,41 @@
 },
 "categories": [
 {
+"id": "color-by-number-halloween",
+"name": "Halloween Color by Number",
+"description": "Color a jack-o’-lantern or a bat beneath a crescent moon by matching numbers to colors. For a math challenge, add the numbers on a ghost’s bow tie, subtract on a bubbling cauldron or multiply on a striped witch hat."
+},
+{
+"id": "color-by-number-fall",
+"name": "Fall Color by Number",
+"description": "The fall collection pairs a pumpkin, an apple and a scarecrow with two acorn pictures. Match simple numbers on the maple leaf sheet or practice multiplication on the oak leaf sheet. Each picture has its own color key."
+},
+{
+"id": "color-by-number-thanksgiving",
+"name": "Thanksgiving Color by Number",
+"description": "Start with the five spaces on a Thanksgiving pie or work out the colors of a turkey’s tail feathers. A cornucopia holds an apple and a pear. The apple basket gives you addition practice, and the ear of corn has multiplication problems."
+},
+{
+"id": "color-by-number-spring",
+"name": "Spring Color by Number",
+"description": "Use two colors for a spotted ladybug or five for a rainbow with falling drops. A potted tulip, a singing bird and a frog on a lily pad round out the spring pictures. Look below each drawing for its color key."
+},
+{
+"id": "color-by-number-summer",
+"name": "Summer Color by Number",
+"description": "Match numbers on a beach umbrella and ball, a sandcastle or a sailboat. For a summer treat, try a slice of watermelon or a melting popsicle. Each sheet uses four colors and leaves the number key at the bottom."
+},
+{
+"id": "color-by-number-easter",
+"name": "Easter Color by Number",
+"description": "Choose a chick hatching from a dotted shell, a bunny with a striped egg or a basket holding two eggs. For a simpler picture, color the six spaces on the zigzag egg. The egg with a bow uses multiplication facts."
+},
+{
+"id": "word-search-careers",
+"name": "Careers Word Search",
+"description": "Look for job names in the careers puzzle, then explore the tools and places people use at work. Find a firefighter’s equipment, a dentist’s supplies or animals that visit a veterinarian. Each grid hides nine words running to the right or down."
+},
+{
 "id": "tracing-words",
 "name": "Word Tracing",
 "description": "Trace the names of kitchen objects, colors and numbers, or practice writing all seven days and twelve months. Each row starts with a solid example and gives you dashed letters to follow. Match the words to pictures you can color, from five stars to a shelf of dishes."
