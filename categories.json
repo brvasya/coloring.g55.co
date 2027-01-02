@@ -5,6 +5,11 @@
 },
 "categories": [
 {
+"id": "word-search-continents",
+"name": "Continents Word Search",
+"description": "Find all seven continents in one puzzle, then explore individual continents through country names, cities and wildlife. Look for penguins and krill in Antarctica or nine countries in South America. Each sheet has a picture to color above the grid."
+},
+{
 "id": "word-search-winter-sports",
 "name": "Winter Sports Word Search",
 "description": "Find ski gear, skating jumps, snowboard tricks and NHL team names. Each puzzle has nine words running across or down and a winter sports picture to color."
