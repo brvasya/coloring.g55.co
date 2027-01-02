@@ -5,6 +5,11 @@
 },
 "categories": [
 {
+"id": "word-search-astronomy",
+"name": "Astronomy Word Search",
+"description": "Search for star names, constellations, lunar phases and space exploration terms. Each grid hides nine words running right or down, with a telescope, shuttle or other space picture to color."
+},
+{
 "id": "color-by-number-disney",
 "name": "Disney Color by Number",
 "description": "Match the numbers on a castle, the Pixar ball, Cinderella’s glass slipper and the Evil Queen’s apple to the four colors beneath each picture."
