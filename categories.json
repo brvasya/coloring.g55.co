@@ -5,6 +5,21 @@
 },
 "categories": [
 {
+"id": "color-by-number-minecraft",
+"name": "Minecraft Color by Number",
+"description": "Match the numbers on a Minecraft diamond sword to cyan, blue and brown. The stepped blade has one large space to fill, and the guard and pommel share a color."
+},
+{
+"id": "sports-skiing",
+"name": "Skiing",
+"description": "Color a pair of downhill skis crossed beneath a snowflake. Pick colors for the curved stripes near the tips, then follow each ski past its bindings to the rounded tail."
+},
+{
+"id": "sports-cricket",
+"name": "Cricket",
+"description": "A bear in a batting helmet watches a cricket ball bounce toward the bat. Take a closer look at the equipment on two separate sheets, one with a striped bat and one with a stitched ball resting in the grass."
+},
+{
 "id": "color-by-number-space",
 "name": "Space Color by Number",
 "description": "Color the Sun and all eight planets in order, or try three imaginary worlds with stripes and craters. Each sheet has its own key, from three colors for an astronaut’s suit to five for the solar system."
