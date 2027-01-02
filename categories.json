@@ -5,6 +5,11 @@
 },
 "categories": [
 {
+"id": "tracing-space",
+"name": "Space Tracing",
+"description": "Trace stars beneath a rocket or circles under Saturn. Practice uppercase and lowercase letters, then follow the dashed strokes to write space words such as rocket and planet. Each worksheet includes a picture to color."
+},
+{
 "id": "word-search-german",
 "name": "German Word Search",
 "description": "Practice nine German words for a house and its surroundings. Use the half-timbered cottage and fir tree as picture clues, find the words across or down and color the scene."
