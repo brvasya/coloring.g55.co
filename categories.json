@@ -5,6 +5,21 @@
 },
 "categories": [
 {
+"id": "color-by-number-disney",
+"name": "Disney Color by Number",
+"description": "Match the numbers on a castle, the Pixar ball, Cinderella’s glass slipper and the Evil Queen’s apple to the four colors beneath each picture."
+},
+{
+"id": "color-by-number-pokemon",
+"name": "Pokémon Color by Number",
+"description": "Use the four-color key to give a Poké Ball its red top, black band and white button. Three sparkles around the ball share a number."
+},
+{
+"id": "word-search-health",
+"name": "Health Word Search",
+"description": "Find nine words in each puzzle about nutrition, exercise or everyday care. Read across or down, then color the lunch box, running shoes or other picture above the grid."
+},
+{
 "id": "color-by-number-halloween",
 "name": "Halloween Color by Number",
 "description": "Color a jack-o’-lantern or a bat beneath a crescent moon by matching numbers to colors. For a math challenge, add the numbers on a ghost’s bow tie, subtract on a bubbling cauldron or multiply on a striped witch hat."
