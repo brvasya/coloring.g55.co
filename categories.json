@@ -5,6 +5,11 @@
 },
 "categories": [
 {
+"id": "color-by-number-space",
+"name": "Space Color by Number",
+"description": "Color the Sun and all eight planets in order, or try three imaginary worlds with stripes and craters. Each sheet has its own key, from three colors for an astronaut’s suit to five for the solar system."
+},
+{
 "id": "word-search-continents",
 "name": "Continents Word Search",
 "description": "Find all seven continents in one puzzle, then explore individual continents through country names, cities and wildlife. Look for penguins and krill in Antarctica or nine countries in South America. Each sheet has a picture to color above the grid."
