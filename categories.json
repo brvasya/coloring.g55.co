@@ -5,6 +5,11 @@
 },
 "categories": [
 {
+"id": "word-search-spanish",
+"name": "Spanish Word Search",
+"description": "Practice Spanish vocabulary with printable word searches for beginners. Match picture clues to words for food, clothing and body parts, count from uno to nueve, or find all seven days of the week. Each puzzle includes a word bank and an illustration to color."
+},
+{
 "id": "color-by-number-sports",
 "name": "Sports Color by Number",
 "description": "Use the number keys to color a striped soccer jersey, a baseball and bat, a football, a basketball and a hockey stick with a puck. The basketball needs just two colors. Try four on the trophy and striped ball."
