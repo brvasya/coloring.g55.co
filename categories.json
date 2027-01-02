@@ -5,6 +5,21 @@
 },
 "categories": [
 {
+"id": "word-search-weather",
+"name": "Weather Word Search",
+"description": "Look for the seven colors of a rainbow, follow the spiral of a hurricane and learn the names of clouds. Each weather puzzle has nine words to find across or down and a picture to color above the grid."
+},
+{
+"id": "color-by-number-ocean",
+"name": "Ocean Color by Number",
+"description": "Color a sea star below the waves, a shark between bubbles or an octopus with eight curling arms. Each ocean scene has its own number key, with separate colors for details such as shell plates, fins and stripes."
+},
+{
+"id": "color-by-number-vehicles",
+"name": "Vehicle Color by Number",
+"description": "Match numbers to colors on a lightning bolt car, a monster truck, a steam train and an airplane. Start with three colors on the plane or try the smaller sections under the raised bed of a dump truck."
+},
+{
 "id": "color-by-number-science",
 "name": "Science Color by Number",
 "description": "Match numbers to colors on a bubbling flask, a ringed planet, a storm cloud and a volcano. The Earth Day globe has just three colors, while the space puzzle uses five."
