@@ -5,6 +5,11 @@
 },
 "categories": [
 {
+"id": "word-search-cities",
+"name": "Cities Word Search",
+"description": "Search for nine cities around the world, then explore Los Angeles, Seattle, Washington DC, New York City and Chicago in separate puzzles. Each worksheet pairs a picture to color with a word bank and a grid of words hidden to the right or down."
+},
+{
 "id": "word-search-hobbies",
 "name": "Hobbies Word Search",
 "description": "Find nine words in each puzzle, reading across to the right or down. Try a mix of hobbies or pick a favorite activity such as gardening, sewing, knitting, crochet, quilting or jewelry making. Each sheet includes a picture to color and a word bank."
