@@ -5,6 +5,16 @@
 },
 "categories": [
 {
+"id": "word-search-winter-sports",
+"name": "Winter Sports Word Search",
+"description": "Find ski gear, skating jumps, snowboard tricks and NHL team names. Each puzzle has nine words running across or down and a winter sports picture to color."
+},
+{
+"id": "connect-the-dots-sports",
+"name": "Sports Dot to Dot",
+"description": "Connect 16 to 30 numbered dots to finish a baseball diamond, a hockey jersey, a trophy or a medal. Basketball, soccer and football puzzles use different seams and panels to help you recognize each ball."
+},
+{
 "id": "word-search-anatomy",
 "name": "Anatomy Word Search",
 "description": "Find the names of body parts and explore the heart, brain, teeth, eyes and ears. Each anatomy puzzle pairs a picture to color with nine words hidden across and down in a ten-by-ten grid."
