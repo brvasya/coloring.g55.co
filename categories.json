@@ -5,6 +5,11 @@
 },
 "categories": [
 {
+"id": "mazes-easter",
+"name": "Easter Mazes",
+"description": "Trace a path through the Easter maze from the top opening to the finish at the bottom. Color the bunny, then choose different colors for the spots and zigzag bands on its egg."
+},
+{
 "id": "color-by-number-minecraft",
 "name": "Minecraft Color by Number",
 "description": "Match the numbers on a Minecraft diamond sword to cyan, blue and brown. The stepped blade has one large space to fill, and the guard and pommel share a color."
