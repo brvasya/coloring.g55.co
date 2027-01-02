@@ -5,6 +5,11 @@
 },
 "categories": [
 {
+"id": "word-search-french",
+"name": "French Word Search",
+"description": "Practice French vocabulary with printable word searches about animals, food, family and everyday greetings. Find the days of the week or the months of the year, then color the picture above each puzzle. The grids keep French accents to match the word banks."
+},
+{
 "id": "word-search-technology",
 "name": "Technology Word Search",
 "description": "Find computer terms, robot parts and engineering words in printable technology word searches. Each puzzle has a picture to color and nine words hidden across or down in a ten-by-ten grid."
