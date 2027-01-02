@@ -5,6 +5,11 @@
 },
 "categories": [
 {
+"id": "word-search-government",
+"name": "Government Word Search",
+"description": "Find words from the US Constitution, the Bill of Rights and the Declaration of Independence. Separate puzzles cover the three branches of government, citizenship and the Founding Fathers. Each sheet has nine words to find across or down and a picture to color."
+},
+{
 "id": "word-search-camping",
 "name": "Camping Word Search",
 "description": "Start at a summer camp cabin, follow a mountain trail and finish by the campfire. These printable word searches cover outdoor activities, forest wildlife, hiking gear and survival supplies. Each has nine words to find across or down and a picture to color."
